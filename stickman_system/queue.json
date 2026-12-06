@@ -1,0 +1,38 @@
+{
+  "account": "funteentitansgoclips2",
+  "buffer_org": "6b00ff141b0e893dcb26d0d8",
+  "slots_et": ["14:00", "20:00"],
+  "note": "status: ready = mp4 in repo root, not scheduled yet; scheduled = in Buffer (buffer_post_id, due_at). Schedule ready videos oldest first.",
+  "videos": [
+    {
+      "id": "sm01",
+      "file": "sm01_stalingrad.mp4",
+      "title": "Stalingrad: The Rat War",
+      "caption": "The bloodiest battle in human history was fought over ONE city. 🪖❄️\n\nStreet by street, room by room… then winter hit.\n\nCould you have survived Stalingrad? 👇\n\n#history #ww2 #stalingrad #stickman #animation #historytok #fyp #foryou",
+      "seconds": 31.3,
+      "status": "ready",
+      "buffer_post_id": null,
+      "due_at": null
+    },
+    {
+      "id": "sm02",
+      "file": "sm02_pompeii.mp4",
+      "title": "Pompeii, 79 AD",
+      "caption": "These aren't statues. They're PEOPLE. 😳🌋\n\nFrozen in the second they died, almost 2,000 years ago… and one man's brain turned to glass.\n\nWould you have run or hidden? 👇\n\n#history #pompeii #ancienthistory #vesuvius #stickman #animation #historytok #fyp",
+      "seconds": 66.3,
+      "status": "ready",
+      "buffer_post_id": null,
+      "due_at": null
+    },
+    {
+      "id": "sm03",
+      "file": "sm03_blackhole.mp4",
+      "title": "What happens if you fall into a black hole",
+      "caption": "If you fell into a black hole, you wouldn't be crushed… you'd be turned into SPAGHETTI. 🕳️🍝\n\nAnd that's not even the strangest part.\n\nWould you cross the event horizon? 👇\n\n#science #space #blackhole #spaghettification #stickman #animation #sciencetok #fyp",
+      "seconds": 65.4,
+      "status": "ready",
+      "buffer_post_id": null,
+      "due_at": null
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Series rules: stickman storytelling (TikTok @funteentitansgoclips2)
+
+Set by the account owner (Sam). Every episode follows all of these.
+
+## Format
+- Vertical 9:16, **1080x1920, 60 fps**, H.264 + AAC, no watermarks.
+- **63 to 90 seconds.** TikTok's Creator Rewards only pays for videos over 1 minute, so never go under 63 s.
+- Hook in the first 2 seconds (a shocking claim or image), payoff/twist line at the end, end card with the title.
+
+## Content
+- Categories, rotated: **ancient history**, **intense science**, **unbelievable true events**, **war history**.
+- **Every fact researched and verified** (2 sources for numbers, dates, death tolls). No myths stated as fact:
+  say "legend says" / "scientists think" when it is not certain.
+- Sam asked for **gruesome detail**: say what really happened to people's bodies. Keep the visuals cartoon-stylized
+  (stick figures, no realistic blood or wounds, no real photos), so it stays within TikTok's graphic-content rules.
+- No real person's likeness drawn as a portrait, no copyrighted characters, no imitating other creators.
+
+## Look (stick.py)
+- `Fig` stick figures: round cream heads with ink outline, colored limbs, expressive eyes/brows/mouths,
+  era-correct hats/helmets. Flat layered backgrounds with parallax, particles (smoke, fire, embers, snow, ash).
+- Titles/stamps in **Anton**; captions in **Inter Display Black**, white with yellow active word and black stroke,
+  at y=1330, 2-3 words at a time (`captions()`); keep other text and key action out of y 1260-1400.
+- Camera push/shake on impacts, crossfades between scenes (0.25 s), vignette.
+
+## Sound
+- Narrator: Kokoro **am_michael, speed 1.12** (young male, American). Same voice every episode.
+- Music and SFX are synthesized in numpy (`audio_mix.py`): original, royalty-free. **Never** use downloaded or
+  copyrighted music. Duck music under the voice; loudnorm to -14 LUFS, true peak -1.5 dB.
+
+## Post
+- Caption: 1-2 punchy hook sentences + an emoji or two + question to the viewer + 6-8 hashtags
+  (`#history #stickman #animation #historytok #fyp` plus topic tags).
+- Buffer `create_post`: `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` in America/New_York,
+  `metadata.tiktok.isAiGenerated: true`, `metadata.tiktok.title` = short title.
+- Slots: **2:00 PM and 8:00 PM ET every day** (2 posts a day on this account only).

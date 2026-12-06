@@ -1,0 +1,46 @@
+{
+ "say": {
+  "1942.": "nineteen forty-two.",
+  "91,000": "ninety-one thousand",
+  "5,000": "five thousand",
+  "Rattenkrieg.": "Ratten-kreeg."
+ },
+ "lines": [
+  [
+   "The bloodiest battle in human history was fought over a single city.",
+   0.3
+  ],
+  [
+   "Stalingrad, 1942.",
+   0.18
+  ],
+  [
+   "Hitler's army smashed into the city, and the fighting went street by street, room by room.",
+   0.25
+  ],
+  [
+   "The Germans called it Rattenkrieg. Rat war.",
+   0.3
+  ],
+  [
+   "Then winter hit. Minus thirty degrees.",
+   0.22
+  ],
+  [
+   "The Soviets surrounded nearly a quarter million Germans.",
+   0.22
+  ],
+  [
+   "Starving and frostbitten, they ate their horses, their dogs, even rats.",
+   0.35
+  ],
+  [
+   "In the end, 91,000 surrendered.",
+   0.25
+  ],
+  [
+   "Only about 5,000 ever made it home.",
+   0.0
+  ]
+ ]
+}

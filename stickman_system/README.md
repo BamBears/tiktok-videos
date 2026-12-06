@@ -1,23 +1,73 @@
-# Stickman storytelling series — production system
+# Stickman storytelling series: production playbook
 
-Vertical 1080x1920, 60 fps, 1:03–2:00 per episode (the first test, Stalingrad, is 31 s).
-Posted to TikTok @funteentitansgoclips2 via Buffer, 2 a day (2 PM and 8 PM ET).
+TikTok **@funteentitansgoclips2**, posted through Buffer, **2 a day at 2:00 PM and 8:00 PM ET**.
+Read `STYLE.md` (series rules) before making anything. Topics: `TOPICS.md`. Post list: `queue.json`.
+Finished videos live in the repo root as `smNN_<topic>.mp4` (branch `stickman-series`); Buffer pulls them from
+`https://raw.githubusercontent.com/BamBears/tiktok-videos/stickman-series/<file>`.
 
-## Series identity (keep consistent)
-- **Narrator:** Kokoro `am_michael`, speed 1.12 (young male, warm, American). Same voice every episode.
-- **Characters:** `stick.py` `Fig` — round cream heads with ink outline, colored uniform limbs, IK arms,
-  expressive eyes (`open/wide/tired/closed/dead`), mouths, brows, hollow cheeks. Hats/helmets per era.
-- **Look:** layered parallax backgrounds, smoke/fire/embers/snow particles, explosions with flash+shockwave+debris,
-  camera push/shake, vignette + color grade. Titles in Anton, captions in Inter Display Black
-  (white, yellow active word, black stroke) at y=1330, 2–3 words at a time.
-- **Sound:** narration on top, original synthesized score (drone + drums), synthesized SFX, loudnorm −14 LUFS.
+## 0. Setup (fresh sandbox, ~5 min)
+```bash
+bash stickman_system/setup.sh        # pip libs, narrator voice, engine -> /home/claude/ep
+```
 
-## Make an episode
-1. `bash setup.sh` (once per sandbox).
-2. Research and verify every fact. Write `LINES` + `SAY` (pronunciations) in a copy of `narration.py`,
-   run it → `narration.wav` + `timings.json` (word times drive all the sync).
-3. Copy `ep01.py` → `epNN.py`; write scene functions `sN(cv, t)` (pure functions of time), `SCENES`, `NO_CAPTIONS`.
-   Use `wt('word')` to sync actions to the narration.
-4. Draw stills at the busiest moments (`stills.py`-style) and look before rendering.
-5. `python3 render.py` (one mp4 per scene, 2 workers) → concat → mux with `audio_mix.py` output.
-6. Commit the mp4 to this repo, post with Buffer using the raw URL, `isAiGenerated: true`.
+## 1. Make one episode (N = next number, e.g. 5 -> ep05, sm05)
+1. **Topic + research.** First unchecked topic in `TOPICS.md`. Search the web, verify every number/date/death toll
+   in 2 sources. Write down the facts with sources before writing the script.
+2. **Script** -> `/home/claude/epN/script.json` (format in `tts.py`): 9-12 lines, 63-75 s total.
+   Line 1 is the hook. Gruesome but true. End on a twist line. Numbers that TTS misreads go in `"say"`.
+   ```bash
+   mkdir -p /home/claude/epN && python3 -I /home/claude/ep/tts.py /home/claude/epN
+   ```
+   Prints every word's start time. If TOTAL < 63 s, add a verified fact line and run again.
+3. **Scenes** -> `/home/claude/epN/epNN.py`. Copy the structure of the newest episode in `episodes/`
+   (header, `wt()`, scene functions `sX(cv, t)` that are pure functions of time, `SCENES`, `NO_CAPTIONS`, `frame()`).
+   Load timings with `os.path.join(os.path.dirname(os.path.abspath(__file__)), 'timings.json')`.
+   About one scene per narration line; sync actions/stamps to words with `wt('word')` (n-th repeat: `wt('word', 1)`).
+4. **Look before rendering** (fast, ~0.2 s per frame):
+   ```bash
+   EPDIR=/home/claude/epN EP=epNN python3 /home/claude/ep/stills.py 2,7,12,18,25,31,38,44,50,57,62 /home/claude/epN/sheet.png
+   EPDIR=/home/claude/epN EP=epNN python3 /home/claude/ep/stills.py 25.5 /home/claude/epN/one.png full   # 1080x1920 frame
+   ```
+   Open the sheet AND a few full-size frames with Read. Fix: text overlapping captions (y 1260-1400), missing glyphs
+   (boxes), things off-screen, figures facing the wrong way, empty-looking frames. Repeat until clean.
+5. **Sound**: copy the newest `episodes/epXX/audio_mix.py`, change paths and the cue list (SFX at `wt()` times,
+   score mood), run `python3 audio_mix.py` -> `mix.wav` (-14 LUFS).
+6. **Render** (2 workers, ~6-8 min for 65 s). Run in the FOREGROUND with a long Bash timeout (max 600000 ms);
+   split scenes across calls if needed (`render.py 0,1,2,3` then `render.py 4,5,6,7,8,9`).
+   Background processes are killed a few minutes after a reply ends.
+   ```bash
+   EPDIR=/home/claude/epN EP=epNN python3 /home/claude/ep/render.py 0,1,2,3,4
+   EPDIR=/home/claude/epN EP=epNN python3 /home/claude/ep/render.py 5,6,7,8,9
+   bash /home/claude/ep/finish.sh /home/claude/epN smNN_topic.mp4     # concat + audio + check_sheet.png
+   ```
+   Open `check_sheet.png`. If a scene is wrong, fix it and re-render only that scene (+ the next one, which holds
+   the crossfade from it), then run finish.sh again.
+7. **Save**: copy `epNN.py`, `script.json`, `timings.json`, `audio_mix.py` to `stickman_system/episodes/epNN/`,
+   the mp4 to the repo root, tick the topic in `TOPICS.md`, add the video to `queue.json` (status `ready`,
+   with title + caption), then `git pull --rebase && git add -A && git commit && git push origin stickman-series`.
+   Check the raw URL answers HTTP 200 before scheduling.
+
+## 2. Schedule (Buffer connector)
+- Organization `6b00ff141b0e893dcb26d0d8`. Find the channel whose name is **funteentitansgoclips2** with
+  `list_channels`. If it is not there, do not schedule anything (the owner still has to connect it in Buffer),
+  never post to any other channel, and leave the videos as `ready` in `queue.json`.
+- `list_posts` (channel, status scheduled) to see which slots are taken. Fill the earliest free 2:00 PM / 8:00 PM ET
+  slots that are at least 30 min in the future with `ready` videos, oldest first. At most 8 scheduled at a time.
+- `create_post`: channelId, `schedulingType: "automatic"`, `mode: "customScheduled"`,
+  `dueAt: "YYYY-MM-DDT14:00:00-05:00"` (or 20:00; -04:00 during daylight time), `text`: the caption,
+  `assets: [{video: {url: <raw URL>}}]`, `metadata: {tiktok: {isAiGenerated: true, title: <title>}}`.
+- Write `buffer_post_id`, `due_at` and `status: "scheduled"` into `queue.json`, commit, push.
+
+## 3. Dashboard (Sam's "TikTok Command Center")
+Artifact slug `7e801eb5-e7c9-4c50-b587-65faf0fbd85e` (claude-artifacts `db_write`, op `set`):
+`data/cc/activity/<UTC YYYY-MM-DDTHH-MM>` = `{at: <ISO UTC>, status: "Making a video" | "Idle", detail: <one line>}`.
+Write one row when starting ("Making a video: <topic>") and one when done ("Idle" + what was made/scheduled).
+
+## Lessons learned (read these)
+- Anton and Inter have no arrows or symbol glyphs: `→ ★ ✓` render as empty boxes. Use plain ASCII words, or draw shapes.
+- Kokoro fp16 sometimes returns empty audio for a line; `tts.py` falls back to the q8 model automatically.
+- Run TTS scripts with `python3 -I`; run the engine scripts (stills/render) without `-I` (they import stick.py).
+- Hex colors must be 6 digits (`'#333333'`, not `'#333'`).
+- `rubble()` fills down to the screen bottom unless you pass `bottom=`.
+- Keep stamps/labels away from the caption band (y 1260-1400) and from each other; check full-size frames.
+- A scene file includes the crossfade from the previous scene: re-render scene N+1 after changing scene N.

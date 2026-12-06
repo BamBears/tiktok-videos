@@ -1,0 +1,58 @@
+{
+ "say": {
+  "79": "seventy-nine",
+  "AD.": "A.D.",
+  "1863,": "eighteen sixty-three,",
+  "33": "thirty-three"
+ },
+ "lines": [
+  [
+   "These people have been frozen in the moment they died, for almost two thousand years.",
+   0.35
+  ],
+  [
+   "Pompeii, 79 AD.",
+   0.25
+  ],
+  [
+   "Seventeen years earlier, a massive earthquake wrecked the city. They rebuilt. Nobody realized it was a warning.",
+   0.3
+  ],
+  [
+   "Then, one afternoon, Mount Vesuvius exploded.",
+   0.25
+  ],
+  [
+   "A column of ash and rock shot 33 kilometers into the sky. Nearly four times higher than Mount Everest.",
+   0.3
+  ],
+  [
+   "For hours, stones rained down on the city. People tied pillows to their heads. Roofs collapsed under the weight.",
+   0.25
+  ],
+  [
+   "Some rocks fell so hard, they cracked skulls.",
+   0.35
+  ],
+  [
+   "Then came the real killer. A cloud of burning gas and ash raced down the mountain, faster than anyone could run.",
+   0.3
+  ],
+  [
+   "In nearby Herculaneum, it was so hot that scientists say one man's brain turned to glass.",
+   0.35
+  ],
+  [
+   "In Pompeii, people died where they stood. Ash buried them, and over the centuries their bodies rotted away, leaving perfect hollow shapes.",
+   0.3
+  ],
+  [
+   "Then, in 1863, an archaeologist poured plaster into the holes.",
+   0.3
+  ],
+  [
+   "And the people of Pompeii came back. Frozen in their final second.",
+   0.0
+  ]
+ ]
+}

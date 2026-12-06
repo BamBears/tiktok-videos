@@ -232,13 +232,16 @@ class Fig:
     """A stickman. (x, y) is the hip in world space; s is scale; face=+1 right, -1 left."""
 
     def __init__(self, x, y, s=1.0, face=1, uniform=GER, helmet='ger', weapon=None,
-                 eyes='open', mouth='flat', brow=0.0, look=0.0, hollow=0.0, rim=None, pose=None, alpha=1.0):
+                 eyes='open', mouth='flat', brow=0.0, look=0.0, hollow=0.0, rim=None, pose=None, alpha=1.0, mono=None, hat_col=None):
         self.x, self.y, self.s, self.face = x, y, s, face
         self.uniform, self.helmet, self.weapon = uniform, helmet, weapon
         self.eyes, self.mouth, self.brow, self.look, self.hollow = eyes, mouth, brow, look, hollow
         self.rim = rim
         self.pose = pose or standing()
         self.alpha = alpha
+        self.ink, self.skin, self.hat_col = INK, SKIN, hat_col
+        if mono:
+            self.uniform = mono; self.skin = mono; self.ink = shade(mono, 0.45); self.hat_col = mono
         self.hand_f = None   # optional IK targets (world)
         self.hand_b = None
         self.aim = None      # rifle aim angle (radians, 0 = facing direction)
@@ -286,7 +289,7 @@ class Fig:
             path.lineTo(*q)
         if self.rim:
             cv.drawPath(path, paint(self.rim, 0.55 * self.alpha, stroke=w + 2 * o + 5 * self.s))
-        cv.drawPath(path, paint(INK, self.alpha, stroke=w + 2 * o))
+        cv.drawPath(path, paint(self.ink, self.alpha, stroke=w + 2 * o))
         cv.drawPath(path, paint(color, self.alpha, stroke=w))
 
     def draw(self, cv):
@@ -316,13 +319,13 @@ class Fig:
         self._boot(cv, J['ankle_b'], J['knee_b'], back)
         eb, hb = self.arm_points(J, B, 'b')
         self._limb(cv, [J['sh'], eb, hb], back, w, o)
-        cv.drawCircle(*hb, 7.5 * s, paint(INK, self.alpha))
-        cv.drawCircle(*hb, 5.2 * s, paint(shade(SKIN, 0.15), self.alpha))
+        cv.drawCircle(*hb, 7.5 * s, paint(self.ink, self.alpha))
+        cv.drawCircle(*hb, 5.2 * s, paint(shade(self.skin, 0.15), self.alpha))
         # torso
         self._limb(cv, [J['hip'], J['neck']], self.uniform, w * 1.55, o)
         # belt
         bx_, by_ = lerp(J['hip'][0], J['neck'][0], 0.18), lerp(J['hip'][1], J['neck'][1], 0.18)
-        cv.drawCircle(bx_, by_, 5.5 * s, paint(INK, self.alpha))
+        cv.drawCircle(bx_, by_, 5.5 * s, paint(self.ink, self.alpha))
         # front leg
         self._limb(cv, [J['hip'], J['knee_f'], J['ankle_f']], self.uniform, w, o)
         self._boot(cv, J['ankle_f'], J['knee_f'], self.uniform)
@@ -337,8 +340,8 @@ class Fig:
         # front arm
         ef, hf = self.arm_points(J, B, 'f')
         self._limb(cv, [J['sh'], ef, hf], self.uniform, w, o)
-        cv.drawCircle(*hf, 7.5 * s, paint(INK, self.alpha))
-        cv.drawCircle(*hf, 5.2 * s, paint(SKIN, self.alpha))
+        cv.drawCircle(*hf, 7.5 * s, paint(self.ink, self.alpha))
+        cv.drawCircle(*hf, 5.2 * s, paint(self.skin, self.alpha))
         cv.restore()
         self.J = J
 
@@ -348,7 +351,7 @@ class Fig:
         p = skia.Path()
         p.moveTo(ax - f * 4 * s, ay)
         p.lineTo(ax + f * 17 * s, ay + 3 * s)
-        cv.drawPath(p, paint(INK, self.alpha, stroke=14 * s))
+        cv.drawPath(p, paint(self.ink, self.alpha, stroke=14 * s))
 
     def _head(self, cv, J, B):
         s, f = self.s, self.face
@@ -357,8 +360,8 @@ class Fig:
         a = self.alpha
         if self.rim:
             cv.drawCircle(cx, cy, r + 6 * s, paint(self.rim, 0.5 * a))
-        cv.drawCircle(cx, cy, r + 3.5 * s, paint(INK, a))
-        cv.drawCircle(cx, cy, r, paint(SKIN, a))
+        cv.drawCircle(cx, cy, r + 3.5 * s, paint(self.ink, a))
+        cv.drawCircle(cx, cy, r, paint(self.skin, a))
         # face
         ex0 = cx + f * r * 0.30
         ey = cy + r * 0.06
@@ -370,37 +373,40 @@ class Fig:
                 cv.drawOval(skia.Rect.MakeXYWH(exx - 7 * s, ey + 2 * s, 14 * s, 10 * s), paint('#6b5f66', 0.5 * self.hollow * a, blur=2 * s))
             if self.eyes == 'dead':
                 for d in (-1, 1):
-                    cv.drawLine(exx - 5 * s, ey - 5 * s * d, exx + 5 * s, ey + 5 * s * d, paint(INK, a, stroke=3.2 * s))
+                    cv.drawLine(exx - 5 * s, ey - 5 * s * d, exx + 5 * s, ey + 5 * s * d, paint(self.ink, a, stroke=3.2 * s))
             elif self.eyes == 'closed':
                 p = skia.Path(); p.moveTo(exx - 5 * s, ey + 1 * s); p.quadTo(exx, ey + 5 * s, exx + 5 * s, ey + 1 * s)
-                cv.drawPath(p, paint(INK, a, stroke=3.2 * s))
+                cv.drawPath(p, paint(self.ink, a, stroke=3.2 * s))
             elif self.eyes == 'wide':
                 cv.drawCircle(exx, ey, 7.2 * s, paint('#ffffff', a))
-                cv.drawCircle(exx, ey, 7.2 * s, paint(INK, a, stroke=2.4 * s))
-                cv.drawCircle(exx + f * 1.5 * s + lk, ey, 3.2 * s, paint(INK, a))
+                cv.drawCircle(exx, ey, 7.2 * s, paint(self.ink, a, stroke=2.4 * s))
+                cv.drawCircle(exx + f * 1.5 * s + lk, ey, 3.2 * s, paint(self.ink, a))
             elif self.eyes == 'tired':
-                cv.drawOval(skia.Rect.MakeXYWH(exx - 4 * s + lk, ey - 2 * s, 8 * s, 8.5 * s), paint(INK, a))
-                cv.drawLine(exx - 6 * s, ey - 2.5 * s, exx + 6 * s, ey - 1.0 * s, paint(SKIN, a, stroke=3.5 * s))
+                cv.drawOval(skia.Rect.MakeXYWH(exx - 4 * s + lk, ey - 2 * s, 8 * s, 8.5 * s), paint(self.ink, a))
+                cv.drawLine(exx - 6 * s, ey - 2.5 * s, exx + 6 * s, ey - 1.0 * s, paint(self.skin, a, stroke=3.5 * s))
             else:
-                cv.drawOval(skia.Rect.MakeXYWH(exx - 4.2 * s + lk, ey - 7 * s, 8.4 * s, 13 * s), paint(INK, a))
+                cv.drawOval(skia.Rect.MakeXYWH(exx - 4.2 * s + lk, ey - 7 * s, 8.4 * s, 13 * s), paint(self.ink, a))
                 cv.drawCircle(exx - 1 * s + lk, ey - 3 * s, 1.6 * s, paint('#ffffff', 0.9 * a))
             # brow
             b = self.brow * sgn * f
             by = ey - 13 * s
-            cv.drawLine(exx - 6 * s, by - b * 4 * s, exx + 6 * s, by + b * 4 * s, paint(INK, a, stroke=3.0 * s))
+            cv.drawLine(exx - 6 * s, by - b * 4 * s, exx + 6 * s, by + b * 4 * s, paint(self.ink, a, stroke=3.0 * s))
         mx, my = cx + f * r * 0.30, cy + r * 0.56
         m = self.mouth
         if m == 'flat':
-            cv.drawLine(mx - 7 * s, my, mx + 7 * s, my, paint(INK, a, stroke=3 * s))
+            cv.drawLine(mx - 7 * s, my, mx + 7 * s, my, paint(self.ink, a, stroke=3 * s))
         elif m == 'open':
-            cv.drawOval(skia.Rect.MakeXYWH(mx - 6 * s, my - 6 * s, 12 * s, 13 * s), paint(INK, a))
+            cv.drawOval(skia.Rect.MakeXYWH(mx - 6 * s, my - 6 * s, 12 * s, 13 * s), paint(self.ink, a))
         elif m == 'grit':
             cv.drawRect(skia.Rect.MakeXYWH(mx - 9 * s, my - 4 * s, 18 * s, 8 * s), paint('#ffffff', a))
-            cv.drawRect(skia.Rect.MakeXYWH(mx - 9 * s, my - 4 * s, 18 * s, 8 * s), paint(INK, a, stroke=2.4 * s))
-            cv.drawLine(mx - 9 * s, my, mx + 9 * s, my, paint(INK, a, stroke=1.6 * s))
+            cv.drawRect(skia.Rect.MakeXYWH(mx - 9 * s, my - 4 * s, 18 * s, 8 * s), paint(self.ink, a, stroke=2.4 * s))
+            cv.drawLine(mx - 9 * s, my, mx + 9 * s, my, paint(self.ink, a, stroke=1.6 * s))
         elif m == 'frown':
             p = skia.Path(); p.moveTo(mx - 7 * s, my + 3 * s); p.quadTo(mx, my - 4 * s, mx + 7 * s, my + 3 * s)
-            cv.drawPath(p, paint(INK, a, stroke=3 * s))
+            cv.drawPath(p, paint(self.ink, a, stroke=3 * s))
+        elif m == 'smile':
+            p = skia.Path(); p.moveTo(mx - 8 * s, my - 2 * s); p.quadTo(mx, my + 7 * s, mx + 8 * s, my - 2 * s)
+            cv.drawPath(p, paint(self.ink, a, stroke=3 * s))
         self._hat(cv, cx, cy, r)
 
     def _hat(self, cv, cx, cy, r):
@@ -433,15 +439,46 @@ class Fig:
             p.lineTo(cx - f * 0.45 * r, cy - 0.22 * r)
             p.close()
             col = '#6d5a45'
+        elif h == 'hair':
+            p.moveTo(cx + f * 0.92 * r, cy - 0.50 * r)
+            p.cubicTo(cx + f * 0.9 * r, cy - 1.38 * r, cx - f * 1.18 * r, cy - 1.38 * r, cx - f * 1.06 * r, cy + 0.18 * r)
+            p.lineTo(cx - f * 0.74 * r, cy + 0.12 * r)
+            p.cubicTo(cx - f * 0.62 * r, cy - 0.55 * r, cx + f * 0.2 * r, cy - 0.72 * r, cx + f * 0.92 * r, cy - 0.50 * r)
+            p.close()
+            col = '#2b2118'
+        elif h == 'tophat':
+            p.moveTo(cx - f * 0.72 * r, cy - 0.78 * r); p.lineTo(cx - f * 0.62 * r, cy - 2.0 * r)
+            p.lineTo(cx + f * 0.78 * r, cy - 2.0 * r); p.lineTo(cx + f * 0.82 * r, cy - 0.80 * r); p.close()
+            col = '#1d1c22'
+        elif h == 'cap':  # 1910s flat cap with a brim on the face side
+            p.moveTo(cx - f * 1.04 * r, cy - 0.30 * r)
+            p.cubicTo(cx - f * 1.02 * r, cy - 1.42 * r, cx + f * 0.92 * r, cy - 1.46 * r, cx + f * 1.02 * r, cy - 0.52 * r)
+            p.lineTo(cx + f * 1.58 * r, cy - 0.40 * r)
+            p.lineTo(cx + f * 1.52 * r, cy - 0.24 * r)
+            p.lineTo(cx - f * 1.02 * r, cy - 0.18 * r)
+            p.close()
+            col = '#4a4038'
+        elif h == 'pillow':
+            p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(cx - 1.35 * r, cy - 1.62 * r, 2.7 * r, 0.95 * r), 0.4 * r, 0.4 * r))
+            col = '#f1ece0'
         else:
             return
+        if self.hat_col:
+            col = self.hat_col
         cv.drawPath(p, paint(col, a))
-        cv.drawPath(p, paint(INK, a, stroke=3.6 * s))
-        # highlight
-        hl = skia.Path()
-        hl.moveTo(cx - f * 0.45 * r, cy - 1.10 * r)
-        hl.quadTo(cx + f * 0.1 * r, cy - 1.27 * r, cx + f * 0.55 * r, cy - 1.0 * r)
-        cv.drawPath(hl, paint('#ffffff', 0.22 * a, stroke=4 * s))
+        cv.drawPath(p, paint(self.ink, a, stroke=3.6 * s))
+        if h == 'tophat':
+            cv.drawLine(cx - f * 1.15 * r, cy - 0.76 * r, cx + f * 1.2 * r, cy - 0.80 * r, paint(self.ink, a, stroke=9 * s))
+            cv.drawLine(cx - f * 0.66 * r, cy - 1.0 * r, cx + f * 0.8 * r, cy - 1.0 * r, paint('#7a2a2a', a, stroke=5 * s))
+        if h == 'pillow':
+            for d in (-1, 1):
+                cv.drawLine(cx + d * 0.95 * r, cy - 0.75 * r, cx + d * 0.62 * r, cy + 0.98 * r, paint('#e8e0cc', a, stroke=4 * s))
+            cv.drawLine(cx - 0.62 * r, cy + 0.98 * r, cx + 0.62 * r, cy + 0.98 * r, paint('#e8e0cc', a, stroke=4 * s))
+        if h in ('ger', 'sov', 'ushanka'):
+            hl = skia.Path()
+            hl.moveTo(cx - f * 0.45 * r, cy - 1.10 * r)
+            hl.quadTo(cx + f * 0.1 * r, cy - 1.27 * r, cx + f * 0.55 * r, cy - 1.0 * r)
+            cv.drawPath(hl, paint('#ffffff', 0.22 * a, stroke=4 * s))
         if h in ('sov', 'ushanka'):
             star(cv, cx + f * (0.15 if h == 'sov' else 0.55) * r, cy - (0.72 if h == 'sov' else 0.88) * r, 0.24 * r, STAR, a)
 
@@ -450,17 +487,17 @@ class Fig:
         def pt(d):
             return bx + dx * d, by + dy * d
         if self.weapon in ('rifle', 'rifle_slung') or slung:
-            cv.drawLine(*pt(0), *pt(L * 0.62), paint(INK, a, stroke=13 * s))
+            cv.drawLine(*pt(0), *pt(L * 0.62), paint(self.ink, a, stroke=13 * s))
             cv.drawLine(*pt(0), *pt(L * 0.62), paint(WOOD, a, stroke=8.5 * s))
-            cv.drawLine(*pt(L * 0.55), *pt(L), paint(INK, a, stroke=7 * s))
+            cv.drawLine(*pt(L * 0.55), *pt(L), paint(self.ink, a, stroke=7 * s))
             cv.drawLine(*pt(L * 0.55), *pt(L), paint(STEEL, a, stroke=3.5 * s))
         else:  # smg with drum
-            cv.drawLine(*pt(0), *pt(L * 0.45), paint(INK, a, stroke=13 * s))
+            cv.drawLine(*pt(0), *pt(L * 0.45), paint(self.ink, a, stroke=13 * s))
             cv.drawLine(*pt(0), *pt(L * 0.45), paint(WOOD, a, stroke=8.5 * s))
-            cv.drawLine(*pt(L * 0.4), *pt(L), paint(INK, a, stroke=10 * s))
+            cv.drawLine(*pt(L * 0.4), *pt(L), paint(self.ink, a, stroke=10 * s))
             cv.drawLine(*pt(L * 0.4), *pt(L), paint(STEEL, a, stroke=6 * s))
             mx, my = pt(L * 0.55)
-            cv.drawCircle(mx - dy * 14 * s, my + dx * 14 * s, 13 * s, paint(INK, a))
+            cv.drawCircle(mx - dy * 14 * s, my + dx * 14 * s, 13 * s, paint(self.ink, a))
             cv.drawCircle(mx - dy * 14 * s, my + dx * 14 * s, 9.5 * s, paint(STEEL, a))
         return pt(L + 4 * s)
 
@@ -805,3 +842,59 @@ def arrow(cv, pts, upto, col, width=34, a=1.0, head=70, outline='#000000'):
     hp.close()
     cv.drawPath(hp, paint(outline, 0.55 * a, stroke=10))
     cv.drawPath(hp, paint(col, a))
+
+
+# ---------------------------------------------------------------- shared scene helpers
+def sky(cv, stops):
+    cv.drawRect(skia.Rect.MakeWH(W, H), paint(shader=linear(0, 0, 0, H, stops)))
+
+
+def stamp(cv, text, t, t0, y, size, col='#f3ede2', sub=None, t1=None, under='#d42f2f', x=None, rot=-2.5):
+    if t < t0:
+        return
+    u = seg(t, t0, t0 + 0.18)
+    sc = 1.35 - 0.35 * e_out(u)
+    cx = W / 2 if x is None else x
+    cv.save(); cv.translate(cx, y); cv.scale(sc, sc); cv.rotate(rot)
+    w = text_w(text, TF_TITLE, size)
+    if under:
+        cv.drawRect(skia.Rect.MakeXYWH(-w / 2 - 24, 18, w + 48, 16), paint(under, u))
+    draw_text(cv, text, 0, 0, TF_TITLE, size, col, u, stroke=10, shadow=0.6)
+    cv.restore()
+    if sub and t1 is not None and t >= t1:
+        u2 = seg(t, t1, t1 + 0.18)
+        cv.save(); cv.translate(cx, y + size * 0.62); sc2 = 1.25 - 0.25 * e_out(u2); cv.scale(sc2, sc2); cv.rotate(rot)
+        draw_text(cv, sub, 0, 0, TF_TITLE, size * 0.5, '#ffd84a', u2, stroke=8, shadow=0.6)
+        cv.restore()
+
+
+def billow(cv, x, y, w, h, t, seed=0, light='#b7aea2', dark='#4a443f', n=26, a=1.0, speed=0.5, grow=1.0):
+    """A churning cloud mass (ash columns, smoke, pyroclastic surges)."""
+    r = random.Random(seed)
+    parts = []
+    for i in range(n):
+        px = x + (r.random() - 0.5) * w + 0.06 * w * math.sin(t * speed * 2 + i)
+        py = y + (r.random() - 0.5) * h + 0.05 * h * math.cos(t * speed * 1.7 + i * 1.3)
+        rad = (0.16 + 0.2 * r.random()) * min(w, h) * grow * (1 + 0.07 * math.sin(t * speed * 3 + i))
+        parts.append((py, px, rad))
+    parts.sort()
+    for py, px, rad in parts:
+        sh = radial(px - rad * 0.35, py - rad * 0.45, rad * 1.35, [(0, light, a), (1, dark, a)])
+        cv.drawCircle(px, py, rad, paint(shader=sh))
+
+
+def lightning(cv, t, t0, x, y, length, seed=0, k=1.0):
+    dt = t - t0
+    if dt < 0 or dt > 0.18:
+        return
+    r = random.Random(seed)
+    pts = [(x, y)]
+    for i in range(9):
+        x += r.uniform(-60, 60) * k; y += length / 9
+        pts.append((x, y))
+    p = skia.Path(); p.moveTo(*pts[0])
+    for q in pts[1:]:
+        p.lineTo(*q)
+    al = 1 - dt / 0.18
+    cv.drawPath(p, paint('#bfe3ff', 0.5 * al, stroke=18 * k, blur=10, blend='add'))
+    cv.drawPath(p, paint('#ffffff', al, stroke=4 * k))
