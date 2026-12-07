@@ -2,7 +2,6 @@
   "account": "funteentitansgoclips2",
   "buffer_org": "6b00ff141b0e893dcb26d0d8",
   "slots_et": [
-    "14:00",
     "20:00"
   ],
   "note": "status: ready = mp4 in repo root, not scheduled yet; scheduled = in Buffer (buffer_post_id, due_at); too_short = do NOT post (Sam's rule: every video 1:03 to 1:30). Schedule ready videos oldest first.",
@@ -54,9 +53,9 @@
       "title": "Cannae: Hannibal's Perfect Trap",
       "caption": "In ONE day, Hannibal wiped out more than 50,000 Romans. ⚔️🩸\n\nHe let them walk straight into a trap… and the next morning, the survivors begged to be finished off.\n\nWould you have seen the trap coming? 👇\n\n#history #ancienthistory #hannibal #rome #cannae #stickman #animation #historytok #fyp",
       "seconds": 77.6,
-      "status": "ready",
-      "buffer_post_id": null,
-      "due_at": null
+      "status": "scheduled",
+      "buffer_post_id": "6b169acc1f6a627beb7b08d9",
+      "due_at": "2026-12-09T20:00:00-05:00"
     }
   ],
   "length_rule_seconds": [
@@ -64,5 +63,6 @@
     90
   ],
   "buffer_channel_id": "6b022a34ece6dfde5f4d44cf",
-  "buffer_channel_note": "Buffer still shows this TikTok account under its OLD name \"crazystorysfun3\". It IS @funteentitansgoclips2 (confirmed by Sam, Dec 7 2026). Always post with this channel id."
+  "buffer_channel_note": "Buffer still shows this TikTok account under its OLD name \"crazystorysfun3\". It IS @funteentitansgoclips2 (confirmed by Sam, Dec 7 2026). Always post with this channel id.",
+  "schedule_note": "1 post a day at 8:00 PM ET (Sam, Dec 7: 'only post one a day because we are low on tokens')."
 }

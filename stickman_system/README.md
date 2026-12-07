@@ -1,6 +1,6 @@
 # Stickman storytelling series: production playbook
 
-TikTok **@funteentitansgoclips2**, posted through Buffer, **2 a day at 2:00 PM and 8:00 PM ET**.
+TikTok **@funteentitansgoclips2**, posted through Buffer, **1 a day at 8:00 PM ET (Sam cut it to 1 a day on Dec 7 to save tokens)**.
 Read `STYLE.md` (series rules) before making anything. Topics: `TOPICS.md`. Post list: `queue.json`.
 Finished videos live in the repo root as `smNN_<topic>.mp4` (branch `stickman-series`); Buffer pulls them from
 `https://raw.githubusercontent.com/BamBears/tiktok-videos/stickman-series/<file>`.
@@ -52,8 +52,8 @@ bash stickman_system/setup.sh        # pip libs, narrator voice, engine -> /home
   its OLD name "crazystorysfun3"; it IS @funteentitansgoclips2 (Sam confirmed, Dec 7 2026). Always use the id, never post
   to any other channel.
 - Only videos **63 to 90 seconds** long may be scheduled (Sam's rule). Check with ffprobe; skip `too_short` ones.
-- `list_posts` (channel, status scheduled) to see which slots are taken. Fill the earliest free 2:00 PM / 8:00 PM ET
-  slots that are at least 30 min in the future with `ready` videos, oldest first. At most 8 scheduled at a time.
+- `list_posts` (channel, status scheduled) to see which slots are taken. Schedule the oldest `ready` video at 8:00 PM ET on the first day
+  with no post (at least 30 min ahead). ONE post per day.
 - `create_post`: channelId, `schedulingType: "automatic"`, `mode: "customScheduled"`,
   `dueAt: "YYYY-MM-DDT14:00:00-05:00"` (or 20:00; -04:00 during daylight time), `text`: the caption,
   `assets: [{video: {url: <raw URL>}}]`, `metadata: {tiktok: {isAiGenerated: true, title: <title>}}`.

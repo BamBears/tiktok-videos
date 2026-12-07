@@ -33,4 +33,4 @@ Set by the account owner (Sam). Every episode follows all of these.
   (`#history #stickman #animation #historytok #fyp` plus topic tags).
 - Buffer `create_post`: `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt` in America/New_York,
   `metadata.tiktok.isAiGenerated: true`, `metadata.tiktok.title` = short title.
-- Slots: **2:00 PM and 8:00 PM ET every day** (2 posts a day on this account only).
+- Slot: **8:00 PM ET, 1 post a day** (Sam, Dec 7: save tokens).
