@@ -1,7 +1,10 @@
 {
   "account": "funteentitansgoclips2",
   "buffer_org": "6b00ff141b0e893dcb26d0d8",
-  "slots_et": ["14:00", "20:00"],
+  "slots_et": [
+    "14:00",
+    "20:00"
+  ],
   "note": "status: ready = mp4 in repo root, not scheduled yet; scheduled = in Buffer (buffer_post_id, due_at). Schedule ready videos oldest first.",
   "videos": [
     {
@@ -30,6 +33,16 @@
       "title": "What happens if you fall into a black hole",
       "caption": "If you fell into a black hole, you wouldn't be crushed… you'd be turned into SPAGHETTI. 🕳️🍝\n\nAnd that's not even the strangest part.\n\nWould you cross the event horizon? 👇\n\n#science #space #blackhole #spaghettification #stickman #animation #sciencetok #fyp",
       "seconds": 65.4,
+      "status": "ready",
+      "buffer_post_id": null,
+      "due_at": null
+    },
+    {
+      "id": "sm04",
+      "file": "sm04_molasses.mp4",
+      "title": "The Great Molasses Flood, 1919",
+      "caption": "In 1919, a 25-foot wave of SYRUP killed 21 people in Boston. 🍯🌊\n\nIt moved faster than the fastest man alive… and when night fell, it turned to glue.\n\nWould you have outrun it? 👇\n\n#history #boston #molassesflood #unbelievable #stickman #animation #historytok #fyp",
+      "seconds": 65.0,
       "status": "ready",
       "buffer_post_id": null,
       "due_at": null
