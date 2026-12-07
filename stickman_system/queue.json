@@ -5,7 +5,7 @@
     "14:00",
     "20:00"
   ],
-  "note": "status: ready = mp4 in repo root, not scheduled yet; scheduled = in Buffer (buffer_post_id, due_at). Schedule ready videos oldest first.",
+  "note": "status: ready = mp4 in repo root, not scheduled yet; scheduled = in Buffer (buffer_post_id, due_at); too_short = do NOT post (Sam's rule: every video 1:03 to 1:30). Schedule ready videos oldest first.",
   "videos": [
     {
       "id": "sm01",
@@ -13,9 +13,10 @@
       "title": "Stalingrad: The Rat War",
       "caption": "The bloodiest battle in human history was fought over ONE city. 🪖❄️\n\nStreet by street, room by room… then winter hit.\n\nCould you have survived Stalingrad? 👇\n\n#history #ww2 #stalingrad #stickman #animation #historytok #fyp #foryou",
       "seconds": 31.3,
-      "status": "ready",
+      "status": "too_short",
       "buffer_post_id": null,
-      "due_at": null
+      "due_at": null,
+      "todo": "Remake Stalingrad at 63-90 s (add verified lines + scenes), then set back to ready."
     },
     {
       "id": "sm02",
@@ -47,5 +48,9 @@
       "buffer_post_id": null,
       "due_at": null
     }
+  ],
+  "length_rule_seconds": [
+    63,
+    90
   ]
 }

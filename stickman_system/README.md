@@ -51,6 +51,7 @@ bash stickman_system/setup.sh        # pip libs, narrator voice, engine -> /home
 - Organization `6b00ff141b0e893dcb26d0d8`. Find the channel whose name is **funteentitansgoclips2** with
   `list_channels`. If it is not there, do not schedule anything (the owner still has to connect it in Buffer),
   never post to any other channel, and leave the videos as `ready` in `queue.json`.
+- Only videos **63 to 90 seconds** long may be scheduled (Sam's rule). Check with ffprobe; skip `too_short` ones.
 - `list_posts` (channel, status scheduled) to see which slots are taken. Fill the earliest free 2:00 PM / 8:00 PM ET
   slots that are at least 30 min in the future with `ready` videos, oldest first. At most 8 scheduled at a time.
 - `create_post`: channelId, `schedulingType: "automatic"`, `mode: "customScheduled"`,

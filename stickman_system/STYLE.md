@@ -4,7 +4,8 @@ Set by the account owner (Sam). Every episode follows all of these.
 
 ## Format
 - Vertical 9:16, **1080x1920, 60 fps**, H.264 + AAC, no watermarks.
-- **63 to 90 seconds.** TikTok's Creator Rewards only pays for videos over 1 minute, so never go under 63 s.
+- **1:03 to 1:30 (63 to 90 seconds). Sam's rule, no exceptions.** Never schedule anything outside it
+  (TikTok's Creator Rewards also only pays for videos over 1 minute).
 - Hook in the first 2 seconds (a shocking claim or image), payoff/twist line at the end, end card with the title.
 
 ## Content
