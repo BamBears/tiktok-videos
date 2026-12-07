@@ -208,7 +208,7 @@ def stage(S):
     lights(S, F(21.0) + 1, 'dim')
     kid.wave(F(21.4), F(22.4), 'r'); ref.wave(F(23.4), F(24.4), 'l')
     # F2: Wednesday: no wave, stares, smiles (24.2 - 28.2)
-    cam.shot(F(24.2) + 1, F(28.2), (1.25, -0.7, 3.4), (KX, 4.3, 2.95), (1.15, 1.0, 3.25), (KX, 4.25, 3.0))
+    cam.shot(F(24.2) + 1, F(28.2), (1.7, -0.7, 3.4), (KX, 4.3, 2.95), (1.5, 0.6, 3.25), (KX, 4.25, 3.0))
     kid.wave(F(wt('didn\'t')), F(wt('didn\'t') + 1.0), 'r')
     ref.pose(F(25.6), head=(0, 0, 0)); ref.pose(F(26.3), head=(0.05, 0, 0.18))
     ref.expr(F(wt('smiled') - 0.05), 'creepy')
