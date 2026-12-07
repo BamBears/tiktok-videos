@@ -1,5 +1,10 @@
 # Series rules: animated stories (TikTok @funteentitansgo)
 
+## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
+- Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
+- No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
+- A new visual beat or cut every **2-3 seconds**. Hook in the first second.
+
 - **Format:** vertical 1080x1920, 24 fps, 65 to 90 seconds, H.264 + AAC, no watermarks.
 - **Look:** blocky 3D toy world: square heads with simple drawn faces (big dark eyes, blush), boxy bodies,
   bright cozy rooms (polka-dot or striped wallpaper, wood floors), soft lighting. Night = deep blue light.
@@ -8,7 +13,7 @@
   a twist in the last two lines. Creepy or funny, never gory: this is a kid-friendly spooky series.
   Previous stories: the class photo, the 3 AM ice cream truck, the mannequins, don't open the door,
   the lake that gives things back, headcount, the diamond grain, my reflection is late, the extra step. Don't repeat their twists.
-- **Voice:** Kokoro am_michael, speed 1.12 (same narrator as before).
+- **Voice:** Kokoro am_michael, speed 1.22 (same narrator as before).
 - **Captions:** one word at a time, Poppins Bold, white with a thick black outline, key words yellow, pop-in (compose.py).
 - **Sound:** synthesized only (sfx.py): soft music box + pad, whooshes on cuts, foley for actions, a sting on the twist.
 - **Caption text for TikTok:** 1-2 hook sentences with emojis, "Watch till the end 👀", a question to the viewer 👇,

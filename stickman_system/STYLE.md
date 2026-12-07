@@ -1,5 +1,10 @@
 # Series rules: stickman storytelling (TikTok @funteentitansgoclips2)
 
+## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
+- Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
+- No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
+- A new visual beat or cut every **2-3 seconds**. Hook in the first second.
+
 Set by the account owner (Sam). Every episode follows all of these.
 
 ## Format
@@ -24,7 +29,7 @@ Set by the account owner (Sam). Every episode follows all of these.
 - Camera push/shake on impacts, crossfades between scenes (0.25 s), vignette.
 
 ## Sound
-- Narrator: Kokoro **am_michael, speed 1.12** (young male, American). Same voice every episode.
+- Narrator: Kokoro **am_michael, speed 1.22** (young male, American). Same voice every episode.
 - Music and SFX are synthesized in numpy (`audio_mix.py`): original, royalty-free. **Never** use downloaded or
   copyrighted music. Duck music under the voice; loudnorm to -14 LUFS, true peak -1.5 dB.
 

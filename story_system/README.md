@@ -15,7 +15,7 @@ mkdir -p /home/claude/stories/kit && cp story_system/kit.py story_system/compose
 The scripts expect the kit in `/home/claude/stories/kit/` and each story in `/home/claude/stories/sNN/`.
 
 ## 1. Make one story (NN = next number)
-1. **Story**: pick the first unused idea in `IDEAS.md` (or write a new one in the same spirit). 13-17 short lines,
+1. **Story**: pick the first unused idea in `IDEAS.md` (or write a new one in the same spirit). 16-20 short lines with gaps of 0.1-0.15 s (see PACING in STYLE.md),
    first person, a hook in line 1, escalating weirdness, a twist in the last 2 lines. Keep it kid-safe: creepy, not gory.
 2. **Voice**: write `/home/claude/stories/sNN/script.json` (same format as `stories/s01/script.json`), then
    `python3 -I /home/claude/ep/tts.py /home/claude/stories/sNN` -> narration.wav + timings.json. Aim for 65-80 s total.
