@@ -7,7 +7,7 @@
 - **Story:** first-person kid narrator ("My mom said...", "Every year..."), a weird rule or object, 3 escalating beats,
   a twist in the last two lines. Creepy or funny, never gory: this is a kid-friendly spooky series.
   Previous stories: the class photo, the 3 AM ice cream truck, the mannequins, don't open the door,
-  the lake that gives things back, headcount, the diamond grain, my reflection is late. Don't repeat their twists.
+  the lake that gives things back, headcount, the diamond grain, my reflection is late, the extra step. Don't repeat their twists.
 - **Voice:** Kokoro am_michael, speed 1.12 (same narrator as before).
 - **Captions:** one word at a time, Poppins Bold, white with a thick black outline, key words yellow, pop-in (compose.py).
 - **Sound:** synthesized only (sfx.py): soft music box + pad, whooshes on cuts, foley for actions, a sting on the twist.

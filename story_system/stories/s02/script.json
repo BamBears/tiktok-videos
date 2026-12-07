@@ -1,0 +1,83 @@
+{
+ "say": {
+  "three...": "three,"
+ },
+ "lines": [
+  [
+   "Our stairs have thirteen steps. I know, because I count them every single night.",
+   0.45
+  ],
+  [
+   "One, two, three... all the way up to thirteen. Then I'm safe in my room.",
+   0.45
+  ],
+  [
+   "But on Monday night, I counted fourteen.",
+   0.5
+  ],
+  [
+   "I looked back down. Every step looked exactly the same.",
+   0.35
+  ],
+  [
+   "So I went down and counted again. Thirteen. I figured I was just sleepy.",
+   0.45
+  ],
+  [
+   "On Tuesday night, there were fifteen.",
+   0.4
+  ],
+  [
+   "And when I whispered fifteen, something at the bottom of the stairs whispered back.",
+   0.8
+  ],
+  [
+   "Sixteen.",
+   0.85
+  ],
+  [
+   "I ran up so fast, I skipped half the steps.",
+   0.45
+  ],
+  [
+   "On Wednesday, I made my dad count with me. Thirteen. Totally normal.",
+   0.35
+  ],
+  [
+   "He laughed and said I was being silly.",
+   0.5
+  ],
+  [
+   "But that night, I heard it. Someone counting on the stairs. Slowly. One step at a time.",
+   0.4
+  ],
+  [
+   "Fourteen. Fifteen. Sixteen.",
+   0.45
+  ],
+  [
+   "Then it stopped. Right outside my door.",
+   0.8
+  ],
+  [
+   "I didn't sleep at all.",
+   0.8
+  ],
+  [
+   "In the morning, the stairs had thirteen steps again.",
+   0.35
+  ],
+  [
+   "Because the extra step wasn't on the stairs anymore.",
+   0.45
+  ],
+  [
+   "It was in my room. Right next to my bed. Going down.",
+   0.95
+  ],
+  [
+   "And from somewhere under it, a tiny voice whispered: one.",
+   0.0
+  ]
+ ]
+}
