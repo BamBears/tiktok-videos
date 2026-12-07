@@ -1,0 +1,76 @@
+{
+ "say": {
+  "3": "three",
+  "A.M.,": "A M,"
+ },
+ "lines": [
+  [
+   "My reflection started moving one second late.",
+   0.4
+  ],
+  [
+   "It started on Monday. I waved at my mirror, and my reflection waved back. One second later.",
+   0.35
+  ],
+  [
+   "I thought I was just tired. So I tried again. Wave. Wait. Wave.",
+   0.35
+  ],
+  [
+   "I ran and got my mom. She waved at the mirror, and her reflection was perfect.",
+   0.3
+  ],
+  [
+   "But when I stood next to her, mine was still late.",
+   0.4
+  ],
+  [
+   "On Tuesday, it was two seconds late. On Wednesday, it didn't wave back at all. It just stared at me. And smiled.",
+   0.4
+  ],
+  [
+   "On Thursday, I caught it blinking while my eyes were wide open.",
+   0.4
+  ],
+  [
+   "So that night, I covered the mirror with a blanket.",
+   0.35
+  ],
+  [
+   "At 3 A.M., I heard tapping. From inside the glass.",
+   0.45
+  ],
+  [
+   "Slow. Patient. Like it was waiting for me to fall asleep.",
+   0.45
+  ],
+  [
+   "In the morning, the blanket was on the floor. And on the mirror, someone had written three words in the fog.",
+   0.3
+  ],
+  [
+   "Your turn now.",
+   0.3
+  ],
+  [
+   "And the handwriting was mine.",
+   0.45
+  ],
+  [
+   "I tried to scream, but no sound came out. I tried to touch my bed, and my hand hit glass.",
+   0.35
+  ],
+  [
+   "Because now I'm the one in the mirror.",
+   0.4
+  ],
+  [
+   "My mom hasn't noticed.",
+   0.35
+  ],
+  [
+   "And the kid out there, wearing my pajamas, waves at my mom one second early.",
+   0.0
+  ]
+ ]
+}

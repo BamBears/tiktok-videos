@@ -1,0 +1,17 @@
+# Series rules: animated stories (TikTok @funteentitansgo)
+
+- **Format:** vertical 1080x1920, 24 fps, 65 to 90 seconds, H.264 + AAC, no watermarks.
+- **Look:** blocky 3D toy world: square heads with simple drawn faces (big dark eyes, blush), boxy bodies,
+  bright cozy rooms (polka-dot or striped wallpaper, wood floors), soft lighting. Night = deep blue light.
+  Keep characters on-model across shots. One clear action per shot; cut every 2-5 seconds.
+- **Story:** first-person kid narrator ("My mom said...", "Every year..."), a weird rule or object, 3 escalating beats,
+  a twist in the last two lines. Creepy or funny, never gory: this is a kid-friendly spooky series.
+  Previous stories: the class photo, the 3 AM ice cream truck, the mannequins, don't open the door,
+  the lake that gives things back, headcount, the diamond grain, my reflection is late. Don't repeat their twists.
+- **Voice:** Kokoro am_michael, speed 1.12 (same narrator as before).
+- **Captions:** one word at a time, Poppins Bold, white with a thick black outline, key words yellow, pop-in (compose.py).
+- **Sound:** synthesized only (sfx.py): soft music box + pad, whooshes on cuts, foley for actions, a sting on the twist.
+- **Caption text for TikTok:** 1-2 hook sentences with emojis, "Watch till the end 👀", a question to the viewer 👇,
+  then `#storytime #animatedstory #3danimation #scarystory #creepystory #plottwist #horrorstory #fyp #foryou`
+  plus 1-2 topic tags. `isAiGenerated: true`.
+- **Schedule:** 1 post a day at 2:00 PM ET on funteentitansgo only.

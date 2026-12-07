@@ -1,0 +1,19 @@
+{
+  "account": "funteentitansgo",
+  "buffer_channel_id": "6b00ff47ece6dfde5f3d5d94",
+  "buffer_org": "6b00ff141b0e893dcb26d0d8",
+  "slot_et": "14:00",
+  "note": "1 post a day at 2:00 PM ET. Already scheduled before this system: Dont Open The Door (Dec 7), The Lake (Dec 8), Headcount (Dec 9).",
+  "videos": [
+    {
+      "id": "st01",
+      "file": "st01_reflection.mp4",
+      "title": "My Reflection Is Late",
+      "caption": "My reflection started moving ONE second late. 🪞😳\n\nThen two seconds… then it stopped waving back and just smiled.\n\nWatch till the end 👀 Would YOU cover your mirror? 👇\n\n#storytime #animatedstory #3danimation #scarystory #creepystory #mirror #plottwist #horrorstory #fyp #foryou",
+      "seconds": 67.2,
+      "status": "rendering",
+      "buffer_post_id": null,
+      "due_at": null
+    }
+  ]
+}
