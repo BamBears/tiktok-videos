@@ -22,7 +22,8 @@ bash stickman_system/setup.sh        # pip libs, narrator voice, engine -> /home
 3. **Scenes** -> `/home/claude/epN/epNN.py`. Copy the structure of the newest episode in `episodes/`
    (header, `wt()`, scene functions `sX(cv, t)` that are pure functions of time, `SCENES`, `NO_CAPTIONS`, `frame()`).
    Load timings with `os.path.join(os.path.dirname(os.path.abspath(__file__)), 'timings.json')`.
-   About one scene per narration line; sync actions/stamps to words with `wt('word')` (n-th repeat: `wt('word', 1)`).
+   2-3 clips (`SCENES` entries) per narration line, 30+ in total, 1.5-3 s each (STYLE.md: MORE CLIPS, MORE FUN);
+   sync actions/stamps to words with `wt('word')` (n-th repeat: `wt('word', 1)`).
 4. **Look before rendering** (fast, ~0.2 s per frame):
    ```bash
    EPDIR=/home/claude/epN EP=epNN python3 /home/claude/ep/stills.py 2,7,12,18,25,31,38,44,50,57,62 /home/claude/epN/sheet.png

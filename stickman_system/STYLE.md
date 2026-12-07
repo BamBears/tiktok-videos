@@ -1,5 +1,18 @@
 # Series rules: stickman storytelling (TikTok @funteentitansgoclips2)
 
+## MORE CLIPS, MORE FUN (Sam, Dec 7 2026 evening: "make the stickman videos more entertaining next time you make them, add more clips")
+Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae map sat on screen for 19 s). Too slow. From now on:
+- **30+ clips per video** (30+ entries in `SCENES`). Every clip **1.5-3 s**, never longer than 3.5 s (end card excepted).
+- **2-3 clips per narration line.** Show exactly what the line says, while it says it.
+- **Never the same picture twice in a row.** If a scene function is reused, change the framing hard (wide -> close-up -> map -> face).
+- **Mix clip types:** wide shot, close-up face reaction, action (charge, crash, explosion, chase), animated map with arrows,
+  big number counter or stamp, x-ray/cutaway diagram, zoom into a detail, before/after, split screen, POV.
+- **Something moves in every clip:** camera push, whip or shake, figures running or falling, particles. No still pictures.
+- **Make it fun:** a funny or relatable stickman moment about every 10 s (side-eye, panic run, "nope" face, tiny guy holding
+  a sign), "but it gets worse..." cliffhanger lines, a surprise moment in the middle.
+- **Snappy hard cuts** (`SCENES` kind `None`) with a sound hit on most cuts (whoosh, boom, thud, ding). Crossfade only for time jumps.
+- Keep each clip simple and cheap to draw: many fast, varied clips beat a few polished ones.
+
 ## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
 - Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
 - No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
