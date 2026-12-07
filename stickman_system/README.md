@@ -68,6 +68,8 @@ Write one row when starting ("Making a video: <topic>") and one when done ("Idle
 - Anton and Inter have no arrows or symbol glyphs: `→ ★ ✓` render as empty boxes. Use plain ASCII words, or draw shapes.
 - Kokoro fp16 sometimes returns empty audio for a line; `tts.py` falls back to the q8 model automatically.
 - Run TTS scripts with `python3 -I`; run the engine scripts (stills/render) without `-I` (they import stick.py).
+- audio_mix.py writes mix_raw.wav; make mix.wav with `ffmpeg -i mix_raw.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 mix.wav`.
+- `Fig.J` exists only after `draw()`; before drawing use `fig.joints()[0]`.
 - Hex colors must be 6 digits (`'#333333'`, not `'#333'`).
 - `rubble()` fills down to the screen bottom unless you pass `bottom=`.
 - Keep stamps/labels away from the caption band (y 1260-1400) and from each other; check full-size frames.

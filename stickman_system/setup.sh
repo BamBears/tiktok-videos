@@ -19,6 +19,15 @@ if [ ! -s /home/claude/tts/kokoro-fp16.onnx ] || [ ! -s /home/claude/tts/voices-
   cat q8/package/kokoro-q8.part{0..5}.bin > /home/claude/tts/kokoro-q8.onnx
   cp voices/package/voices-v1.0.bin.part0 /home/claude/tts/voices-v1.0.bin
 fi
+# Fonts (some sandboxes lack them): Anton from google/fonts, Inter 4.1 from GitHub releases
+if [ ! -s /usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf ] || [ ! -s /usr/share/fonts/opentype/inter/InterDisplay-Black.otf ]; then
+  mkdir -p /home/claude/dl/fonts /usr/share/fonts/opentype/inter /usr/share/fonts/truetype/google-fonts/ofl/anton
+  curl -sSL -o /usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf
+  curl -sSL -o /home/claude/dl/fonts/inter.zip https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip
+  unzip -o -q /home/claude/dl/fonts/inter.zip -d /home/claude/dl/fonts/inter
+  cp /home/claude/dl/fonts/inter/extras/otf/InterDisplay-Black.otf /home/claude/dl/fonts/inter/extras/otf/Inter-ExtraBold.otf /usr/share/fonts/opentype/inter/
+  fc-cache -f >/dev/null 2>&1 || true
+fi
 fc-list | grep -qi "InterDisplay-Black" || echo "WARNING: Inter Display Black font missing (captions)"
 fc-list | grep -qi "Anton" || echo "WARNING: Anton font missing (titles)"
 python3 -c "import skia, kokoro_onnx; print('engine ok')"
