@@ -24,9 +24,9 @@
       "title": "Pompeii, 79 AD",
       "caption": "These aren't statues. They're PEOPLE. 😳🌋\n\nFrozen in the second they died, almost 2,000 years ago… and one man's brain turned to glass.\n\nWould you have run or hidden? 👇\n\n#history #pompeii #ancienthistory #vesuvius #stickman #animation #historytok #fyp",
       "seconds": 66.3,
-      "status": "ready",
-      "buffer_post_id": null,
-      "due_at": null
+      "status": "posted",
+      "buffer_post_id": "6b169a6dde87428761345fce",
+      "due_at": "2026-12-07T06:37:17-05:00"
     },
     {
       "id": "sm03",
@@ -34,9 +34,9 @@
       "title": "What happens if you fall into a black hole",
       "caption": "If you fell into a black hole, you wouldn't be crushed… you'd be turned into SPAGHETTI. 🕳️🍝\n\nAnd that's not even the strangest part.\n\nWould you cross the event horizon? 👇\n\n#science #space #blackhole #spaghettification #stickman #animation #sciencetok #fyp",
       "seconds": 65.4,
-      "status": "ready",
-      "buffer_post_id": null,
-      "due_at": null
+      "status": "scheduled",
+      "buffer_post_id": "6b169a811f6a627beb7ae0ec",
+      "due_at": "2026-12-07T20:00:00-05:00"
     },
     {
       "id": "sm04",
@@ -44,9 +44,9 @@
       "title": "The Great Molasses Flood, 1919",
       "caption": "In 1919, a 25-foot wave of SYRUP killed 21 people in Boston. 🍯🌊\n\nIt moved faster than the fastest man alive… and when night fell, it turned to glue.\n\nWould you have outrun it? 👇\n\n#history #boston #molassesflood #unbelievable #stickman #animation #historytok #fyp",
       "seconds": 65.0,
-      "status": "ready",
-      "buffer_post_id": null,
-      "due_at": null
+      "status": "scheduled",
+      "buffer_post_id": "6b169a82de8742876134690f",
+      "due_at": "2026-12-08T14:00:00-05:00"
     },
     {
       "id": "sm05",
@@ -62,5 +62,7 @@
   "length_rule_seconds": [
     63,
     90
-  ]
+  ],
+  "buffer_channel_id": "6b022a34ece6dfde5f4d44cf",
+  "buffer_channel_note": "Buffer still shows this TikTok account under its OLD name \"crazystorysfun3\". It IS @funteentitansgoclips2 (confirmed by Sam, Dec 7 2026). Always post with this channel id."
 }
