@@ -1,0 +1,24 @@
+{
+ "say": {"1945.": "nineteen forty five.", "1946.": "nineteen forty six.", "6.2": "six point two", "24.": "twenty four.", "35.": "thirty five."},
+ "lines": [
+  ["This little metal ball killed two scientists, and both of them died the same way.", 0.12],
+  ["It was a sphere of plutonium, 6.2 kilograms, about the size of a softball.", 0.12],
+  ["It was built for a third atomic bomb to drop on Japan. But Japan surrendered first.", 0.12],
+  ["So the scientists at Los Alamos kept it, to test how close it could get to a chain reaction.", 0.12],
+  ["August 21st, 1945.", 0.1],
+  ["Harry Daghlian is working alone at night, stacking heavy tungsten carbide bricks around the core.", 0.12],
+  ["His hand slips. One brick drops right next to the ball. A blue flash fills the room.", 0.12],
+  ["He knocks the brick away by hand. But it is already too late.", 0.12],
+  ["His hand swelled up, and his skin peeled away. He died 25 days later. He was 24.", 0.15],
+  ["You would think they would stop. They did not.", 0.12],
+  ["May 21st, 1946.", 0.1],
+  ["Louis Slotin shows off a trick his colleagues call tickling the dragon's tail.", 0.12],
+  ["He lowers a metal shell over the core, and holds the gap open with a regular screwdriver.", 0.12],
+  ["Enrico Fermi reportedly warned him he would be dead within a year.", 0.12],
+  ["The screwdriver slips. Blue flash. A wave of heat.", 0.12],
+  ["Slotin flips the shell off, and his body blocks the room full of people behind him.", 0.12],
+  ["He tasted something sour, and threw up on the way to the hospital. His hands swelled and blistered. Then gangrene.", 0.15],
+  ["He died nine days later. He was 35. Everyone else in that room survived.", 0.3],
+  ["After that, nobody touched the core by hand again. They called it the demon core.", 0.0]
+ ]
+}
