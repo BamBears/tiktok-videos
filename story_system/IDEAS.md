@@ -2,7 +2,7 @@
 
 - [x] My Reflection Is Late: my reflection waves a second late... then I'm the one in the mirror (st01)
 - [x] The Extra Step: our stairs have 13 steps. Last night I counted 14. Tonight 15. Something is on the last one, counting with me. (st02)
-- [ ] The Lunch Swap: a new kid trades lunches every day. Each day the lunch is my mom's cooking... from a day that hasn't happened yet.
+- [x] The Lunch Swap: a new kid trades lunches every day. Each day the lunch is my mom's cooking... from a day that hasn't happened yet. (st03)
 - [ ] Grandma's Rule: never answer when someone calls your name from the kitchen after 10 PM. My brother answered.
 - [ ] The Babysitter Who Never Blinks: she never blinks, never eats, and knows where everything is in our house. Mom never hired a babysitter.
 - [ ] The Library Book: the book I borrowed has my name in the due-date card. Signed 40 years ago.

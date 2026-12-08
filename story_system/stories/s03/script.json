@@ -1,0 +1,25 @@
+{
+ "say": {},
+ "lines": [
+  ["A new kid at my school traded lunches with me every day. And every day, his lunch was made by my mom.", 0.12],
+  ["His name was Owen. He wore a big blue cap, and he never took it off.", 0.12],
+  ["On Monday, he had a peanut butter sandwich, cut into little stars. Exactly how my mom makes them.", 0.12],
+  ["On Tuesday, it was her spaghetti. In my old dinosaur lunch box. The one I lost last summer.", 0.12],
+  ["On Wednesday, it was meatloaf. With a little note on top, in my mom's handwriting.", 0.1],
+  ["It said: Happy birthday, buddy. But my birthday isn't until next Friday.", 0.15],
+  ["That night, I asked Mom if she knew a kid named Owen. She said, never heard of him.", 0.1],
+  ["Then she smiled and said, guess what I'm making for your birthday? Meatloaf.", 0.15],
+  ["On Thursday, I followed Owen after lunch. He went straight into the janitor's closet.", 0.12],
+  ["I opened the door. He was gone. There was just a calendar on the wall.", 0.1],
+  ["Every day was crossed out in red. All the way to next Friday. My birthday.", 0.15],
+  ["On Friday, Owen sat down and pushed his lunch box over. No swap this time.", 0.1],
+  ["Inside was a slice of birthday cake, with ten candles.", 0.12],
+  ["I asked him, who are you?", 0.15],
+  ["He took off his cap.", 0.2],
+  ["He had my face. My red hair. He was me. Just one week older.", 0.15],
+  ["He leaned in and whispered: whatever you do, don't eat the birthday meatloaf.", 0.15],
+  ["Then he walked back into the closet. And the door clicked shut.", 0.3],
+  ["That was a week ago. Today is my birthday. And Mom just called me down for dinner.", 0.3],
+  ["It smells like meatloaf.", 0.6]
+ ]
+}
