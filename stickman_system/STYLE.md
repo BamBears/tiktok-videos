@@ -18,6 +18,12 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
 - A new visual beat or cut every **2-3 seconds**. Hook in the first second.
 
+## ENERGY (Sam, Dec 8 2026: wants every video "more energetic", "more talking", like the Stalingrad/Hitler sample: "entertaining and good", and "add more stuff so the whole thing doesn't seem dull")
+- Write like the ep01 Stalingrad script: shocking one-line hook, then SHORT punchy lines (6-14 words), one fact or beat per line, a fun/dark nickname or "wait for it" turn, a twist last line.
+- Aim for 14-20 lines in 65-80 s. Narrator talks nearly nonstop; no slow or empty stretches.
+- Add MORE STUFF on screen: a new visual every 2 s, camera zooms/shakes on big moments, a big number counter or label popping in for each key stat, bonus gags (props, reactions, little stick characters panicking), sound effects on every beat, music that builds.
+- Never a static or talky-only scene. If a shot would feel dull, cut it or add motion.
+
 Set by the account owner (Sam). Every episode follows all of these.
 
 ## Format
