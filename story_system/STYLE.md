@@ -6,12 +6,19 @@
 - The very first second must hook: a thrilling or intriguing image/line (a creepy text, someone floating, a dare, a romantic-but-wrong moment). Kid-safe, no explicit content.
 - Genres allowed: scary, thrilling, romantic-thriller, mystery. Keep 1 story a day at 2:00 PM ET.
 
+## VARIETY + QUALITY (Sam, Dec 11 2026: "do more topics, something unique", "increase the quality", "1:03 to 2:00")
+- NOT only scary. Rotate genres every video: funny, wholesome, adventure, romantic, sci-fi, mystery, thriller, weird-world (see IDEAS.md VARIETY RULE). At most 1 scary story in every 4. Unique high-concept hooks, e.g. "Everything in this town is tall but I was born super short".
+- Length 63-120 s: plan 22-34 lines at pace 1.22. Longer stories need 4+ beats and a real payoff; every 15 s something visually new (new location, new character, big event).
+- QUALITY: render at samples=3 (not 2), richer sets (props on every surface, decorated walls, lights with warm/cool contrast, sky and horizon in every outdoor shot), 2-3 supporting characters with different colors/hair, varied camera moves (chase, crane/pull-back, close-up, over-the-shoulder), expressive faces on every line, scale gags (tall vs short, giant vs tiny).
+- Check stills for EVERY shot before the full render; fix dark/empty shots (light faces with an extra area light), characters hidden or off-screen, and floating props.
+- Voice: am_adam, expressive (CAPS words, per-line speeds).
+
 ## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
 - Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
 - No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
 - A new visual beat or cut every **2-3 seconds**. Hook in the first second.
 
-- **Format:** vertical 1080x1920, 24 fps, 65 to 90 seconds, H.264 + AAC, no watermarks.
+- **Format:** vertical 1080x1920, 24 fps, **63 to 120 seconds (1:03 to 2:00; Sam, Dec 11 2026)**, H.264 + AAC, no watermarks.
 - **Look:** blocky 3D toy world: square heads with simple drawn faces (big dark eyes, blush), boxy bodies,
   bright cozy rooms (polka-dot or striped wallpaper, wood floors), soft lighting. Night = deep blue light.
   Keep characters on-model across shots. One clear action per shot; cut every 2-5 seconds.

@@ -2,7 +2,7 @@
 
 TikTok **@funteentitansgo**, posted through Buffer, **1 a day at 2:00 PM ET**.
 Look: blocky 3D toy characters (square heads with drawn faces) in cozy, colorful sets, rendered in Blender (Cycles).
-Story: a short creepy-or-funny first-person tale with a twist ending, 65 to 90 seconds, captions one word at a time.
+Story: a short creepy-or-funny first-person tale (NOT only scary: rotate funny, wholesome, adventure, romantic, sci-fi, mystery) with a twist or payoff, 63 to 120 seconds, captions one word at a time.
 Read `STYLE.md` first. Ideas: `IDEAS.md`. Post list: `queue.json`. Finished videos go in the repo root as `stNN_<slug>.mp4`
 on branch `stickman-series` (Buffer pulls `https://raw.githubusercontent.com/BamBears/tiktok-videos/stickman-series/<file>`).
 
@@ -18,7 +18,7 @@ The scripts expect the kit in `/home/claude/stories/kit/` and each story in `/ho
 1. **Story**: pick the first unused idea in `IDEAS.md` (or write a new one in the same spirit). 16-20 short lines with gaps of 0.1-0.15 s (see PACING in STYLE.md),
    first person, a hook in line 1, escalating weirdness, a twist in the last 2 lines. Keep it kid-safe: creepy, not gory.
 2. **Voice**: write `/home/claude/stories/sNN/script.json` (same format as `stories/s01/script.json`), then
-   `python3 -I /home/claude/ep/tts.py /home/claude/stories/sNN` -> narration.wav + timings.json. Aim for 65-80 s total.
+   `python3 -I /home/claude/ep/tts.py /home/claude/stories/sNN` -> narration.wav + timings.json. Aim for 70-110 s total (min 63, max 120).
 3. **Staging**: copy `stories/s01/s01.py` to `sNN.py` and rewrite `build()` (set, props, characters, lights) and `stage()`
    (one `cam.shot()` per beat, actions keyed to `wt('word')`). Kit API (`kit.py`):
    - `Char(name, x, y, face_dir, skin, shirt, pants, hair=short|long|bun|spiky|curly|cap, hair_col, kid=True)`;
@@ -33,7 +33,7 @@ The scripts expect the kit in `/home/claude/stories/kit/` and each story in `/ho
 4. **Look before rendering**: `python3 sNN.py still 25,145,300,...` (one frame per shot) -> `stills/`, open them with Read.
    Check: faces visible and facing the right way, nobody hidden by accident, camera not inside a wall or a head,
    no grey void (front wall exists), key action readable. Fix and repeat.
-5. **Render** (~4 s per frame, ~100 min for 70 s): `python3 sNN.py render 1 <last frame>` writes `frames/f_####.png`
+5. **Render** (~5 s per frame at samples=3; a 100 s story = about 3 h; the render resumes if interrupted): `python3 sNN.py render 1 <last frame>` writes `frames/f_####.png`
    and skips frames that already exist, so it can be re-run after an interruption. Run it in the background and keep
    working with tool calls (polling `ls frames | wc -l`); background processes die a few minutes after a reply ends.
 6. **Sound**: copy `stories/s01/audio.py`, change the cues (whooshes on cuts, taps, steps, stings), run it -> mix.wav.
