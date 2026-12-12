@@ -1,0 +1,119 @@
+{
+ "say": {
+  "1917.": "nineteen seventeen.",
+  "9:04,": "nine oh four,",
+  "TNT,": "T N T,",
+  "12,000": "twelve thousand",
+  "9,000": "nine thousand",
+  "2": "two",
+  "1,700": "seventeen hundred",
+  "25,000": "twenty five thousand"
+ },
+ "lines": [
+  [
+   "This city was about to be hit by the biggest man made BLAST the world had ever seen.",
+   0.12,
+   1.2
+  ],
+  [
+   "Halifax, Canada. December 1917. The harbor is packed with war ships.",
+   0.12,
+   1.26
+  ],
+  [
+   "A French ship called the Mont Blanc is sailing in... and it is basically a floating BOMB.",
+   0.12,
+   1.15
+  ],
+  [
+   "TNT, picric acid, and barrels of fuel stacked right on the deck!",
+   0.12,
+   1.32
+  ],
+  [
+   "Then another ship comes the wrong way. CRUNCH!",
+   0.12,
+   1.3
+  ],
+  [
+   "Sparks. Fire. The crew jumps into lifeboats and rows like crazy!",
+   0.12,
+   1.35
+  ],
+  [
+   "But nobody on shore knows what is inside.",
+   0.12,
+   1.02
+  ],
+  [
+   "So people walk down to watch. Kids press their faces against the windows.",
+   0.12,
+   1.2
+  ],
+  [
+   "One man DOES know. Vince Coleman, a railway dispatcher.",
+   0.12,
+   1.2
+  ],
+  [
+   "He could run. Instead he stays, and taps out a warning to stop an incoming train.",
+   0.12,
+   1.15
+  ],
+  [
+   "His message ends with one word... Goodbye.",
+   0.15,
+   1.0
+  ],
+  [
+   "9:04, the ship EXPLODES!",
+   0.15,
+   1.05
+  ],
+  [
+   "Streets flattened. 12,000 buildings wrecked or damaged!",
+   0.12,
+   1.3
+  ],
+  [
+   "The anchor flew over 2 MILES!",
+   0.12,
+   1.3
+  ],
+  [
+   "Every window turns into knives. Hundreds of people are blinded by flying glass.",
+   0.12,
+   1.08
+  ],
+  [
+   "Then a giant WAVE drags people into the harbor.",
+   0.12,
+   1.3
+  ],
+  [
+   "More than 1,700 dead. 9,000 hurt.",
+   0.15,
+   1.05
+  ],
+  [
+   "And it gets WORSE. The very next day... a blizzard.",
+   0.12,
+   1.1
+  ],
+  [
+   "25,000 people are left without real shelter, in the freezing cold.",
+   0.12,
+   1.18
+  ],
+  [
+   "Boston rushed a train full of help.",
+   0.3,
+   1.2
+  ],
+  [
+   "And to this day, every Christmas, Halifax sends Boston a giant TREE to say thank you.",
+   0.0,
+   1.05
+  ]
+ ]
+}

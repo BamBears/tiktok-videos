@@ -44,7 +44,7 @@
    "title": "The Great Molasses Flood, 1919",
    "caption": "In 1919, a 25-foot wave of SYRUP killed 21 people in Boston. \ud83c\udf6f\ud83c\udf0a\n\nIt moved faster than the fastest man alive\u2026 and when night fell, it turned to glue.\n\nWould you have outrun it? \ud83d\udc47\n\n#history #boston #molassesflood #unbelievable #stickman #animation #historytok #fyp",
    "seconds": 65.0,
-   "status": "scheduled",
+   "status": "posted",
    "buffer_post_id": "6b169a82de8742876134690f",
    "due_at": "2026-12-08T14:00:00-05:00"
   },
@@ -54,7 +54,7 @@
    "title": "Cannae: Hannibal's Perfect Trap",
    "caption": "In ONE day, Hannibal wiped out more than 50,000 Romans. \u2694\ufe0f\ud83e\ude78\n\nHe let them walk straight into a trap\u2026 and the next morning, the survivors begged to be finished off.\n\nWould you have seen the trap coming? \ud83d\udc47\n\n#history #ancienthistory #hannibal #rome #cannae #stickman #animation #historytok #fyp",
    "seconds": 77.6,
-   "status": "scheduled",
+   "status": "posted",
    "buffer_post_id": "6b169acc1f6a627beb7b08d9",
    "due_at": "2026-12-09T20:00:00-05:00"
   },
@@ -64,9 +64,19 @@
    "title": "The Demon Core",
    "caption": "This little metal ball killed TWO scientists\u2026 the exact same way. \u2622\ufe0f\ud83d\udc80\n\nOne dropped a brick. One used a screwdriver. Both saw a blue flash.\n\nWould you have stood in that room? \ud83d\udc47\n\n#history #science #demoncore #manhattanproject #stickman #animation #historytok #fyp",
    "seconds": 80.8,
-   "status": "scheduled",
+   "status": "posted",
    "buffer_post_id": "6b17c0923a424db25f232d43",
    "due_at": "2026-12-10T20:00:00-05:00"
+  },
+  {
+   "id": "sm07",
+   "file": "sm07_halifax.mp4",
+   "title": "The Halifax Explosion, 1917",
+   "caption": "People walked down to WATCH a burning ship\u2026 they had no idea it was a floating bomb. \ud83d\udca5\ud83d\udea2\n\nThe biggest man-made blast the world had ever seen, and one man stayed behind to send a warning.\n\nWould you have gone to watch? \ud83d\udc47\n\n#history #halifax #halifaxexplosion #ww1 #stickman #animation #historytok #fyp",
+   "seconds": 69.5,
+   "status": "ready",
+   "buffer_post_id": null,
+   "due_at": null
   }
  ],
  "length_rule_seconds": [
@@ -75,5 +85,5 @@
  ],
  "buffer_channel_id": "6b022a34ece6dfde5f4d44cf",
  "buffer_channel_note": "Buffer still shows this TikTok account under its OLD name \"crazystorysfun3\". It IS @funteentitansgoclips2 (confirmed by Sam, Dec 7 2026). Always post with this channel id.",
- "schedule_note": "1 post a day at 8:00 PM ET (Sam, Dec 7: 'only post one a day because we are low on tokens')."
+ "schedule_note": "2 posts a day at 12:00 PM and 8:00 PM ET (Sam, Dec 11 2026)."
 }

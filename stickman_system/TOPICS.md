@@ -10,9 +10,9 @@ Take the first unchecked topic in the queue, rotating categories. Add new ideas 
 - sm04 The Great Molasses Flood, Boston 1919 (unbelievable)
 - sm05 Battle of Cannae, 216 BC (ancient)
 - sm06 The Demon Core, 1945-46 (science)
+- sm07 The Halifax Explosion, 1917 (unbelievable)
 
 ## Queue (take from the top)
-- [ ] The Halifax Explosion, 1917: biggest man-made blast before the atomic bomb (unbelievable)
 - [ ] Siege of Leningrad, 872 days: 1941-44 (war)
 - [ ] Hannibal crossing the Alps with war elephants, 218 BC (ancient)
 - [ ] What happens to your body in space without a suit (science)
