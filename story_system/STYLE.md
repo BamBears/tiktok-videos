@@ -13,6 +13,17 @@
 - Check stills for EVERY shot before the full render; fix dark/empty shots (light faces with an extra area light), characters hidden or off-screen, and floating props.
 - Voice: am_adam, expressive (CAPS words, per-line speeds).
 
+## ANIMATION LOOK = THE STAIRS STORY (Sam, Dec 12 2026: "make the blocky animations like the one you made with the stairs, I liked how that was animated, and use the new voice we chose")
+Reference: stories/s02/s02.py ("The Extra Step"). This is now THE standard for every blocky story, on both accounts. It overrides the lighter t01 test look. Copy its approach:
+- Render at samples=4 (as s02 does), not 2-3. Use the same kit (kit.py, compose.py, sfx.py) and its helpers (go/climb walking and running, door_anim, lights modes, vis).
+- Rich, fully built sets: patterned walls, plank floors, props on every surface, a clearly shaped location per beat (bedroom, stair hall, landing) with real depth. Outdoor/open-world scenes get the same density (ground, path, trees, houses, sky) while keeping the s02 character and camera quality.
+- Characters actually ACT in 3D: walking up/down, running, climbing, opening doors, turning, reacting. Not floating or static. Feet and hands move, faces change per line.
+- Lots of cuts: s02 has about 24 cuts in 66 s (one every ~2.5 s). Each cut has its own camera angle: wide, chase, over-the-shoulder, close-up on a prop or face. Cut times tied to words in timings.json (the wt()/LS() pattern in s02.py).
+- Lighting changes tell the story (warm to cold, lights flicker or go out, one bright door in the dark).
+- Sound built the same way as stories/s02/audio.py: foley on every action, whoosh on cuts, sting on the twist.
+- Voice: ALWAYS Kokoro am_adam (the chosen voice) with per-line speeds, never the old voice. Check tts.py output is am_adam before rendering.
+- Before the full render, render stills of every shot and compare to s02 quality. If a shot looks flatter than s02, rebuild it.
+
 ## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
 - Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
 - No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.

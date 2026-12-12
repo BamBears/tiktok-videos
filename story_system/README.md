@@ -48,3 +48,7 @@ One post per day at **2:00 PM ET**: `list_posts` (that channel, status scheduled
 then `create_post` with `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: "YYYY-MM-DDT14:00:00-05:00"`,
 `text`: caption, `assets: [{video: {url: <raw URL>}}]`, `metadata: {tiktok: {isAiGenerated: true, title: <title>}}`.
 Never touch posts on other channels. Record `buffer_post_id`/`due_at`/`status: "scheduled"` in `queue.json` and push.
+
+
+## Look reference (Sam, Dec 12 2026)
+All blocky stories must match the animation quality and style of stories/s02 (the stairs story): samples=4, detailed sets, real character acting, a cut every ~2.5 s, voice am_adam. See STYLE.md "ANIMATION LOOK".
