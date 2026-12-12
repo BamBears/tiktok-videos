@@ -13,7 +13,7 @@
   a twist in the last two lines. Creepy or funny, never gory: this is a kid-friendly spooky series.
   Previous stories: the class photo, the 3 AM ice cream truck, the mannequins, don't open the door,
   the lake that gives things back, headcount, the diamond grain, my reflection is late, the extra step, the lunch swap. Don't repeat their twists.
-- **Voice:** Kokoro am_michael, speed 1.22 (same narrator as before).
+- **Voice:** Kokoro **am_adam** (Sam picked it Dec 11 2026), base speed 1.22. See EXPRESSIVE below.
 - **Captions:** one word at a time, Poppins Bold, white with a thick black outline, key words yellow, pop-in (compose.py).
 - **Sound:** synthesized only (sfx.py): soft music box + pad, whooshes on cuts, foley for actions, a sting on the twist.
 - **Caption text for TikTok:** 1-2 hook sentences with emojis, "Watch till the end 👀", a question to the viewer 👇,

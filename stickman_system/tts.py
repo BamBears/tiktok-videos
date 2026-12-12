@@ -12,7 +12,7 @@ import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
 TTS = '/home/claude/tts/'
-VOICE = 'am_michael'      # series narrator: young male, warm, American. Never change it.
+VOICE = 'am_adam'         # series narrator (Sam picked voice #2, Dec 11 2026). Very expressive delivery: see EXPRESSIVE in STYLE.md.
 SPEED = 1.22          # Sam (Dec 7): faster, more talking. A script can override with "speed".
 LEAD_IN = 0.25            # silence before the first word
 TAIL = 1.2                # silence after the last word
@@ -36,14 +36,16 @@ def main(epdir):
     out = [np.zeros(int(LEAD_IN * sr), np.float32)]
     t = LEAD_IN
     lines = []
-    for caption, gap in spec['lines']:
+    for item in spec['lines']:
+        caption, gap = item[0], item[1]
+        lspeed = item[2] if len(item) > 2 else speed   # optional 3rd value: this line's own speed (slow = dramatic, fast = panic)
         cap_words = caption.split()
         sp_chunks = [say.get(w, w) for w in cap_words]
         spoken = ' '.join(sp_chunks)
-        a, sr = k.create(spoken, voice=VOICE, speed=speed, lang='en-us')
+        a, sr = k.create(spoken, voice=spec.get('voice', VOICE), speed=lspeed, lang='en-us')
         if len(a) < 0.3 * sr:  # rare fp16 glitch (empty audio): fall back to the int8 model
             k8 = k8 or Kokoro(TTS + 'kokoro-q8.onnx', TTS + 'voices-v1.0.bin')
-            a, sr = k8.create(spoken, voice=VOICE, speed=speed, lang='en-us')
+            a, sr = k8.create(spoken, voice=spec.get('voice', VOICE), speed=lspeed, lang='en-us')
             print('  (fallback model for:', caption, ')')
         a = trim(a.astype(np.float32), sr)
         dur = len(a) / sr

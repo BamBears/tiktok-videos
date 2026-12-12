@@ -13,6 +13,11 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - **Snappy hard cuts** (`SCENES` kind `None`) with a sound hit on most cuts (whoosh, boom, thud, ding). Crossfade only for time jumps.
 - Keep each clip simple and cheap to draw: many fast, varied clips beat a few polished ones.
 
+## EXPRESSIVE VOICE (Sam, Dec 11 2026: "make sure the voice is very expressive")
+- Write for performance: ALL-CAPS the one word to hit, "!" and "?" for reactions, "..." and em dashes for a beat, short shocked fragments.
+- Vary each line's speed with the optional 3rd value in script.json lines: ["text", gap, 1.0] slow/dramatic (reveals, twist), 1.3-1.4 for panic/hype lines, 1.22 default.
+- Never read a whole video in one flat tone: at least 3 lines slowed for drama and 3 sped up for energy.
+
 ## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
 - Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
 - No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
