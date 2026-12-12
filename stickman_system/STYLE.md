@@ -18,6 +18,12 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - Vary each line's speed with the optional 3rd value in script.json lines: ["text", gap, 1.0] slow/dramatic (reveals, twist), 1.3-1.4 for panic/hype lines, 1.22 default.
 - Never read a whole video in one flat tone: at least 3 lines slowed for drama and 3 sped up for energy.
 
+## DETAIL IN THE BACKGROUND (Sam, Dec 11 2026: "i mean like detail in the background")
+- No scene is a flat color with one figure. Every scene needs 3+ background layers: sky (stars/moon/clouds/glow), far mountains or skyline, mid-ground (forests, tents, army silhouettes, buildings, aqueducts, smoke, distant fires), and a textured ground (stones, tracks, grass lines, footprints, dropped props).
+- Match the place and era: tents + torches for a camp, columns + roofs for Rome, snow-capped ridges + pines for the Alps, ruins + smoke for war.
+- Add small moving touches in the background (flags, snow, flickering fire, drifting smoke).
+- Reference: /home/claude/t02/t02.py helpers `ridge`, `forest`, `tent`, `army_sil`, `arches`, `ground_detail` (copied into episodes/t02_reference/).
+
 ## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
 - Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
 - No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.

@@ -1,0 +1,8 @@
+{"say": {"218": "two eighteen", "BC.": "B C.", "37": "thirty-seven"},
+ "lines": [
+  ["218 BC. One man marched WAR ELEPHANTS over the ALPS!", 0.1, 1.15],
+  ["Hannibal. Rome's worst nightmare.", 0.12, 1.0],
+  ["37 elephants. Snow. Cliffs. FREEZING cold.", 0.1, 1.3],
+  ["He lost half his army on the way!", 0.15, 1.35],
+  ["And then... he CRUSHED Rome anyway.", 0.0, 0.95]
+ ]}
