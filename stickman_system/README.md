@@ -13,7 +13,7 @@ bash stickman_system/setup.sh        # pip libs, narrator voice, engine -> /home
 ## 1. Make one episode (N = next number, e.g. 5 -> ep05, sm05)
 1. **Topic + research.** First unchecked topic in `TOPICS.md`. Search the web, verify every number/date/death toll
    in 2 sources. Write down the facts with sources before writing the script.
-2. **Script** -> `/home/claude/epN/script.json` (format in `tts.py`): 14-18 short punchy lines, gaps 0.1-0.15 s, 65-80 s total (see PACING in STYLE.md).
+2. **Script** -> `/home/claude/epN/script.json` (format in `tts.py`): 14-18 natural, full sentences, gap 0, 65-80 s total (see NATURAL VOICE and PACING in STYLE.md).
    Line 1 is the hook. Gruesome but true. End on a twist line. Numbers that TTS misreads go in `"say"`.
    ```bash
    mkdir -p /home/claude/epN && python3 -I /home/claude/ep/tts.py /home/claude/epN

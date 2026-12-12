@@ -13,10 +13,11 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - **Snappy hard cuts** (`SCENES` kind `None`) with a sound hit on most cuts (whoosh, boom, thud, ding). Crossfade only for time jumps.
 - Keep each clip simple and cheap to draw: many fast, varied clips beat a few polished ones.
 
-## EXPRESSIVE VOICE (Sam, Dec 11 2026: "make sure the voice is very expressive")
-- Write for performance: ALL-CAPS the one word to hit, "!" and "?" for reactions, "..." and em dashes for a beat, short shocked fragments.
-- Vary each line's speed with the optional 3rd value in script.json lines: ["text", gap, 1.0] slow/dramatic (reveals, twist), 1.3-1.4 for panic/hype lines, 1.22 default.
-- Never read a whole video in one flat tone: at least 3 lines slowed for drama and 3 sped up for energy.
+## NATURAL VOICE (Sam, Dec 12 2026: "talk normally", "like your pausing between each phrase"). Beats any older voice or line-length rule below.
+- Write it the way a person tells a friend a crazy story: full, flowing sentences joined with "and", "so", "but".
+- No choppy fragments ("Sparks. Fire."), no "..." or dashes, no ALL-CAPS words in the script (stamps on screen can stay in caps).
+- One steady speed (1.22) and no added gaps; tts.py enforces both and trims the pauses.
+- Still energetic: the energy comes from the facts, the visuals and the sound.
 
 ## DETAIL IN THE BACKGROUND (Sam, Dec 11 2026: "i mean like detail in the background")
 - No scene is a flat color with one figure. Every scene needs 3+ background layers: sky (stars/moon/clouds/glow), far mountains or skyline, mid-ground (forests, tents, army silhouettes, buildings, aqueducts, smoke, distant fires), and a textured ground (stones, tracks, grass lines, footprints, dropped props).
@@ -25,12 +26,12 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - Reference: /home/claude/t02/t02.py helpers `ridge`, `forest`, `tent`, `army_sil`, `arches`, `ground_detail` (copied into episodes/t02_reference/).
 
 ## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
-- Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
+- Narrator speed **1.22** (tts.py default). No pauses between lines (see NATURAL VOICE).
 - No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
 - A new visual beat or cut every **2-3 seconds**. Hook in the first second.
 
 ## ENERGY (Sam, Dec 8 2026: wants every video "more energetic", "more talking", like the Stalingrad/Hitler sample: "entertaining and good", and "add more stuff so the whole thing doesn't seem dull")
-- Write like the ep01 Stalingrad script: shocking one-line hook, then SHORT punchy lines (6-14 words), one fact or beat per line, a fun/dark nickname or "wait for it" turn, a twist last line.
+- Write like the ep01 Stalingrad script: shocking one-line hook, then full flowing sentences, one fact or beat per line, a fun/dark nickname or "wait for it" turn, a twist last line.
 - Aim for 14-20 lines in 65-80 s. Narrator talks nearly nonstop; no slow or empty stretches.
 - Add MORE STUFF on screen: a new visual every 2 s, camera zooms/shakes on big moments, a big number counter or label popping in for each key stat, bonus gags (props, reactions, little stick characters panicking), sound effects on every beat, music that builds.
 - Never a static or talky-only scene. If a shot would feel dull, cut it or add motion.

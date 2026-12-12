@@ -12,7 +12,7 @@ import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
 TTS = '/home/claude/tts/'
-VOICE = 'am_adam'         # series narrator (Sam picked voice #2, Dec 11 2026). Very expressive delivery: see EXPRESSIVE in STYLE.md.
+VOICE = 'am_adam'         # series narrator (Sam picked voice #2, Dec 11 2026). Very expressive delivery: see NATURAL VOICE in STYLE.md.
 SPEED = 1.22          # Sam (Dec 7): faster, more talking. A script can override with "speed".
 LEAD_IN = 0.25            # silence before the first word
 TAIL = 1.2                # silence after the last word
@@ -24,6 +24,22 @@ def trim(a, sr, thr=0.012, pad=0.03):
         return a
     s = max(0, idx[0] - int(pad * sr)); e = min(len(a), idx[-1] + int(pad * sr))
     return a[s:e]
+
+
+def squeeze(a, sr, thr=0.02, longest=0.11, keep=0.06):
+    """Cut the voice model's own pauses (at commas, periods) down to `keep` seconds."""
+    h = int(0.01 * sr)
+    q = [np.abs(a[i:i + h]).max() < thr for i in range(0, len(a), h)]
+    cut = np.ones(len(a), bool); i = 0
+    while i < len(q):
+        j = i
+        while j < len(q) and q[j]:
+            j += 1
+        if (j - i) * 0.01 > longest:
+            half = int(keep / 2 * sr)
+            cut[i * h + half: j * h - half] = False
+        i = max(j, i + 1)
+    return a[cut]
 
 
 def main(epdir):
@@ -38,7 +54,8 @@ def main(epdir):
     lines = []
     for item in spec['lines']:
         caption, gap = item[0], item[1]
-        lspeed = item[2] if len(item) > 2 else speed   # optional 3rd value: this line's own speed (slow = dramatic, fast = panic)
+        lspeed = speed   # one steady speed for every line (Sam, Dec 12: talk normally); a 3rd value is ignored
+        gap = min(gap, 0.02)   # no added pause between lines
         cap_words = caption.split()
         sp_chunks = [say.get(w, w) for w in cap_words]
         spoken = ' '.join(sp_chunks)
@@ -47,7 +64,7 @@ def main(epdir):
             k8 = k8 or Kokoro(TTS + 'kokoro-q8.onnx', TTS + 'voices-v1.0.bin')
             a, sr = k8.create(spoken, voice=spec.get('voice', VOICE), speed=lspeed, lang='en-us')
             print('  (fallback model for:', caption, ')')
-        a = trim(a.astype(np.float32), sr)
+        a = squeeze(trim(a.astype(np.float32), sr, pad=0.015), sr)
         dur = len(a) / sr
         weights = []
         for chunk, cw in zip(sp_chunks, cap_words):
