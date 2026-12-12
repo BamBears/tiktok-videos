@@ -1,0 +1,29 @@
+{
+ "say": {},
+ "lines": [
+  ["Everything in this town is TALL. And I was born super short.", 0.12],
+  ["My front door? Forty feet high. I just walk in through the crack underneath.", 0.12],
+  ["The mailboxes are skyscrapers. And the dogs are the size of BUSES.", 0.12],
+  ["Yesterday, one licked me. I was wet for three hours.", 0.12, 1.18],
+  ["At school, I climb a ladder made of pencils, just to reach my desk.", 0.1],
+  ["And in gym class, we play basketball. I'm usually the ball.", 0.15],
+  ["My mom is ninety feet tall. My dad is a hundred and two.", 0.1],
+  ["So why am I the size of a juice box?", 0.15, 1.12],
+  ["Then this morning, the great town bell got stuck.", 0.12],
+  ["It's the bell that wakes everybody up. No bell, and the whole town falls asleep. FOREVER.", 0.12],
+  ["The mayor tried to fix it. Too big. My dad tried. WAY too big.", 0.12],
+  ["The problem was one tiny acorn, jammed deep inside the gears.", 0.12],
+  ["And only one person in town was small enough to get in there.", 0.15],
+  ["Everybody looked down. At ME.", 0.25, 1.05],
+  ["I squeezed through the keyhole. I jumped across the gears. My heart was POUNDING.", 0.1, 1.27],
+  ["The acorn would not budge. And the big gear was about to squish me.", 0.1, 1.27],
+  ["So I kicked it, as hard as my tiny leg could kick.", 0.2],
+  ["BONG! The bell rang so loud, it blew my hair back.", 0.12],
+  ["The whole town woke up cheering. The mayor lifted me up on one finger.", 0.12],
+  ["He said: kid, you're not too small. This town was just missing someone your size.", 0.15, 1.18],
+  ["Then he gave me my very own door. A tiny one. With my name on it.", 0.12],
+  ["Inside was a tiny bed, a tiny chair, and a tiny cake.", 0.15],
+  ["Now every morning, I'm the one who wakes up the giants.", 0.2],
+  ["But that dog still licks me. Every. Single. Day.", 0.3, 1.15]
+ ]
+}

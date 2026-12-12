@@ -4,7 +4,7 @@
 - [x] My Reflection Is Late: my reflection waves a second late... then I'm the one in the mirror (st01)
 - [x] The Extra Step: our stairs have 13 steps. Last night I counted 14. Tonight 15. Something is on the last one, counting with me. (st02)
 - [x] The Lunch Swap: a new kid trades lunches every day. Each day the lunch is my mom's cooking... from a day that hasn't happened yet. (st03)
-- [ ] [FUNNY/WEIRD WORLD] Everything in This Town Is Tall: doors, chairs, even the dogs are giant, and I was born super short. Today I find out why the town was built for giants (sweet twist: I'm the first kid the giants ever wanted to keep).
+- [x] [FUNNY/WEIRD WORLD] Everything in This Town Is Tall: doors, chairs, even the dogs are giant, and I was born super short. Today I find out why the town was built for giants (sweet twist: I'm the first kid the giants ever wanted to keep). (st04)
 - [ ] [WHOLESOME] The Tiny Mayor: I'm 6 inches tall in a normal-sized town and nobody noticed. I became mayor of the sidewalk ants, then the ants needed me to save the town from a rainstorm.
 - [ ] [ADVENTURE] The Map in My Cereal Box: a treasure map came free with my cereal. Follow it across the whole open world: beach, jungle, volcano, and the treasure is something unexpected.
 - [ ] [COMEDY] I Swapped Bodies With My Dog for a Day: he's way better at being me than I am (he gets A's, makes friends, wins the class election).
