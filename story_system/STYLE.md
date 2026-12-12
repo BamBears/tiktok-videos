@@ -39,3 +39,17 @@ Follow its hook templates, "stakes in 3 seconds", micro-twist every 5-8 s, tiny 
 
 ## NO VIEWER QUESTIONS (Sam, Dec 12 2026: "dont ask the views questions, just make normal story animations")
 Never end a video or caption by asking the audience anything (no "A or B", "comment", "would you...", "what do you think", "part 2 tomorrow", "follow for more"). Every story is a complete, normal animated story with a beginning, middle and a satisfying twist ending. Captions are plain statements of the premise + hashtags.
+
+## ALWAYS ENTERTAINING + HIGHER QUALITY (Sam, Dec 12 2026: "more entertaining", "always something to keep the viewer engaged", "increase the quality of the stickman videos")
+ENGAGEMENT (every video, both series):
+- Something new on screen or in the audio at least every 2 seconds: new visual, camera move, zoom/shake, stamp/counter, sound hit, expression change, gag, or reaction. Never hold one still image or a talking-only stretch longer than 2 s.
+- Open with the wildest, most surprising fact or moment in the first 2 seconds, then deliver bigger and weirder beats as it goes (escalation). The last 10 seconds must hit hardest.
+- Add humor and personality: deadpan one-liners, absurd comparisons ("that's 40 school buses"), stick-figure reactions (wide eyes, panic, facepalm, running), running gags, silly sound effects. Dark topics stay true but told with energy and wit.
+- Use varied devices through the video: counters, maps, timelines, size comparisons, before/after, zoom-ins, split screens, fast montages, slow-mo on the key moment.
+- Music always building or changing; sound effects on every beat; a bass drop or sting on the big reveals.
+STICKMAN QUALITY (raise the bar):
+- 28-40 distinct scenes for a 63-90 s video (a new scene every ~2-2.5 s). Each scene gets 3+ detailed background layers (see DETAIL IN THE BACKGROUND), foreground props and 2+ characters or objects doing something.
+- Better acting: every character has facial expressions that change with the narration, full-body poses (not just standing), walk/run/fall/fight/panic animations, and crowds with individual reactions.
+- Cinematic camera: pushes, pull-backs, pans, shakes on impacts, dutch-angle on tension, cutaway close-ups on key objects.
+- Polished visuals: consistent palette per video, light/shadow gradients, particle effects (dust, smoke, sparks, snow, blood-free cartoon impact stars), glow on key numbers, clean text with outline and shadow, no overlap with captions.
+- Check stills for EVERY scene before rendering; reject any scene that looks flat, empty or cluttered. Keep the Hannibal test (episodes/t02_reference) as the minimum level, aim higher.
