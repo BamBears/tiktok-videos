@@ -1,0 +1,33 @@
+{
+ "say": {
+  "2": "two",
+  "AM.": "A M."
+ },
+ "lines": [
+  [
+   "2 AM. My crush texts me: Meet me at the LIGHTHOUSE.",
+   0.12,
+   1.12
+  ],
+  [
+   "I sprint across the dark hills... heart POUNDING!",
+   0.12,
+   1.3
+  ],
+  [
+   "The lighthouse door creaks open...",
+   0.2,
+   0.92
+  ],
+  [
+   "He's waiting at the top. Smiling. Way TOO wide.",
+   0.2,
+   1.0
+  ],
+  [
+   "My phone buzzes. It's HIM: I'm home in bed. So WHO is that?",
+   0.0,
+   1.05
+  ]
+ ]
+}
