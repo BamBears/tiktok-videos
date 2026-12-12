@@ -33,3 +33,6 @@
   then `#storytime #animatedstory #3danimation #scarystory #creepystory #plottwist #horrorstory #fyp #foryou`
   plus 1-2 topic tags. `isAiGenerated: true`.
 - **Schedule:** 1 post a day at 2:00 PM ET on funteentitansgo only.
+
+## READ VIRAL_PLAYBOOK.md BEFORE WRITING ANY STORY (Sam, Dec 12 2026)
+Follow its hook templates, "stakes in 3 seconds", micro-twist every 5-8 s, tiny cast, and cliffhanger + A/B question ending. The thrilling/enticing first second is mandatory. Account @funteentitansgoclips3 stories come from IDEAS_CLIPS3.md; @funteentitansgo stories from IDEAS.md.
