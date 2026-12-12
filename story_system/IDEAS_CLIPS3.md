@@ -1,5 +1,5 @@
 # Story ideas for @funteentitansgoclips3 (Buffer channel 6b022937ece6dfde5f4d2ae9, shows as "crazystorysfun2")
-Take the first unchecked idea whose genre differs from the last story. Mix: romance/romcom, thriller, scary, mystery. POV second person ("you") or first person. Tiny cast, one location, constant twists, ends on a cliffhanger + A/B question. Add ideas when fewer than 8 remain (copy the style of the hits in VIRAL_PLAYBOOK.md).
+Take the first unchecked idea whose genre differs from the last story. Mix: romance/romcom, thriller, scary, mystery. POV second person ("you") or first person. Tiny cast, one location, constant twists, ends with a complete payoff/twist (NO questions to viewers, no Part 2s). Add ideas when fewer than 8 remain (copy the style of the hits in VIRAL_PLAYBOOK.md).
 
 - [ ] [ROMCOM] What If Your Crush Got Locked In Your Bedroom Closet During Your Mom's Book Club? (hide, whisper-fight, mom keeps getting closer)
 - [ ] [THRILLER] Your Teacher Gave Everyone A Locked Envelope: "Open it at 3 PM, not before." It's 2:58. Rules 1-5 inside.

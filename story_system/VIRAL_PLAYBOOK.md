@@ -21,9 +21,9 @@ Built Dec 12 2026 from 12 reference videos Sam picked (stats read from TikTok pa
 2. **Stakes within the first 3 seconds**: a countdown, a deadline, a rule, or a secret. "Rule 1/2/3..." lists and countdowns ("four doors left", "3% battery") keep people watching.
 3. **Constant micro-twists every 5-8 seconds** (new info, new danger, reversal). Hits never have a flat stretch.
 4. **Tiny cast, one clear location, one clear goal** (bus, apartment, bedroom, bunker). Easy to follow = more shares.
-5. **Ending = cliffhanger + question.** "One of them is lying. A or B? Comment now. Part 2 tomorrow." Comment-bait (A/B vote, "would you jump out?") drove the highest comment counts. Make Part 2 the next day when Part 1 does well.
+5. **Ending = a complete story with a satisfying twist or payoff.** SAM'S RULE (Dec 12): NO questions to the viewers, NO "A or B / comment now / would you...?", NO "follow for part 2". Just tell a normal, finished story animation. (The references used comment-bait, but we do not.)
 6. **Romance/romcom ("What if your crush...") does best when funny and awkward** (embarrassing detail, "roommates now", mom interrupting) and the characters talk to each other. Cute first, spicy second.
-7. **Caption formula:** question hook + emoji + 3-5 tags: #storytime #animation #pov #fyp + one genre tag (#romcom, #horrorstory, #whatwouldyoudo).
+7. **Caption formula:** one-line statement of the premise (not a question to the viewer) + emoji + 3-5 tags: #storytime #animation #pov #fyp + one genre tag (#romcom, #horrorstory, #whatwouldyoudo).
 8. **Length sweet spot for us: 63-120 s.** (Hits at 58-80 s get replays; the 3+ minute hits are too long for our cap.)
 
 ## THRILLING / ENTICING FIRST SECOND (Sam's rule)
@@ -32,7 +32,7 @@ Open on the most intriguing moment, then rewind if needed. Allowed hooks: a dang
 ## Hook templates (fill in, keep it specific)
 - "My [authority figure] was [fired/arrested/missing] yesterday... so why is [he] [doing normal thing] today?"
 - "What if your crush [moved into/ got stuck with/ had to live with] you?"
-- "[Everyone] fell asleep... would you [jump out/ open it/ answer it]?"
+- "[Everyone] fell asleep. Only I was awake. Then the driver spoke."
 - "Rule 1: [never X]. Rule 2: [always Y]. ... Rule 5: [reveal]."
 - "[X] is trying to get into your [apartment/car/room]. You have [N] minutes."
 - "The [normal thing] didn't [happen] today. Then [loved one] knocked. One of them is lying."
@@ -41,4 +41,4 @@ Open on the most intriguing moment, then rewind if needed. Allowed hooks: a dang
 1. Pull metrics for all sent posts on the 3 Buffer channels (list_posts includeMetrics true, sent, last 14 days).
 2. Append a row per video to story_system/PERFORMANCE.md: date, account, title, genre, hook type, length, views, likes, comments, shares.
 3. Rank: top 25% = HIT, bottom 25% = FLOP (judge only videos older than 24 h). Write 2-3 lines "what the hits share / what the flops share" at the top of PERFORMANCE.md and EDIT THIS PLAYBOOK (add or change a rule) when a pattern shows up in 3+ videos.
-4. Next video: copy the hook type/genre/length of the best-performing recent video, avoid the flops' pattern, make Part 2 of any Part 1 that is a HIT.
+4. Next video: copy the hook type/genre/length of the best-performing recent video and avoid the flops' pattern. Every video is a complete standalone story (no Part 2s, no viewer questions).

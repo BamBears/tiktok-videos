@@ -36,3 +36,6 @@
 
 ## READ VIRAL_PLAYBOOK.md BEFORE WRITING ANY STORY (Sam, Dec 12 2026)
 Follow its hook templates, "stakes in 3 seconds", micro-twist every 5-8 s, tiny cast, and cliffhanger + A/B question ending. The thrilling/enticing first second is mandatory. Account @funteentitansgoclips3 stories come from IDEAS_CLIPS3.md; @funteentitansgo stories from IDEAS.md.
+
+## NO VIEWER QUESTIONS (Sam, Dec 12 2026: "dont ask the views questions, just make normal story animations")
+Never end a video or caption by asking the audience anything (no "A or B", "comment", "would you...", "what do you think", "part 2 tomorrow", "follow for more"). Every story is a complete, normal animated story with a beginning, middle and a satisfying twist ending. Captions are plain statements of the premise + hashtags.
