@@ -11,9 +11,9 @@ Take the first unchecked topic in the queue, rotating categories. Add new ideas 
 - sm05 Battle of Cannae, 216 BC (ancient)
 - sm06 The Demon Core, 1945-46 (science)
 - sm07 The Halifax Explosion, 1917 (unbelievable)
+- sm08 Siege of Leningrad, 1941-44 (war)
 
 ## Queue (take from the top)
-- [ ] Siege of Leningrad, 872 days: 1941-44 (war)
 - [ ] Hannibal crossing the Alps with war elephants, 218 BC (ancient)
 - [ ] What happens to your body in space without a suit (science)
 - [ ] Lake Nyos, 1986: a lake that released a gas cloud and suffocated 1,746 people overnight (unbelievable)
