@@ -66,7 +66,10 @@
       "hook_type": "creepy text / second person",
       "caption": "Your crush texts you one thing: DON'T turn around. 📱😳\n\n#storytime #animation #pov #fyp #romanticthriller",
       "seconds": 66.3,
-      "status": "ready"
+      "status": "scheduled",
+      "buffer_post_id": "6b1e70a94e5641fbccb5738e",
+      "due_at": "2026-12-13T10:00:00-05:00",
+      "buffer_channel_id": "6b022937ece6dfde5f4d2ae9"
     }
   ]
 }
