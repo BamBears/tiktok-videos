@@ -51,5 +51,6 @@ def overlay(cv, t, ws, y=1290):
 
 
 compose.draw_caption = overlay
+compose.shade = lambda im: im      # frames are already shaded by pshade.py
 if __name__ == '__main__':
     compose.main(HERE, os.path.abspath(sys.argv[1]))
