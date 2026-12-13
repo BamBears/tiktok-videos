@@ -7,6 +7,8 @@ outline, key words yellow, a quick pop-in, centered at y=1290."""
 import glob, json, os, subprocess, sys
 import skia
 from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from shader import shade
 
 W, H, FPS = 1080, 1920, 24
 FONT = skia.Typeface.MakeFromFile('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')
@@ -58,7 +60,7 @@ def main(d, out):
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     surf = skia.Surface(W, H); cv = surf.getCanvas()
     for i, fp in enumerate(frames):
-        im = Image.open(fp).convert('RGBA').resize((W, H), Image.LANCZOS)
+        im = shade(Image.open(fp)).convert('RGBA').resize((W, H), Image.LANCZOS)
         img = skia.Image.fromarray(__import__('numpy').asarray(im), colorType=skia.ColorType.kRGBA_8888_ColorType)
         cv.clear(skia.ColorBLACK); cv.drawImage(img, 0, 0)
         draw_caption(cv, i / FPS, ws)
