@@ -13,9 +13,9 @@ Take the first unchecked topic in the queue, rotating categories. Add new ideas 
 - sm07 The Halifax Explosion, 1917 (unbelievable)
 - sm08 Siege of Leningrad, 1941-44 (war)
 - sm09 Hannibal crossing the Alps, 218 BC (ancient)
+- sm10 Your body in space without a suit (science)
 
 ## Queue (take from the top)
-- [ ] What happens to your body in space without a suit (science)
 - [ ] Lake Nyos, 1986: a lake that released a gas cloud and suffocated 1,746 people overnight (unbelievable)
 - [ ] Hiroo Onoda: the soldier who kept fighting WW2 until 1974 (war)
 - [ ] The Bronze Age collapse, ~1177 BC: when civilization ended at once (ancient)
