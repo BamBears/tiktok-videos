@@ -13,7 +13,7 @@ from kokoro_onnx import Kokoro
 
 TTS = '/home/claude/tts/'
 VOICE = 'am_adam'         # series narrator (Sam picked voice #2, Dec 11 2026). Very expressive delivery: see NATURAL VOICE in STYLE.md.
-SPEED = 1.22          # Sam (Dec 7): faster, more talking. A script can override with "speed".
+SPEED = 1.0           # Sam (Dec 13): talk and pace normally (was 1.22). A script can override with "speed".
 LEAD_IN = 0.25            # silence before the first word
 TAIL = 1.2                # silence after the last word
 
@@ -55,7 +55,7 @@ def main(epdir):
     for item in spec['lines']:
         caption, gap = item[0], item[1]
         lspeed = speed   # one steady speed for every line (Sam, Dec 12: talk normally); a 3rd value is ignored
-        gap = min(gap, 0.02)   # no added pause between lines
+        gap = min(gap, 0.25)   # normal short pause between sentences (Sam, Dec 13)
         cap_words = caption.split()
         sp_chunks = [say.get(w, w) for w in cap_words]
         spoken = ' '.join(sp_chunks)

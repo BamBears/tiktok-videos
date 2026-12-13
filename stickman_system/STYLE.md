@@ -16,7 +16,7 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 ## NATURAL VOICE (Sam, Dec 12 2026: "talk normally", "like your pausing between each phrase"). Beats any older voice or line-length rule below.
 - Write it the way a person tells a friend a crazy story: full, flowing sentences joined with "and", "so", "but".
 - No choppy fragments ("Sparks. Fire."), no "..." or dashes, no ALL-CAPS words in the script (stamps on screen can stay in caps).
-- One steady speed (1.22) and no added gaps; tts.py enforces both and trims the pauses.
+- One steady NORMAL speed (1.0; Sam, Dec 13: "just do the talking and pacing normally") with only a short natural pause (max 0.25 s) between sentences; tts.py enforces it and trims the model's own pauses.
 - Still energetic: the energy comes from the facts, the visuals and the sound.
 
 ## DETAIL IN THE BACKGROUND (Sam, Dec 11 2026: "i mean like detail in the background")
@@ -25,9 +25,9 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - Add small moving touches in the background (flags, snow, flickering fire, drifting smoke).
 - Reference: /home/claude/t02/t02.py helpers `ridge`, `forest`, `tent`, `army_sil`, `arches`, `ground_detail` (copied into episodes/t02_reference/).
 
-## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
-- Narrator speed **1.22** (tts.py default). No pauses between lines (see NATURAL VOICE).
-- No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
+## PACING (Sam, Dec 13 2026: "for all the videos just do the talking and pacing normally" - replaces the Dec 7 fast-talking rule)
+- Narrator speed **1.0** (tts.py default), normal conversational pace. Do NOT speed it up. Plan fewer lines per video (about 15-22 for 63-90 s) since each line now takes longer.
+- Visual cuts stay every 2-3 s so the picture is always moving.
 - A new visual beat or cut every **2-3 seconds**. Hook in the first second.
 
 ## ENERGY (Sam, Dec 8 2026: wants every video "more energetic", "more talking", like the Stalingrad/Hitler sample: "entertaining and good", and "add more stuff so the whole thing doesn't seem dull")
@@ -60,7 +60,7 @@ Set by the account owner (Sam). Every episode follows all of these.
 - Camera push/shake on impacts, crossfades between scenes (0.25 s), vignette.
 
 ## Sound
-- Narrator: Kokoro **am_michael, speed 1.22** (young male, American). Same voice every episode.
+- Narrator: Kokoro **am_michael, speed 1.0** (young male, American). Same voice every episode.
 - Music and SFX are synthesized in numpy (`audio_mix.py`): original, royalty-free. **Never** use downloaded or
   copyrighted music. Duck music under the voice; loudnorm to -14 LUFS, true peak -1.5 dB.
 

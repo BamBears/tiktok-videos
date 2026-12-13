@@ -8,7 +8,7 @@
 
 ## VARIETY + QUALITY (Sam, Dec 11 2026: "do more topics, something unique", "increase the quality", "1:03 to 2:00")
 - NOT only scary. Rotate genres every video: funny, wholesome, adventure, romantic, sci-fi, mystery, thriller, weird-world (see IDEAS.md VARIETY RULE). At most 1 scary story in every 4. Unique high-concept hooks, e.g. "Everything in this town is tall but I was born super short".
-- Length 63-120 s: plan 22-34 lines at pace 1.22. Longer stories need 4+ beats and a real payoff; every 15 s something visually new (new location, new character, big event).
+- Length 63-120 s: plan about 16-26 lines at normal pace 1.0. Longer stories need 4+ beats and a real payoff; every 15 s something visually new (new location, new character, big event).
 - QUALITY: render at samples=3 (not 2), richer sets (props on every surface, decorated walls, lights with warm/cool contrast, sky and horizon in every outdoor shot), 2-3 supporting characters with different colors/hair, varied camera moves (chase, crane/pull-back, close-up, over-the-shoulder), expressive faces on every line, scale gags (tall vs short, giant vs tiny).
 - Check stills for EVERY shot before the full render; fix dark/empty shots (light faces with an extra area light), characters hidden or off-screen, and floating props.
 - Voice: am_adam, expressive (CAPS words, per-line speeds).
@@ -24,9 +24,9 @@ Reference: stories/s02/s02.py ("The Extra Step"). This is now THE standard for e
 - Voice: ALWAYS Kokoro am_adam (the chosen voice) with per-line speeds, never the old voice. Check tts.py output is am_adam before rendering.
 - Before the full render, render stills of every shot and compare to s02 quality. If a shot looks flatter than s02, rebuild it.
 
-## PACING (Sam, Dec 7 2026: "make them faster so there's more talking to keep the viewer engaged")
-- Narrator speed **1.22** (tts.py default). Gaps between lines **0.1-0.15 s** (0.3 s max, only before the twist/ending).
-- No dead air: the voice talks almost the whole video. More lines and more facts/beats to fill the same length.
+## PACING (Sam, Dec 13 2026: "for all the videos just do the talking and pacing normally" - replaces the Dec 7 fast-talking rule)
+- Narrator speed **1.0** (tts.py default), normal conversational pace, natural short pauses between sentences (max 0.25 s). Do NOT speed it up.
+- Fewer lines per video, since each takes longer. Visual cuts stay every 2-3 s.
 - A new visual beat or cut every **2-3 seconds**. Hook in the first second.
 
 - **Format:** vertical 1080x1920, 24 fps, **63 to 120 seconds (1:03 to 2:00; Sam, Dec 11 2026)**, H.264 + AAC, no watermarks.
@@ -37,7 +37,7 @@ Reference: stories/s02/s02.py ("The Extra Step"). This is now THE standard for e
   a twist in the last two lines. Creepy or funny, never gory: this is a kid-friendly spooky series.
   Previous stories: the class photo, the 3 AM ice cream truck, the mannequins, don't open the door,
   the lake that gives things back, headcount, the diamond grain, my reflection is late, the extra step, the lunch swap. Don't repeat their twists.
-- **Voice:** Kokoro **am_adam** (Sam picked it Dec 11 2026), base speed 1.22. See EXPRESSIVE below.
+- **Voice:** Kokoro **am_adam** (Sam picked it Dec 11 2026), base speed 1.0. See EXPRESSIVE below.
 - **Captions:** one word at a time, Poppins Bold, white with a thick black outline, key words yellow, pop-in (compose.py).
 - **Sound:** synthesized only (sfx.py): soft music box + pad, whooshes on cuts, foley for actions, a sting on the twist.
 - **Caption text for TikTok:** 1-2 hook sentences with emojis, "Watch till the end 👀", a question to the viewer 👇,
