@@ -4,12 +4,15 @@ Toy-like blocky characters with swappable face textures, simple rooms and props,
 camera shots, and a frame renderer. Renders at 540x960 (upscaled to 1080x1920 by compose.py), 24 fps.
 Front of a character = -Y (it faces a camera placed at -Y looking +Y).
 """
-import math, os, random
+import math, os, random, sys
 import bpy
 from mathutils import Vector, Matrix
 from PIL import Image, ImageDraw, ImageFilter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from hair import make_hair
 
 FPS = 24
+AMBIENT = 1.15          # fill light: higher = softer shadows
 TEX = os.environ.get('KIT_TEX', '/home/claude/stories/kit/tex')
 os.makedirs(TEX, exist_ok=True)
 
@@ -55,7 +58,7 @@ def new_scene(frames, samples=5, res=(540, 960)):
 
 def world(color='#b9c9e6', strength=0.9):
     bg = bpy.context.scene.world.node_tree.nodes['Background']
-    bg.inputs[0].default_value = hexcol(color); bg.inputs[1].default_value = strength
+    bg.inputs[0].default_value = hexcol(color); bg.inputs[1].default_value = strength * AMBIENT
     return bg
 
 
@@ -64,7 +67,7 @@ def key_world(frame, color=None, strength=None):
     if color is not None:
         bg.inputs[0].default_value = hexcol(color); bg.inputs[0].keyframe_insert('default_value', frame=frame)
     if strength is not None:
-        bg.inputs[1].default_value = strength; bg.inputs[1].keyframe_insert('default_value', frame=frame)
+        bg.inputs[1].default_value = strength * AMBIENT; bg.inputs[1].keyframe_insert('default_value', frame=frame)
 
 
 # ------------------------------------------------------------------ materials and textures
@@ -325,35 +328,21 @@ class Char:
         box(name + '_body', (1.02, 0.54, TH), (0, 0, 0), mt, 0.08, self.torso, origin=(0, 0, TH / 2))
         self.neck = empty(name + '_neck', (0, 0, TH), self.torso)
         self.head = empty(name + '_head', (0, 0, 0.02), self.neck)
-        box(name + '_skull', (0.92, 0.9, 0.9), (0, 0, 0), ms, 0.12, self.head, origin=(0, 0, 0.46))
+        skull = box(name + '_skull', (0.92, 0.9, 0.9), (0, 0, 0), ms, 0.22, self.head, origin=(0, 0, 0.46))
+        skull.modifiers['bev'].segments = 8
         self.sh_l = empty(name + '_shl', (-0.75, 0, TH - 0.12), self.torso)
         self.sh_r = empty(name + '_shr', (0.75, 0, TH - 0.12), self.torso)
         for sh in (self.sh_l, self.sh_r):
             box(name + '_sleeve', (0.44, 0.46, 0.5), (0, 0, 0), mt, 0.06, sh, origin=(0, 0, -0.17))
             box(name + '_arm', (0.4, 0.42, 1.0), (0, 0, 0), ms, 0.07, sh, origin=(0, 0, -0.55))
-        # hair
-        mh = mat(hair_col, 0.75)
-        if hair in ('short', 'long', 'bun', 'spiky'):
-            box(name + '_hair', (1.0, 0.98, 0.26), (0, 0.03, 0.95), mh, 0.08, self.head)
-            box(name + '_hairb', (1.0, 0.24, 0.6), (0, 0.4, 0.66), mh, 0.06, self.head)
-            box(name + '_fringe', (0.96, 0.14, 0.16), (0.04, -0.42, 0.86), mh, 0.04, self.head, rot=(0, 0.08, 0))
-        if hair == 'long':
-            box(name + '_hairl', (0.16, 0.9, 0.95), (-0.5, 0.06, 0.45), mh, 0.05, self.head)
-            box(name + '_hairr', (0.16, 0.9, 0.95), (0.5, 0.06, 0.45), mh, 0.05, self.head)
-            box(name + '_hairback', (1.0, 0.2, 1.1), (0, 0.48, 0.4), mh, 0.06, self.head)
-        if hair == 'bun':
-            sphere(name + '_bun', 0.24, (0, 0.2, 1.18), mh, self.head)
-        if hair == 'spiky':
-            for i, (hx, hy) in enumerate([(-0.3, -0.2), (0, -0.25), (0.3, -0.2), (-0.2, 0.2), (0.2, 0.2)]):
-                box(name + '_spike%d' % i, (0.26, 0.26, 0.3), (hx, hy, 1.12), mh, 0.04, self.head, rot=(0.3 * hy, -0.3 * hx, 0))
-        if hair == 'curly':
-            for i in range(10):
-                a = i / 10 * 2 * math.pi
-                sphere(name + '_curl%d' % i, 0.22, (0.38 * math.cos(a), 0.38 * math.sin(a) + 0.05, 0.95), mh, self.head)
-            sphere(name + '_curlc', 0.3, (0, 0.05, 1.02), mh, self.head)
+        # hair: strands (hair.py), two tones for a natural sheen
+        mh = mat(hair_col, 0.42)
+        light = '#' + ''.join('%02x' % min(255, int(int(hair_col[i:i + 2], 16) * 1.35) + 18) for i in (1, 3, 5))
+        if hair in ('short', 'long', 'bun', 'spiky', 'curly', 'cap'):
+            make_hair(name + '_hair', hair, [mh, mat(light, 0.36)], self.head)
         if hair == 'cap':
-            box(name + '_cap', (1.0, 0.98, 0.3), (0, 0.02, 0.97), mh, 0.1, self.head)
-            box(name + '_brim', (0.9, 0.5, 0.08), (0, -0.62, 0.86), mh, 0.03, self.head)
+            box(name + '_cap', (1.0, 0.98, 0.3), (0, 0.02, 0.94), mh, 0.15, self.head)
+            box(name + '_brim', (0.9, 0.5, 0.08), (0, -0.62, 0.84), mh, 0.03, self.head)
         if glasses:
             mg = mat('#1d1d22', 0.3)
             for gx in (-0.2, 0.2):
@@ -564,7 +553,7 @@ def lamp(x, y, z=0.0, shade='#ffd27a', power=60, parent=None):
 
 
 def sun(energy=3.0, rot=(0.9, 0.2, 0.6), col='#fff3e0', angle=0.12):
-    ld = bpy.data.lights.new('sun', 'SUN'); ld.energy = energy; ld.color = hexcol(col)[:3]; ld.angle = angle
+    ld = bpy.data.lights.new('sun', 'SUN'); ld.energy = energy; ld.color = hexcol(col)[:3]; ld.angle = max(angle, 0.45)
     o = bpy.data.objects.new('sun', ld); bpy.context.scene.collection.objects.link(o); o.rotation_euler = rot
     return o, ld
 

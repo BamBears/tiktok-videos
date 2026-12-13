@@ -34,7 +34,8 @@ def shade(im):
     a = a * (1 - far) + soft * far
     # brighter: lift midtones, then a gentle S curve for punch
     a = np.clip(a * (1.07 + 0.05 * (1 - day)), 0, 1) ** (0.83 - 0.09 * (1 - day))
-    a = a + 0.55 * (a * a * (3 - 2 * a) - a)
+    a = a + 0.38 * (a * a * (3 - 2 * a) - a)
+    a = a + 0.07 * (1 - a) ** 3 * np.clip(a * 6, 0, 1)        # lift the shadows a little
     # vivid color
     lum = (a @ np.array([0.299, 0.587, 0.114], np.float32))[..., None]
     a = np.clip(lum + (a - lum) * 1.38, 0, 1)

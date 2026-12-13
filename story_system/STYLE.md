@@ -4,6 +4,10 @@
 - compose.py runs every frame through shader.py (brighter, vivid color, bloom, sun rays, soft background, vignette). Never skip it.
 - Light every scene bright: sunny day by default, storm/night scenes still clearly readable. Check stills after shade() (from shader import shade).
 
+## HAIR, HEADS, SHADOWS (Sam, Dec 13 2026: "make the hair more realistic, heads a little rounder, tone down the shadows a little")
+- Characters use strand hair (hair.py, built in by kit.py) and rounder heads. Do not go back to block hair.
+- Soft shadows: keep kit.py's extra fill light and the shadow lift in shader.py. Hats must sit on top of the hair, not inside it (check stills).
+
 ## OPEN WORLD + HOOK (Sam, Dec 11 2026: "make the blocky animations more open world"; wants a thrilling first moment)
 - Set stories in BIG outdoor worlds, not single small rooms: night village, hills, forest, lighthouse, cliff, beach, road, town, school grounds. Build with ground plane, path, tree boxes, houses, hills (scaled spheres), moon and stars. Reference: /home/claude/stories/t01/t01.py (test "lighthouse text", copied to stories/t01_reference/).
 - Use wide shots and chase cameras (character runs across the map), then cut in close. Rooms are fine only for a beat or two.

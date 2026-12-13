@@ -10,7 +10,7 @@ on branch `stickman-series` (Buffer pulls `https://raw.githubusercontent.com/Bam
 ```bash
 bash stickman_system/setup.sh                         # narrator voice + tts.py in /home/claude/ep
 pip install --break-system-packages -q bpy            # Blender 5.x as a Python module (Cycles CPU)
-mkdir -p /home/claude/stories/kit && cp story_system/kit.py story_system/compose.py story_system/sfx.py story_system/shader.py /home/claude/stories/kit/
+mkdir -p /home/claude/stories/kit && cp story_system/kit.py story_system/compose.py story_system/sfx.py story_system/shader.py story_system/hair.py /home/claude/stories/kit/
 ```
 The scripts expect the kit in `/home/claude/stories/kit/` and each story in `/home/claude/stories/sNN/`.
 
