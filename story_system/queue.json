@@ -56,6 +56,17 @@
       "status": "scheduled",
       "buffer_post_id": "6b1e4b6974fb1334093b14bd",
       "due_at": "2026-12-14T14:00:00-05:00"
+    },
+    {
+      "id": "st06",
+      "account": "clips3",
+      "file": "st06_dont_turn_around.mp4",
+      "title": "Don't Turn Around",
+      "genre": "romantic-thriller",
+      "hook_type": "creepy text / second person",
+      "caption": "Your crush texts you one thing: DON'T turn around. 📱😳\n\n#storytime #animation #pov #fyp #romanticthriller",
+      "seconds": 66.3,
+      "status": "ready"
     }
   ]
 }

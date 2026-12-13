@@ -5,7 +5,7 @@ Take the first unchecked idea whose genre differs from the last story. Mix: roma
 - [ ] [THRILLER] Your Teacher Gave Everyone A Locked Envelope: "Open it at 3 PM, not before." It's 2:58. Rules 1-5 inside.
 - [ ] [ROMCOM] What If Your Crush Became Your Seatmate On A 12-Hour Flight And Your Pants Ripped On Takeoff?
 - [ ] [SCARY] The School Bus Driver Counts Us Every Morning. Today He Counted One More.
-- [ ] [ROMANTIC-THRILLER] A Stranger Texts You "Don't Turn Around" At A Crowded Cafe... It's Your Crush Warning You.
+- [x] (st06, Dec 13) [ROMANTIC-THRILLER] A Stranger Texts You "Don't Turn Around" At A Crowded Cafe... It's Your Crush Warning You.
 - [ ] [ROMCOM] What If You Had To Fake Date Your Crush For One Day To Fool Her Dad (the strictest dad in town)?
 - [ ] [THRILLER] Rule 1: Never Answer The Delivery Guy. Rule 2: Check The Package. Rule 3: ... (apartment, countdown)
 - [ ] [MYSTERY] Everyone In Class Forgot Today Is My Birthday... Then The Principal Called Me To The Office With A Cake And A Crime Report.

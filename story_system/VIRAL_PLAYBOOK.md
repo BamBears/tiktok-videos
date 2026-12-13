@@ -26,6 +26,11 @@ Built Dec 12 2026 from 12 reference videos Sam picked (stats read from TikTok pa
 7. **Caption formula:** one-line statement of the premise (not a question to the viewer) + emoji + 3-5 tags: #storytime #animation #pov #fyp + one genre tag (#romcom, #horrorstory, #whatwouldyoudo).
 8. **Length sweet spot for us: 63-120 s.** (Hits at 58-80 s get replays; the 3+ minute hits are too long for our cap.)
 
+## FROM OUR OWN DATA (Dec 13 2026)
+- Line 1 = an everyday thing gone impossibly wrong, said in under 10 words ("Our stairs have 13 steps. Last night I counted 14."). Our 4 best stories all do this (800-1400 views). Slow or big-picture openers sit under 400.
+- Average watch time is only 8-26 s: land a second surprise before second 10.
+- Aim 63-80 s. Do not reuse a concept we already posted (counting an extra person has been done twice).
+
 ## THRILLING / ENTICING FIRST SECOND (Sam's rule)
 Open on the most intriguing moment, then rewind if needed. Allowed hooks: a dangerous situation, a romantic-tension moment ("she's sitting on your lap and can't get off for 24 hours", "your crush is in your bathroom wearing your hoodie"), a creepy impossible detail, a dare. Flirty/cute tension is fine; nothing explicit or sexual.
 
