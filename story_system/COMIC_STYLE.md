@@ -21,3 +21,13 @@ Sam dropped blocky 3D on this account (it duplicates @funteentitansgo). @funteen
 ## Check before publishing
 - One still per panel on a contact sheet: no overlaps, cut-off text, broken faces or empty panels.
 - Then open frames from the final mp4. Length 63-90 s.
+
+## Built to spread (Sam, Dec 13 2026: "I want these videos to go VIRAL")
+Views depend mostly on people staying. Past average watch time was only 8-26 s.
+- Frame 1 shows the most shocking image of the story, already moving, with big text of 7 words or fewer. No intro.
+- Line 1: something normal gone impossibly wrong, under 10 words.
+- New surprise by second 3, again by second 10, then every 5-8 s. Cut any line that adds nothing.
+- Keep to 63-75 s.
+- The last panel flips the meaning of the first one, so people rewatch.
+- A situation people would send to a friend (crush, mom, teacher, best friend).
+- After each comic is 24 h old, compare views and watch time, and change one thing at a time (hook, genre or pacing).
