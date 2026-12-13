@@ -79,7 +79,10 @@
       "genre": "romcom",
       "hook_type": "impossible everyday thing / second person",
       "caption": "Your closet just sneezed... it's your CRUSH, and Mom just got home. 📚😳\n\n#storytime #animation #pov #fyp #romcom",
-      "status": "ready",
+      "status": "scheduled",
+      "seconds": 66.9,
+      "buffer_post_id": "6b1f1c1d5f81751efe333329",
+      "due_at": "2026-12-13T18:00:00-05:00",
       "buffer_channel_id": "6b022937ece6dfde5f4d2ae9"
     }
   ]
