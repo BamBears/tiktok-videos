@@ -1,0 +1,140 @@
+{
+ "say": {
+  "DOOR.": "door.",
+  "YOU.": "you.",
+  "YOURS.": "yours.",
+  "STOPS.": "stops.",
+  "FIRST.": "first.",
+  "NOW.": "now.",
+  "LOST": "lost",
+  "HERS.": "hers.",
+  "KNOWS.": "knows.",
+  "WAIT.": "wait."
+ },
+ "lines": [
+  [
+   "The envelope on your desk is TICKING.",
+   0.15
+  ],
+  [
+   "Open at three. Not before.",
+   0.12
+  ],
+  [
+   "It's two fifty-eight. Your teacher locks the DOOR.",
+   0.15
+  ],
+  [
+   "Maya, your crush, peeks into hers early.",
+   0.12
+  ],
+  [
+   "Her face goes white.",
+   0.15
+  ],
+  [
+   "Hers says, do NOT let him read his.",
+   0.15
+  ],
+  [
+   "Him... is YOU.",
+   0.2
+  ],
+  [
+   "She grabs your envelope. It rips wide open.",
+   0.15
+  ],
+  [
+   "Rule one. You have sixty seconds.",
+   0.15
+  ],
+  [
+   "Rule two. She already KNOWS.",
+   0.2
+  ],
+  [
+   "Rule three. Look under your desk.",
+   0.15
+  ],
+  [
+   "Taped there is your lucky keychain.",
+   0.12
+  ],
+  [
+   "The one you LOST in September.",
+   0.2
+  ],
+  [
+   "Rule four. Don't trust your teacher.",
+   0.15
+  ],
+  [
+   "He is standing right behind you. Smiling.",
+   0.2
+  ],
+  [
+   "He whispers, you still have plenty of time.",
+   0.2
+  ],
+  [
+   "Rule five is sealed with black tape.",
+   0.15
+  ],
+  [
+   "Maya whispers, whatever it says... WAIT.",
+   0.15
+  ],
+  [
+   "Ten seconds. You rip off the tape.",
+   0.15
+  ],
+  [
+   "Rule five says, ask Maya to the dance. Right NOW.",
+   0.2
+  ],
+  [
+   "And the handwriting... is YOURS.",
+   0.25
+  ],
+  [
+   "Your teacher laughs. You wrote these on the first day of school.",
+   0.15
+  ],
+  [
+   "Letters to your future self.",
+   0.15
+  ],
+  [
+   "And he locked the door so nobody could RUN.",
+   0.2
+  ],
+  [
+   "The ticking? Your old watch. So you couldn't ignore it.",
+   0.2
+  ],
+  [
+   "Then Maya shows you the rest of HERS.",
+   0.15
+  ],
+  [
+   "Don't let him read his. Ask him FIRST.",
+   0.2
+  ],
+  [
+   "She's been racing you since September.",
+   0.2
+  ],
+  [
+   "So you both ask at the exact same time.",
+   0.2
+  ],
+  [
+   "That ticking was never a threat.",
+   0.15
+  ],
+  [
+   "It was you, rooting for you.",
+   0.25
+  ]
+ ]
+}

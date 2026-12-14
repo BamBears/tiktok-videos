@@ -31,3 +31,7 @@ Views depend mostly on people staying. Past average watch time was only 8-26 s.
 - The last panel flips the meaning of the first one, so people rewatch.
 - A situation people would send to a friend (crush, mom, teacher, best friend).
 - After each comic is 24 h old, compare views and watch time, and change one thing at a time (hook, genre or pacing).
+
+## Engine
+- story_system/comic/comic.py: characters, panels, captions, render. Example story: stories/c01/ (c01.py, audio.py, script.json).
+- Order: tts.py <story dir> -> c01.py stills <dir> -> audio.py -> c01.py video <out.mp4> (about 1 minute).

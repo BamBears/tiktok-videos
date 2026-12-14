@@ -96,6 +96,19 @@
       "status": "scheduled",
       "buffer_post_id": "6b1f9cbf5f81751efe56dde3",
       "due_at": "2026-12-15T14:00:00-05:00"
+    },
+    {
+      "id": "c01",
+      "account": "clips3",
+      "style": "comic",
+      "file": "c01_locked_envelope.mp4",
+      "title": "The Locked Envelope",
+      "genre": "thriller",
+      "hook_type": "everyday thing gone wrong (ticking envelope) / second person",
+      "caption": "Your teacher's envelope is TICKING... and your crush isn't allowed to let you read it. ✉️😳\n\n#storytime #comic #plottwist #fyp #thriller",
+      "seconds": 65.2,
+      "status": "ready",
+      "buffer_channel_id": "6b022937ece6dfde5f4d2ae9"
     }
   ]
 }
