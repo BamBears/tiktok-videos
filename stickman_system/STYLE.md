@@ -23,6 +23,11 @@ CAPTIONS: 2-3 words at a time, bold wide white sans-serif with black outline, th
 CAMERA: slow push-ins, pull-backs to show scale, cuts every ~2-3 s, shake on impacts.
 All earlier rules (talk speed 0.88, detail layers, always something new every 2 s, no viewer questions) still apply.
 
+## SONG + HEROIC + TRUE HISTORY (Sam, Dec 14 2026: "just play that song in the videos and make the videos heroic and match actual events in history")
+MUSIC: use stickman_system/music/crucified_song.m4a (64 s, the "Crucified" slowed/reverb track Sam chose; Sam accepted the copyright takedown risk) as the ONLY background music for every stickman video, instead of the generated music. Mix it under the narration at about 25-30% volume (duck a further ~40% while the narrator speaks), start at 0:00 and loop with a 2 s crossfade if the video is longer than 64 s, fade out at the end. Keep the sfx hits (whoosh, boom, thud) on top. Do not use it on the blocky story videos.
+HEROIC TONE: each story is about someone who stood and fought against impossible odds. Narration builds in grandeur: epic stakes, a climactic moment, a closing line that honors them (what they did and what it meant). No jokes at their expense.
+TRUE HISTORY: every claim (names, dates, numbers, outcome, last words) must match the real record. Before writing, check at least 2 reliable sources (encyclopedia plus a history or museum page) and use the numbers they agree on; if sources disagree, say "about" or "estimates say". Never invent quotes. Note the sources in the episode's script.json under "sources".
+
 ## NATURAL VOICE (Sam, Dec 12 2026: "talk normally", "like your pausing between each phrase"). Beats any older voice or line-length rule below.
 - Write it the way a person tells a friend a crazy story: full, flowing sentences joined with "and", "so", "but".
 - No choppy fragments ("Sparks. Fire."), no "..." or dashes, no ALL-CAPS words in the script (stamps on screen can stay in caps).
