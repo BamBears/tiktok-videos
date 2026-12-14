@@ -14,9 +14,9 @@ Take the first unchecked topic in the queue, rotating categories. Add new ideas 
 - sm08 Siege of Leningrad, 1941-44 (war)
 - sm09 Hannibal crossing the Alps, 218 BC (ancient)
 - sm10 Your body in space without a suit (science)
+- sm11 Lake Nyos, 1986 (unbelievable)
 
 ## Queue (take from the top)
-- [ ] Lake Nyos, 1986: a lake that released a gas cloud and suffocated 1,746 people overnight (unbelievable)
 - [ ] Hiroo Onoda: the soldier who kept fighting WW2 until 1974 (war)
 - [ ] The Bronze Age collapse, ~1177 BC: when civilization ended at once (ancient)
 - [ ] The Kola Superdeep Borehole: the deepest hole ever dug, 12 km (science)
