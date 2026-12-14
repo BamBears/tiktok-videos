@@ -13,6 +13,16 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - **Snappy hard cuts** (`SCENES` kind `None`) with a sound hit on most cuts (whoosh, boom, thud, ding). Crossfade only for time jumps.
 - Keep each clip simple and cheap to draw: many fast, varied clips beat a few polished ones.
 
+## NEW LOOK = BLACK SILHOUETTE HISTORY (Sam, Dec 14 2026: "make the videos like this", reference outis.history Yi Sun-sin video). Overrides the old white-stick-figure look for every new stickman video.
+TOPIC: ancient last stands and "insane" underdog battles/feats (Thermopylae, Masada, Hannibal, Boudica, Yi Sun-sin style stories). Complete story, hook first, true facts.
+CHARACTERS: solid BLACK silhouettes, no faces. Distinct shapes tell them apart: pointed hats, plumed helmets, long robes/armor coats, swords, banners. Tiny color accents only (red sash or plume, gold armor dots). Posed, readable arms (point, raise sword, kneel, fall). Armies and fleets are rows of black shapes.
+BACKGROUND: flat vector gradient skies, not plain colors. Sunset (orange to maroon with a big pale sun), moonlit night, grey rainy storm, fire-lit stone arch with torches. Layered silhouettes: far hills/ships/army, mid water or field, black foreground. Cream sails and flags (red/blue/gold) on ships. Add rain, embers, smoke, fire, ripples.
+FRAMING: vertical 1080x1920. Action in the upper 70%. A solid black ground/hill band across the bottom ~20% with the caption sitting just above it.
+GRAPHICS: huge gold counters that count up fast for numbers (e.g. 26 -> 52 -> 133), typewriter place/date label at the start ("Myeongnyang, 1597").
+CAPTIONS: 2-3 words at a time, bold wide white sans-serif with black outline, the key word in RED. Centered in the lower third.
+CAMERA: slow push-ins, pull-backs to show scale, cuts every ~2-3 s, shake on impacts.
+All earlier rules (talk speed 0.88, detail layers, always something new every 2 s, no viewer questions) still apply.
+
 ## NATURAL VOICE (Sam, Dec 12 2026: "talk normally", "like your pausing between each phrase"). Beats any older voice or line-length rule below.
 - Write it the way a person tells a friend a crazy story: full, flowing sentences joined with "and", "so", "but".
 - No choppy fragments ("Sparks. Fire."), no "..." or dashes, no ALL-CAPS words in the script (stamps on screen can stay in caps).
