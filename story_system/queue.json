@@ -134,8 +134,10 @@
    "hook_type": "shock fact with a number (13 vs 100+)",
    "caption": "In 1597, Admiral Yi Sun-sin took just 13 ships against more than 100 and held the strait. \u2694\ufe0f\ud83c\udf0a\n\n#history #ancienthistory #historytok #animation #fyp #yisunsin",
    "seconds": 66.6,
-   "status": "ready",
-   "buffer_channel_id": "6b022937ece6dfde5f4d2ae9"
+   "status": "scheduled",
+   "buffer_channel_id": "6b022937ece6dfde5f4d2ae9",
+   "buffer_post_id": "6b203b7003b886aec637d33a",
+   "due_at": "2026-12-15T10:00:00-05:00"
   }
  ]
 }
