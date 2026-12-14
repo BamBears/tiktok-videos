@@ -15,9 +15,9 @@ Take the first unchecked topic in the queue, rotating categories. Add new ideas 
 - sm09 Hannibal crossing the Alps, 218 BC (ancient)
 - sm10 Your body in space without a suit (science)
 - sm11 Lake Nyos, 1986 (unbelievable)
+- sm13 Hiroo Onoda, the soldier who fought until 1974 (war)
 
 ## Queue (take from the top)
-- [ ] Hiroo Onoda: the soldier who kept fighting WW2 until 1974 (war)
 - [ ] The Bronze Age collapse, ~1177 BC: when civilization ended at once (ancient)
 - [ ] The Kola Superdeep Borehole: the deepest hole ever dug, 12 km (science)
 - [ ] The Dancing Plague of 1518: people danced until they collapsed (unbelievable)
