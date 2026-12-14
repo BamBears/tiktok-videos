@@ -604,7 +604,7 @@ def build():
     cyl('hat_band', 0.47, 0.14, (0, 0.02, 1.2), mat('#ffd23f', 0.4), boss.head)
     S.update(kid=kid, mail=mail, teach=teach, sit=sit, girl=girl, boss=boss, cam=Camera(30))
     S['cam'].data.clip_end = 1500
-    S['hat'] = bcap('kcap', 0.6, '#e8473a', kid.head, (0.0, 0.05, 1.33))
+    S['hat'] = bcap('kcap', 0.6, '#e8473a', kid.head, (0.0, 0.05, 1.14))
     # bindle
     b = empty('bindle', (0, 0, 0), kid.torso)
     cyl('bstick', 0.06, 2.2, (0.52, 0.35, 1.25), mat('#8a5a36', 0.7), b, rot=(-0.75, 0, 0), verts=8)
@@ -874,7 +874,7 @@ def stage(S):
         ant_jump(ants[i], f + 8, s1('mayor'), 0.9, 10, i % 5)
     cap_at = F(W(7, 'MAYOR'))
     vis(hat, cap_at, True)
-    key(hat, cap_at - 1, loc=(0.0, 0.05, 4.0)); key(hat, cap_at, loc=(0.0, 0.05, 4.0)); key(hat, cap_at + 6, loc=(0.0, 0.05, 1.33))
+    key(hat, cap_at - 1, loc=(0.0, 0.05, 4.0)); key(hat, cap_at, loc=(0.0, 0.05, 4.0)); key(hat, cap_at + 6, loc=(0.0, 0.05, 1.14))
     kid.expr(cap_at + 6, 'happy'); kid.pose(cap_at + 6, arm_l=(2.8, 0.45), arm_r=(2.8, 0.45))
     confetti_run(S, AX, cap_at, s1('mayor'))
     shot('mayor', (AX + 2.0, -18, 9.0), (AX, 4.0, 2.4), (AX + 1.2, -13, 6.4), (AX, 5.0, 3.0), lens=34)

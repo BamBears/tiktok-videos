@@ -3,123 +3,127 @@
  "lines": [
   [
    "I'm six inches tall, and a giant shoe is about to CRUSH me.",
-   0.0
+   0.18
   ],
   [
    "This happens daily, because nobody in my town ever notices me.",
-   0.0
+   0.18
   ],
   [
    "Not the mailman. Not my teacher. Not even the guy who sat on my house.",
-   0.0
+   0.18
   ],
   [
    "So I moved to the sidewalk. And the ants noticed me right away.",
-   0.0
+   0.18
   ],
   [
    "Their whole town was under one crack in the concrete.",
-   0.0
+   0.18
   ],
   [
    "They stared. I waved. Then they all bowed.",
-   0.0
+   0.18
   ],
   [
    "One carried my backpack. One brought me a crumb bigger than my head.",
-   0.0
+   0.18
   ],
   [
    "By lunch, they had made me MAYOR.",
-   0.0
+   0.18
   ],
   [
    "I got a bottle cap for a hat, and a sugar cube for a desk.",
-   0.0
+   0.18
   ],
   [
    "My first law? Every crumb gets shared. They LOVED me.",
-   0.0
+   0.18
   ],
   [
    "I even built them the world's smallest playground.",
-   0.0
+   0.18
   ],
   [
    "Then the sky turned black.",
-   0.0
+   0.18
   ],
   [
    "To you, a raindrop is nothing. To us, it's a BOMB.",
-   0.0
+   0.18
   ],
   [
    "And a flood was rushing straight at the ant nursery.",
-   0.0
+   0.18
   ],
   [
    "With a thousand baby ants inside.",
-   0.0
+   0.18
   ],
   [
    "Plan A. I held up a leaf. The wind stole it.",
-   0.0
+   0.18
   ],
   [
    "Plan B. A wall of pebbles. The water ate it.",
-   0.0
+   0.18
   ],
   [
    "Every ant looked at me. I had no plan C.",
-   0.0
+   0.18
   ],
   [
    "Then I saw it. The storm drain was clogged by one candy wrapper.",
-   0.0
+   0.18
   ],
   [
    "So I jumped on a popsicle stick, and surfed down the gutter.",
-   0.0
+   0.18
   ],
   [
    "I grabbed the wrapper and pulled. It would not move.",
-   0.0
+   0.18
   ],
   [
    "Then someone grabbed my leg. An ant. And another ant grabbed him.",
-   0.0
+   0.18
   ],
   [
    "A thousand ants in one long chain. On three, we PULLED.",
-   0.0
+   0.18
   ],
   [
    "POP! The whole flood went down the drain.",
-   0.0
+   0.18
   ],
   [
    "I almost went down with it. But the ants would NOT let go.",
-   0.0
+   0.18
   ],
   [
    "The nursery was safe. Then I heard cheering. HUGE cheering.",
-   0.0
+   0.18
   ],
   [
    "That wrapper was flooding the human street too. I saved BOTH towns.",
-   0.0
+   0.18
   ],
   [
    "Now the giants finally see me. They even gave me a medal.",
-   0.0
+   0.18
   ],
   [
    "It's bigger than my whole body. I can't get up.",
-   0.0
+   0.18
   ],
   [
    "It's been three days. The ants are still working on it.",
-   0.0
+   0.18
   ]
- ]
+ ],
+ "speed": 1.0,
+ "max_gap": 0.18,
+ "max_pause": 0.3,
+ "keep_pause": 0.2
 }
