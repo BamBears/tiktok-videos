@@ -30,4 +30,4 @@ for i in range(8):
     b.add(thud(), wt('spears') + 0.4 + i * 0.3, 0.18, -0.3 + 0.07 * i)
 b.add(sting(2.0), wt('fell'), 0.4); b.add(boom(2.0), wt('bought'), 0.45)
 b.add(boom(1.0), wt('sea'), 0.3); b.add(boom(1.0), wt('land'), 0.3)
-mix(HERE, b, song, DUR, music_gain=0.60, sfx_gain=0.55)
+mix(HERE, b, song, DUR, music_gain=0.0, sfx_gain=0.55)
