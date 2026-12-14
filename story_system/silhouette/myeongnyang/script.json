@@ -1,0 +1,36 @@
+{
+ "say": {
+  "1597,": "fifteen ninety seven,",
+  "Yi": "Yee",
+  "Sun-sin,": "soon shin,",
+  "Yi's": "Yee's",
+  "Myeongnyang,": "myung nyahng,",
+  "Kurushima": "koo roo shee mah"
+ },
+ "lines": [
+  ["In 1597, one Korean admiral took thirteen ships to fight more than a hundred.", 0.25],
+  ["His name was Yi Sun-sin, and that same year he had been arrested, tortured, and stripped of his rank.", 0.2],
+  ["While he served as a common soldier, his replacement lost almost the entire navy in one disaster.", 0.2],
+  ["Only a dozen warships got away.", 0.2],
+  ["Yi was called back to command them, and he told his king, I still have twelve ships.", 0.25],
+  ["With thirteen, he made his stand at Myeongnyang, a narrow strait where the tide runs like a river.", 0.2],
+  ["Then the Japanese fleet poured in.", 0.25],
+  ["According to Yi's own war diary, his flagship faced them alone.", 0.2],
+  ["He held his ground, firing, until his captains found their courage and came forward.", 0.2],
+  ["Then the tide turned, and the current drove the Japanese ships back into each other.", 0.2],
+  ["A lead commander, Kurushima, was killed, and about thirty ships were sunk or wrecked.", 0.2],
+  ["Yi did not lose a single ship.", 0.25],
+  ["A year later, in his final battle, a bullet struck him down.", 0.2],
+  ["The accounts say his last order was to hide his death, so his men would keep fighting.", 0.2],
+  ["They won, and Korea still honors the admiral who would not give up the sea.", 0.3]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Battle_of_Myeongnyang",
+  "https://en.wikipedia.org/wiki/Battle_of_Chilcheollyang",
+  "https://en.wikipedia.org/wiki/Battle_of_Noryang",
+  "https://davedoeshistory.org/2025/10/26/miracle-at-myeongnyang/",
+  "https://imjinwarhistory.com/second-japanese-invasion-1597/",
+  "https://allthatsinteresting.com/yi-sun-sin"
+ ],
+ "speed": 0.88
+}
