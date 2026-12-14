@@ -16,7 +16,7 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 ## NATURAL VOICE (Sam, Dec 12 2026: "talk normally", "like your pausing between each phrase"). Beats any older voice or line-length rule below.
 - Write it the way a person tells a friend a crazy story: full, flowing sentences joined with "and", "so", "but".
 - No choppy fragments ("Sparks. Fire."), no "..." or dashes, no ALL-CAPS words in the script (stamps on screen can stay in caps).
-- One steady NORMAL speed (1.0; Sam, Dec 13: "just do the talking and pacing normally") with only a short natural pause (max 0.25 s) between sentences; tts.py enforces it and trims the model's own pauses.
+- One steady, slower speed (0.88; Sam, Dec 14: "talk slower, you're talking too fast") with only a short natural pause (max 0.25 s) between sentences; tts.py enforces it and trims the model's own pauses.
 - Still energetic: the energy comes from the facts, the visuals and the sound.
 
 ## DETAIL IN THE BACKGROUND (Sam, Dec 11 2026: "i mean like detail in the background")
@@ -26,7 +26,7 @@ Episodes 2-5 had only 10-11 scenes in ~75 s (about 7 s per picture; the Cannae m
 - Reference: /home/claude/t02/t02.py helpers `ridge`, `forest`, `tent`, `army_sil`, `arches`, `ground_detail` (copied into episodes/t02_reference/).
 
 ## PACING (Sam, Dec 13 2026: "for all the videos just do the talking and pacing normally" - replaces the Dec 7 fast-talking rule)
-- Narrator speed **1.0** (tts.py default), normal conversational pace. Do NOT speed it up. Plan fewer lines per video (about 15-22 for 63-90 s) since each line now takes longer.
+- Narrator speed **0.88** (tts.py default; Sam, Dec 14: "talk slower"). Do NOT speed it up. Plan fewer lines per video (about 12-18 for 63-90 s) since each line now takes longer, and keep every sentence short and clear.
 - Visual cuts stay every 2-3 s so the picture is always moving.
 - A new visual beat or cut every **2-3 seconds**. Hook in the first second.
 
