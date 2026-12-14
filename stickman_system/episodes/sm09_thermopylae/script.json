@@ -1,0 +1,18 @@
+{
+ "say": {"Ephialtes": "eff ee AL teez", "Thermopylae": "ther MOP ih lee", "Xerxes": "ZURK seez", "Herodotus": "heh ROD uh tus", "Thespians": "THES pee unz"},
+ "lines": [
+  ["In 480 BC, King Leonidas led three hundred Spartans and thousands of Greeks to a narrow mountain pass.", 0.2],
+  ["It was called Thermopylae, the Hot Gates, a strip of land so narrow that only a few men could fight at once.", 0.2],
+  ["Against them came the giant Persian army of Xerxes.", 0.2],
+  ["For two days, wave after wave of Persians broke against their shields.", 0.2],
+  ["And the mighty Persian army could not break through.", 0.2],
+  ["Then a local man named Ephialtes showed the Persians a secret path behind them.", 0.2],
+  ["That night, Xerxes sent his elite soldiers around the mountain.", 0.2],
+  ["At dawn, Leonidas learned he was surrounded.", 0.2],
+  ["He sent most of the army home, and stayed to hold the pass with his three hundred Spartans and the Greeks who refused to leave.", 0.2],
+  ["About seven hundred Thespians chose to stand beside them.", 0.2],
+  ["According to Herodotus, they fought with spears until the spears broke, then with swords, and even with their hands and teeth.", 0.2],
+  ["Leonidas fell in the fighting, and the Spartans and Thespians died where they stood.", 0.2],
+  ["Their stand bought Greece the time to survive, and within a year, the Greeks had beaten Persia at sea and on land.", 0.3]
+ ]
+}
