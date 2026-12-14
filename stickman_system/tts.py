@@ -13,7 +13,7 @@ from kokoro_onnx import Kokoro
 
 TTS = '/home/claude/tts/'
 VOICE = 'am_adam'         # series narrator (Sam picked voice #2, Dec 11 2026). Very expressive delivery: see NATURAL VOICE in STYLE.md.
-SPEED = 0.88          # Sam (Dec 14): stickman narration was too fast, talk slower (was 1.0, before that 1.22). A script can override with "speed".
+SPEED = 1.0           # Sam (Dec 13): talk and pace normally (was 1.22). A script can override with "speed".
 LEAD_IN = 0.25            # silence before the first word
 TAIL = 1.2                # silence after the last word
 

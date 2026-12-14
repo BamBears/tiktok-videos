@@ -3,8 +3,8 @@ import json, math, os, random, sys
 sys.path.insert(0, '/home/claude/ep'); sys.path.insert(0, '/home/claude/ep')
 import skia
 from stick import *
-import t03_helpers as T3
-from t03_helpers import (BLK, GOLD, RED, BAND, push, gsky, sun, hills, cliff, band, torch_glow, typed, counter, hoplite, persian, horde,
+import helpers as T3
+from helpers import (BLK, GOLD, RED, BAND, push, gsky, sun, hills, cliff, band, torch_glow, typed, counter, hoplite, persian, horde,
                  arrows, stars)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
