@@ -1,2 +1,3 @@
 __pycache__/
 story_system/stories/*/*.wav
+village_system/engine/node_modules/
