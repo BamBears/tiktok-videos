@@ -15,10 +15,12 @@
             "caption": "I dropped ONE giant cookie on a village that only eats turnip soup... and Tim ate the wrong part 🍪😭\n\n#animation #3danimation #simulation #tinyworld #godsimulator #funny #cookie #fyp",
             "status": "scheduled",
             "buffer_post_id": "6b268d70f5ecdd771cc8ec9d",
-            "due_at": "2026-12-19T12:00:00-05:00"
+            "due_at": "2026-12-19T12:00:00-05:00",
+            "length_s": 63.5
         }
     ],
     "log": [
-        "2026-12-19 AM: made e02 giant cookie (62.2 s). No village posts are live yet, so no series data; used old-post baseline only. Changed fortune-cookie twist text to 'YOU ARE BEING WATCHED'."
+        "2026-12-19 AM: made e02 giant cookie (62.2 s). No village posts are live yet, so no series data; used old-post baseline only. Changed fortune-cookie twist text to 'YOU ARE BEING WATCHED'.",
+        "2026-12-19 ~9:45 AM: Sam set length 63-120 s; padded v02 ending by 1.3 s (62.2 -> 63.5 s) and swapped the video on the scheduled Buffer post."
     ]
 }
