@@ -6,5 +6,17 @@
         "19:00"
     ],
     "start_date": "2026-12-19",
-    "videos": []
+    "videos": [
+        {
+            "id": "v02",
+            "title": "Giant Cookie",
+            "idea": "Giant hand drops one house-size cookie; it becomes a religion, rolls, cracks: it is a fortune cookie",
+            "file": "village_system/videos/v02_giant_cookie.mp4",
+            "caption": "I dropped ONE giant cookie on a village that only eats turnip soup... and Tim ate the wrong part 🍪😭\n\n#animation #3danimation #simulation #tinyworld #godsimulator #funny #cookie #fyp",
+            "status": "ready"
+        }
+    ],
+    "log": [
+        "2026-12-19 AM: made e02 giant cookie (62.2 s). No village posts are live yet, so no series data; used old-post baseline only. Changed fortune-cookie twist text to 'YOU ARE BEING WATCHED'."
+    ]
 }

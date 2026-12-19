@@ -42,6 +42,11 @@ Copy met2.js/met2.html to a new name, keep the engine half, rewrite the episode 
 - `logarithmicDepthBuffer: true` for far ocean/sky shots.
 - Captions: two short lines, y=320/395, size x0.7, pop-in. Name tags via `nameTag()`.
 
+- e02_cookie is a faster template: `layout_*.py` only writes the island layout (1 s); the crowd is simulated in JS at page load (deterministic) and heroes are explicit functions of time (`hero(i,t)`), so a story change needs no Python sim. `cookie.js` = engine half (first 474 lines) + episode half.
+- Portrait frame is narrow: at fov 38 the visible width is ~0.39 x camera distance. Two characters side by side need distance >= 30.
+- `window.visSet(f)` (cookie.js) lists hidden/visible houses+trees per frame: loop it to catch scenery popping mid-shot.
+- The engine's 'scared' face looks angry; e02 redefines FACES.scared with raised brows. Copy that.
+
 ## Caption (Buffer post text) - ALWAYS description + hashtags
 One punchy sentence that teases the experiment without spoilers + 1-2 emojis, blank line, then 6-8 hashtags:
 `#animation #3danimation #simulation #tinyworld #godsimulator #funny #fyp` + 1-2 topic tags.
