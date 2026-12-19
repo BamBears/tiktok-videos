@@ -28,7 +28,7 @@ Write like a guy telling a friend a funny story, not a documentary:
 ## Music (Sam, Dec 19: "Add music or something too")
 A continuous background score under the WHOLE video: `engine/music.py` -> `score(sections, total, seed)` with moods
 happy, goofy, mystery, tense, epic, wonder, sad (change mood with the story: calm intro -> mystery/tense -> epic -> wonder at the twist -> goofy for the ending gag).
-Mix: `duck(bed, voice) * 0.42 + voice`, then the SFX on top. Never a silent stretch; original synthesized music only.
+Mix (Sam, Dec 19: "increase the voice volume"): voice peak-normalized to 1.0, `mix = duck(bed, voice, 0.75) * 0.2 + duck(sfx, voice, 0.7) * 0.42 + voice`, normalize peak to 0.95 (not lower), then mux with ffmpeg `-af loudnorm=I=-11.5:TP=-1:LRA=8`. The voice must always be clearly louder than music and SFX. Never a silent stretch; original synthesized music only.
 
 ## Reference episode
 `episodes/e01_meteor/` (60 s, the best one so far, NOT to be posted): `sim_met2.py` (crowd + scripted heroes + events -> met2.json),

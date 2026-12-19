@@ -3,7 +3,7 @@ Original synthesized music only (numpy/scipy), never downloaded songs.
 
     from music import score, duck
     bed = score([(0, 12, 'happy'), (12, 20, 'mystery'), (20, 38, 'tense'), (38, 52, 'wonder'), (52, 70, 'goofy')], total=70, seed=3)
-    mix = duck(bed, voice) + voice          # voice = narration track at 44.1 kHz, same length
+    mix = duck(bed, voice, 0.75) * 0.2 + duck(sfx, voice, 0.7) * 0.42 + voice   # voice LOUD (Sam: "increase the voice volume")
 
 Moods: happy, mystery, tense, epic, wonder, goofy, sad. Each section loops whole bars of its own groove,
 with a 0.35 s crossfade at section changes. Music must run the WHOLE video (no silent gaps)."""
@@ -188,7 +188,7 @@ def score(sections, total, seed=1):
     return out / (np.abs(out).max() + 1e-9) * 0.9
 
 
-def duck(music, voice, depth=0.6):
+def duck(music, voice, depth=0.75):
     """Lower the music under narration (smooth). voice and music same length."""
     v = np.abs(voice) / (np.abs(voice).max() + 1e-9)
     e = np.convolve(v, np.ones(2205) / 2205, 'same')

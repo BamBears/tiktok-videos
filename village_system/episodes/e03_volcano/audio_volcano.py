@@ -142,6 +142,7 @@ def groove(t0, t1, bpm, mel, bas, g=1.0, drums=True):
         t += beat / 2; k += 1
 
 
+import sys; sys.path.insert(0, '/home/claude/tiktok-videos/village_system/engine')
 from music import score, duck
 def splash(t0, g=0.5): add(lpn(0.45, 2, 12) * ar(int(0.45 * SR), 8), t0, g); [add(chirp(rng.uniform(200, 420), rng.uniform(500, 900), 0.08), t0 + 0.05 + k * 0.06, 0.12 * g * 2) for k in range(5)]
 def whoosh(t0, d=0.4, g=0.3, up=False): add(noise_sweep(d, up), t0, g)
@@ -242,9 +243,9 @@ voice /= np.abs(voice).max()
 bed = score([(0, 3.65, 'epic'), (3.65, 12.6, 'goofy'), (12.6, 20.8, 'mystery'), (20.8, 31.4, 'happy'), (31.4, 43.3, 'tense'), (43.3, 51.0, 'epic'), (51.0, 66.5, 'goofy'), (66.5, 70.0, 'mystery'), (70.0, 80.1, 'wonder'), (80.1, 88.2, 'goofy')], total=DUR, seed=33)[:N]
 if len(bed) < N: bed = np.pad(bed, (0, N - len(bed)))
 sfx = np.tanh(out * 1.1); sfx /= np.abs(sfx).max()
-mix = duck(bed, voice) * 0.27 + duck(sfx, voice, 0.6) * 0.55 + voice * 0.98
+mix = duck(bed, voice, 0.75) * 0.2 + duck(sfx, voice, 0.7) * 0.42 + voice * 1.0
 fo = int(0.25 * SR); mix[-fo:] *= np.linspace(1, 0, fo)
-mix = np.tanh(mix * 1.25) / np.tanh(1.25); mix *= 0.72 / np.abs(mix).max(); pcm = (mix * 32767).astype(np.int16)
+mix = np.tanh(mix * 1.25) / np.tanh(1.25); mix *= 0.95 / np.abs(mix).max(); pcm = (mix * 32767).astype(np.int16)
 with wave.open('audio_volcano.wav', 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(np.stack([pcm, pcm], 1).tobytes())
 for n_, x in (('voice', voice * .98), ('bed', duck(bed, voice) * .4), ('sfx', duck(sfx, voice, .5) * .62)):
     print(n_, 'rms', [round(float(np.sqrt(np.mean(x[int(a * SR):int((a + 8) * SR)] ** 2))), 3) for a in range(0, 88, 8)])

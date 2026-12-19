@@ -33,6 +33,7 @@
     "log": [
         "2026-12-19 AM: made e02 giant cookie (62.2 s). No village posts are live yet, so no series data; used old-post baseline only. Changed fortune-cookie twist text to 'YOU ARE BEING WATCHED'.",
         "2026-12-19 ~9:45 AM: Sam set length 63-120 s; padded v02 ending by 1.3 s (62.2 -> 63.5 s) and swapped the video on the scheduled Buffer post.",
-        "2026-12-19 PM: v02 confirmed sent by Buffer at 12:01 PM ET (status -> posted). Made e03 volcano (88.2 s, 42 shots, 32 lines). Decisions: gave the volcano a face; popcorn twist is set up by Bob's kernel; shortened the 3 HOURS EARLIER card to 0.8 s because v02 avg watch was 4.6 s (34 views, early)."
+        "2026-12-19 PM: v02 confirmed sent by Buffer at 12:01 PM ET (status -> posted). Made e03 volcano (88.2 s, 42 shots, 32 lines). Decisions: gave the volcano a face; popcorn twist is set up by Bob's kernel; shortened the 3 HOURS EARLIER card to 0.8 s because v02 avg watch was 4.6 s (34 views, early).",
+        "2026-12-19 ~4:50 PM: Sam asked to increase the voice volume; remixed v03 (voice x1.0, music 0.2 w/ deeper duck, sfx 0.42, loudnorm -11.5) and swapped the video on its 7 PM Buffer post."
     ]
 }
