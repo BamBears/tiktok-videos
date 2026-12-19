@@ -2,7 +2,7 @@
 Each needs: Bob (+Tim) storyline, cold open, 8+ funny/surprising beats, twist, comedic button. Mix genres: disaster, weird, wholesome, sci-fi.
 
 - [x] (e02, Dec 19) Giant hand drops ONE cookie the size of a house. Fights, a cookie church, Tim eats the town's floor. Twist: it's a fortune cookie; the fortune says something about the god.
-- [ ] A volcano grows in the middle of the island. Lava races, roof-hopping, Tim surfs a door. Twist: the volcano erupts marshmallows/popcorn.
+- [x] (e03, Dec 19) A volcano grows in the middle of the island. Lava races, roof-hopping, Tim surfs a door. Twist: the volcano erupts marshmallows/popcorn.
 - [ ] Gravity flips for 60 seconds. Everyone floats, houses drift, the pond becomes a floating blob. Twist: Bob is the only one who stays on the ground (heavy boots... the boot from the fishing gag).
 - [ ] A giant (to them) cat visits the island. Hiding, pouncing, a villager rides the cat's tail. Twist: the cat falls asleep on the village and they build a new town on it.
 - [ ] UFO abducts one villager at a time (cute tractor beam). Tim keeps volunteering. Twist: the aliens return Tim immediately, with a note.

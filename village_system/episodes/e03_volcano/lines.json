@@ -1,0 +1,164 @@
+{
+ "lines": [
+  {
+   "t": 0.12,
+   "mood": "hook",
+   "text": "What if I grew a volcano in the middle of a tiny village?"
+  },
+  {
+   "t": 3.75,
+   "mood": "story",
+   "text": "Three hours earlier."
+  },
+  {
+   "t": 5.1,
+   "mood": "story",
+   "text": "So this is Bob. He's trying to pop one kernel of corn."
+  },
+  {
+   "t": 8.6,
+   "mood": "deadpan",
+   "text": "He's been at it for six days."
+  },
+  {
+   "t": 10.65,
+   "mood": "story",
+   "text": "Tim says the fire's too small."
+  },
+  {
+   "t": 12.6,
+   "mood": "soft",
+   "text": "So I thought, okay, I'll help."
+  },
+  {
+   "t": 16.9,
+   "mood": "deadpan",
+   "text": "Maybe I helped a little too much."
+  },
+  {
+   "t": 19.1,
+   "mood": "deadpan",
+   "text": "Also, it has a face."
+  },
+  {
+   "t": 20.85,
+   "mood": "story",
+   "text": "Nobody knew what it was. So Mike built a house on it."
+  },
+  {
+   "t": 24.15,
+   "mood": "excited",
+   "text": "Great view, nice warm floors."
+  },
+  {
+   "t": 26.25,
+   "mood": "dramatic",
+   "text": "Then the volcano burped."
+  },
+  {
+   "t": 29.45,
+   "mood": "punchline",
+   "text": "Yeah. Mike moved out pretty fast."
+  },
+  {
+   "t": 31.55,
+   "mood": "dramatic",
+   "text": "And then came the lava."
+  },
+  {
+   "t": 33.05,
+   "mood": "excited",
+   "text": "The whole town had to play the floor is lava. Except, you know, with lava."
+  },
+  {
+   "t": 37.6,
+   "mood": "story",
+   "text": "Turns out Bob's amazing at it."
+  },
+  {
+   "t": 41.15,
+   "mood": "deadpan",
+   "text": "Steve is not."
+  },
+  {
+   "t": 43.45,
+   "mood": "excited",
+   "text": "Tim missed the roof completely, so he grabbed a door."
+  },
+  {
+   "t": 46.6,
+   "mood": "story",
+   "text": "And honestly? He's kind of incredible."
+  },
+  {
+   "t": 51.1,
+   "mood": "deadpan",
+   "text": "Meanwhile, this guy went fishing. In lava."
+  },
+  {
+   "t": 54.65,
+   "mood": "punchline",
+   "text": "He caught a boot."
+  },
+  {
+   "t": 56.0,
+   "mood": "story",
+   "text": "They figured it was just hungry. So they fed it."
+  },
+  {
+   "t": 58.75,
+   "mood": "story",
+   "text": "A chair. A turnip. Steve."
+  },
+  {
+   "t": 61.2,
+   "mood": "deadpan",
+   "text": "It gave Steve back."
+  },
+  {
+   "t": 62.8,
+   "mood": "excited",
+   "text": "Then Tim threw in all the corn. The entire winter supply."
+  },
+  {
+   "t": 66.65,
+   "mood": "soft",
+   "text": "And it got really, really quiet."
+  },
+  {
+   "t": 70.9,
+   "mood": "dramatic",
+   "text": "It was popcorn."
+  },
+  {
+   "t": 72.25,
+   "mood": "excited",
+   "text": "Two hundred tons of popcorn!"
+  },
+  {
+   "t": 74.25,
+   "mood": "story",
+   "text": "It buried the lava, it buried the town, and nobody complained."
+  },
+  {
+   "t": 78.15,
+   "mood": "story",
+   "text": "Even Mike's house came back."
+  },
+  {
+   "t": 80.2,
+   "mood": "soft",
+   "text": "And Bob? His kernel still hadn't popped."
+  },
+  {
+   "t": 83.3,
+   "mood": "excited",
+   "text": "Oh, wait. There it goes!"
+  },
+  {
+   "t": 85.85,
+   "mood": "punchline",
+   "text": "Aaand Tim ate it."
+  }
+ ]
+}

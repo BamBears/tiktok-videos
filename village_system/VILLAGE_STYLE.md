@@ -60,6 +60,12 @@ Copy met2.js/met2.html to a new name, keep the engine half, rewrite the episode 
 - `window.visSet(f)` (cookie.js) lists hidden/visible houses+trees per frame: loop it to catch scenery popping mid-shot.
 - The engine's 'scared' face looks angry; e02 redefines FACES.scared with raised brows. Copy that.
 
+- **e03_volcano is the best template now** (88 s, 42 shots, all 1080p): everything lives in `(s, l, height)` = (screen right, toward camera, up); props go in group `G`; the crowd is pure functions of time with phases that only teleport on hard cuts (no sim, loads in seconds). Audio = music.py score + SFX helpers in `audio_volcano.py`. Shaders: lava discards past `uCut`, keep it 99 on the pool.
+- A disaster with a FACE (volcano: sleepy, puffed, burp, chew, sick) gives a gag in every shot. Reuse the trick, not the character.
+- Quick check of all cuts: render one still 0.05 s after and 0.1 s before every cut, 7 per row.
+- `episodes/e03_volcano/pops.py` + `window.visSet` lists every villager/house/tree that appears or vanishes mid-shot (6 s run). Run it BEFORE the full render; it must print nothing. If only a few shots change after the render, render just those frames and splice (final encode crf 22, file must stay under 100 MB).
+- White popcorn on a white background vanishes: raise the camera so small props sit on grass.
+
 ## Caption (Buffer post text) - ALWAYS description + hashtags
 One punchy sentence that teases the experiment without spoilers + 1-2 emojis, blank line, then 6-8 hashtags:
 `#animation #3danimation #simulation #tinyworld #godsimulator #funny #fyp` + 1-2 topic tags.

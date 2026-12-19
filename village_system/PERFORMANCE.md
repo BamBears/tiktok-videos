@@ -1,8 +1,10 @@
 # crazystorysfun3 performance log
 | date posted | title | experiment | length | views | likes | comments | shares | note |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 12:00 ET | Giant Cookie (v02) | giant cookie | 63.5 s | 34 | 3 | 0 | 0 | EARLY: stats only 2 h after posting. Avg watch 4.6 s, 8.8% engagement |
 
 ## Top findings
+- (Dec 19 PM, 1 video, 34 views, far too few to prove anything) v02 average watch = 4.6 s, which is right where its black "3 HOURS EARLIER" card ends (3.5-4.7 s). Test from e03 on: card cut to 0.8 s, stronger character action in the cold open. Compare avg watch on v03 vs v02.
 Updated 2026-12-19 (first run). No Tiny Village video is live yet, so there is NO data on this series. Nothing below is proof about the village format.
 
 Baseline = older posts on the same channel, other formats, last 14 days (Buffer, stats last refreshed Dec 14):
