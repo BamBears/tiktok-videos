@@ -14,7 +14,7 @@ Buffer channel **crazystorysfun3**, id `6b022a34ece6dfde5f4d44cf` (org `6b00ff14
   3. **Fast hard cuts** (a new shot every 2-4 s), close-ups on faces, little slow drifting.
   4. **A new funny/surprising beat every 3-5 seconds** (meteor episode: boot on the fishing line, house launched "without Mike", the guy who keeps chopping, close call, Tim trips, Tim roasts a marshmallow on a burning house, hair on fire -> dives into a barrel).
   5. A **twist** (meteor -> egg -> baby dragon) and a **comedic button** at the end (callback gag + narrator one-liner).
-- Length: **55-65 seconds** (Sam asked for 1 minute). 1080x1920, 30 fps.
+- Length: **63-120 seconds** (Sam, Dec 19: "They are supposed to be 1:03 to 2:00 long"). Plan 70-100 s: more beats and gags, not slower pacing. 1080x1920, 30 fps.
 - Don't repost old videos: never upload any mp4 made in the Dec 15 chat (zombie, tsunami, meteor 30s/60s). Every post is a brand-new render of a new experiment.
 
 ## Reference episode
