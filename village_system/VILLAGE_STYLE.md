@@ -17,6 +17,19 @@ Buffer channel **crazystorysfun3**, id `6b022a34ece6dfde5f4d44cf` (org `6b00ff14
 - Length: **63-120 seconds** (Sam, Dec 19: "They are supposed to be 1:03 to 2:00 long"). Plan 70-100 s: more beats and gags, not slower pacing. 1080x1920, 30 fps.
 - Don't repost old videos: never upload any mp4 made in the Dec 15 chat (zombie, tsunami, meteor 30s/60s). Every post is a brand-new render of a new experiment.
 
+## Natural narration (Sam, Dec 19: "make the talking more natural")
+Write like a guy telling a friend a funny story, not a documentary:
+- Contractions and casual words: "So", "Okay", "Yeah", "Turns out", "Look", "Honestly". Short sentences; vary the length.
+- Reactions and asides: "Yeah. That's a boot." / "Mike's house left. Mike did not." / "This guy? Did not care. At all."
+- No "..." stalls (use a comma or a new sentence), no ALL-CAPS words in lines.json (caps are for subtitles only), no stiff phrases like "Within minutes" or "the village was".
+- Give every line a "mood" in lines.json: hook, story, excited, deadpan, dramatic, soft, punchline. tts_marcus.py sets speed from it, trims dead air and evens loudness. Punchlines are deadpan/punchline; action is excited; reveals are dramatic.
+- Leave 0.2-0.5 s between lines (no long gaps, no overlaps; the script warns on overlaps).
+
+## Music (Sam, Dec 19: "Add music or something too")
+A continuous background score under the WHOLE video: `engine/music.py` -> `score(sections, total, seed)` with moods
+happy, goofy, mystery, tense, epic, wonder, sad (change mood with the story: calm intro -> mystery/tense -> epic -> wonder at the twist -> goofy for the ending gag).
+Mix: `duck(bed, voice) * 0.42 + voice`, then the SFX on top. Never a silent stretch; original synthesized music only.
+
 ## Reference episode
 `episodes/e01_meteor/` (60 s, the best one so far, NOT to be posted): `sim_met2.py` (crowd + scripted heroes + events -> met2.json),
 `met2.js` (whole scene: engine part copied from `engine/main.js` + episode effects, gags, shots, overlay), `audio_met2.py` (synth SFX/music + narration ducking), `lines.json` (narration with start times).
@@ -32,7 +45,7 @@ Copy met2.js/met2.html to a new name, keep the engine half, rewrite the episode 
 3. Write `sim_<slug>.py` (import layout from sim3.py; `make_layout(random.Random(2))` = same island). Script the heroes with explicit timed functions; crowd = state machine. Save JSON next to the page. Runs ~5-10 min in Python for 60 s: run with a long timeout.
 4. Write the page. Test stills: `PAGE=x.html PORT=88xx python3 cap.py still 1.5 6 9 ...` then Read the jpgs (make a contact sheet with cv2.hconcat at 300x533). Check EVERY shot.
 5. Full render in 4 chunks of 450 frames, 2 at a time (each pair ~6-7 min): `PAGE=x.html PORT=8831 python3 cap.py render 0 450 q1.mp4 & PAGE=x.html PORT=8832 python3 cap.py render 450 900 q2.mp4 & wait`, then 900-1350, 1350-1800.
-6. Audio script (copy audio_met2.py: thump/boom/chirp/pluck/trombone/giggle helpers, then events, then narration with ducking) -> wav; concat chunks with `-c copy`, mux AAC 192k. Check ffprobe duration and pull 10-12 frames from the final mp4 and look at them.
+6. Audio script (copy audio_met2.py: thump/boom/chirp/pluck/trombone/giggle SFX helpers for events) + the music.py score as the bed + narration, ducked -> wav; concat chunks with `-c copy`, mux AAC 192k. Check ffprobe duration and pull 10-12 frames from the final mp4 and look at them.
 
 ### Lessons (things that broke before)
 - Close shots get blocked by houses/trees/crowd: use `hideOccluders` (houses, villagers, tree instances along the camera ray) and higher pitch (35-60 deg). Hide villagers standing on props (barrel) and near the camera.
