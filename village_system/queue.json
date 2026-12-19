@@ -24,8 +24,10 @@
             "idea": "Bob cannot pop one kernel of corn, so the god grows a volcano (with a face) under his campfire; lava, door surfing, feeding it; it eats all the corn and erupts popcorn",
             "file": "village_system/videos/v03_volcano.mp4",
             "caption": "Bob just wanted ONE piece of popcorn, so I grew him a volcano... and Tim surfed it on a door 🌋🍿\n\n#animation #3danimation #simulation #tinyworld #godsimulator #funny #volcano #fyp",
-            "status": "ready",
-            "length_s": 88.2
+            "status": "scheduled",
+            "length_s": 88.2,
+            "buffer_post_id": "6b26f54cc7a6e541bdee2d6c",
+            "due_at": "2026-12-19T19:00:00-05:00"
         }
     ],
     "log": [
