@@ -76,5 +76,5 @@ One punchy sentence that teases the experiment without spoilers + 1-2 emojis, bl
 Example: `I made it rain meteors on a tiny village... Bob was NOT ready ☄️😭` then the tags. No questions to viewers.
 
 ## Posting
-Two posts per day at **12:00 PM ET** and **7:00 PM ET**, starting Dec 19 2026. Never two in one slot, never more than 2 a day.
+Three posts per day at **2:00 PM, 5:00 PM and 8:00 PM ET** (Sam, Dec 20 2026: "3 videos a day at the most active times of tiktok"). Never two in one slot, never more than 3 a day. These slots replace the old 12 PM / 7 PM ones.
 `metadata.tiktok.isAiGenerated: true`. Upload via raw.githubusercontent.com URL pinned to the commit SHA.
