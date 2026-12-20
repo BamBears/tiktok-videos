@@ -35,8 +35,10 @@
             "idea": "The god flips a gravity switch: town, pond and fish float away; Bob stays down in two heavy fished-up boots and fishes the town back like balloons",
             "file": "village_system/videos/v04_gravity.mp4",
             "caption": "I turned off gravity in a tiny village... and Bob is the only one who didn't notice 🎣🎈\n\n#animation #3danimation #simulation #tinyworld #godsimulator #funny #gravity #fyp",
-            "status": "ready",
-            "length_s": 99.2
+            "status": "scheduled",
+            "length_s": 99.2,
+            "buffer_post_id": "6b27dfa7cdca2b4c2a8bae72",
+            "due_at": "2026-12-20T12:00:00-05:00"
         }
     ],
     "log": [
