@@ -4,7 +4,7 @@ Each needs: Bob (+Tim) storyline, cold open, 8+ funny/surprising beats, twist, c
 - [x] (e02, Dec 19) Giant hand drops ONE cookie the size of a house. Fights, a cookie church, Tim eats the town's floor. Twist: it's a fortune cookie; the fortune says something about the god.
 - [x] (e03, Dec 19) A volcano grows in the middle of the island. Lava races, roof-hopping, Tim surfs a door. Twist: the volcano erupts marshmallows/popcorn.
 - [x] (e04, Dec 20) Gravity gets switched off. Everyone floats, the pond becomes a floating blob, Tim sneezes himself across the sky. Twist: Bob fished up two heavy boots, stays on the ground, and fishes the town back down like balloons.
-- [ ] A giant (to them) cat visits the island. Hiding, pouncing, a villager rides the cat's tail. Twist: the cat falls asleep on the village and they build a new town on it.
+- [ ] (in progress, Dec 20 1:40 PM ET) A giant (to them) cat visits the island. Hiding, pouncing, a villager rides the cat's tail. Twist: the cat falls asleep on the village and they build a new town on it.
 - [ ] UFO abducts one villager at a time (cute tractor beam). Tim keeps volunteering. Twist: the aliens return Tim immediately, with a note.
 - [ ] Everyone shrinks except Bob. Bob is now a giant to his own village. Twist: he becomes their mayor / a bridge.
 - [ ] It snows for the first time ever. Snowball war, giant snowman, sledding off roofs. Twist: the snowman walks off.
