@@ -3,132 +3,158 @@
   {
    "t": 0.1,
    "mood": "hook",
-   "text": "I gave a tiny village one giant cat."
+   "text": "I gave a tiny village one giant cat.",
+   "speed": 1.106
   },
   {
    "t": 4.2,
    "mood": "story",
-   "text": "So this is Bob. He just wants to eat his cheese."
+   "text": "So this is Bob. He just wants to eat his cheese.",
+   "speed": 1.169
   },
   {
    "t": 7.3,
    "mood": "deadpan",
-   "text": "But this mouse steals it. Every single day."
+   "text": "But this mouse steals it. Every single day.",
+   "speed": 1.207
   },
   {
    "t": 10.3,
    "mood": "story",
-   "text": "So Bob asked me for a cat."
+   "text": "So Bob asked me for a cat.",
+   "speed": 1.271
   },
   {
    "t": 12.5,
    "mood": "soft",
-   "text": "And look, I've got a cat."
+   "text": "And look, I've got a cat.",
+   "speed": 1.156
   },
   {
    "t": 15.2,
    "mood": "deadpan",
-   "text": "I might've gotten the size wrong."
+   "text": "I might've gotten the size wrong.",
+   "speed": 1.261
   },
   {
    "t": 17.5,
    "mood": "excited",
-   "text": "Everybody ran!"
+   "text": "Everybody ran!",
+   "speed": 1.08
   },
   {
    "t": 19.3,
    "mood": "deadpan",
-   "text": "Which is the worst thing you can do in front of a cat."
+   "text": "Which is the worst thing you can do in front of a cat.",
+   "speed": 1.042
   },
   {
    "t": 22.4,
    "mood": "dramatic",
-   "text": "Oh no. She's doing the wiggle."
+   "text": "Oh no. She's doing the wiggle.",
+   "speed": 0.954
   },
   {
    "t": 26.1,
    "mood": "punchline",
-   "text": "Tim's fine. He's between the toes."
+   "text": "Tim's fine. He's between the toes.",
+   "speed": 1.183
   },
   {
    "t": 28.5,
    "mood": "story",
-   "text": "Then she found Mike's house, right on the edge."
+   "text": "Then she found Mike's house, right on the edge.",
+   "speed": 1.185
   },
   {
    "t": 31.6,
    "mood": "dramatic",
-   "text": "Don't do it."
+   "text": "Don't do it.",
+   "speed": 0.92
   },
   {
    "t": 34.4,
    "mood": "punchline",
-   "text": "She did it."
+   "text": "She did it.",
+   "speed": 0.97
   },
   {
    "t": 35.8,
    "mood": "excited",
-   "text": "So Tim tried to ride the tail!"
+   "text": "So Tim tried to ride the tail!",
+   "speed": 1.136
   },
   {
    "t": 38.5,
    "mood": "deadpan",
-   "text": "The tail said no."
+   "text": "The tail said no.",
+   "speed": 1.084
   },
   {
    "t": 40.3,
    "mood": "story",
-   "text": "Then she coughed up a hairball."
+   "text": "Then she coughed up a hairball.",
+   "speed": 1.118
   },
   {
    "t": 42.9,
    "mood": "punchline",
-   "text": "Wait. That's not a hairball. That's Steve."
+   "text": "Wait. That's not a hairball. That's Steve.",
+   "speed": 1.139
   },
   {
    "t": 45.6,
    "mood": "story",
-   "text": "So Bob grabbed a rake, and he scratched her chin."
+   "text": "So Bob grabbed a rake, and he scratched her chin.",
+   "speed": 1.098
   },
   {
    "t": 48.7,
    "mood": "excited",
-   "text": "And she loved it!"
+   "text": "And she loved it!",
+   "speed": 1.08
   },
   {
    "t": 51.5,
    "mood": "dramatic",
-   "text": "But then she got sleepy. Right over the town."
+   "text": "But then she got sleepy. Right over the town.",
+   "speed": 0.987
   },
   {
    "t": 56.5,
    "mood": "punchline",
-   "text": "And, that was the town."
+   "text": "And, that was the town.",
+   "speed": 1.11
   },
   {
    "t": 58.6,
    "mood": "story",
-   "text": "Nobody could move her. So they just built a new one on top."
+   "text": "Nobody could move her. So they just built a new one on top.",
+   "speed": 1.0
   },
   {
    "t": 62.6,
    "mood": "soft",
-   "text": "It's warm, it's fluffy, and the floor purrs."
+   "text": "It's warm, it's fluffy, and the floor purrs.",
+   "speed": 1.223
   },
   {
    "t": 65.3,
    "mood": "story",
-   "text": "And Bob finally got to eat his cheese."
+   "text": "And Bob finally got to eat his cheese.",
+   "speed": 1.218
   },
   {
    "t": 68.5,
    "mood": "punchline",
-   "text": "Nope."
+   "text": "Nope.",
+   "speed": 0.97
   },
   {
    "t": 70.6,
    "mood": "deadpan",
-   "text": "Oh. She's awake."
+   "text": "Oh. She's awake.",
+   "speed": 0.93
   }
  ]
 }

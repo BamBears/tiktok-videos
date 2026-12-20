@@ -57,6 +57,7 @@
         "2026-12-19 ~4:50 PM: Sam asked to increase the voice volume; remixed v03 (voice x1.0, music 0.2 w/ deeper duck, sfx 0.42, loudnorm -11.5) and swapped the video on its 7 PM Buffer post.",
         "2026-12-20 AM: v03 confirmed sent by Buffer at 7:01 PM ET Dec 19 (status -> posted), no stats refreshed yet. Made e04 gravity (99.2 s, 43 shots, 38 lines). Decisions: gravity off instead of flipped (reads faster); cold open = Bob holding the whole town like balloons; kept the 0.8 s card.",
         "2026-12-20 1:40 PM: Sam set this account to 2 a day. Slots now 2 and 8 PM ET. v04 confirmed sent at 12:02 PM ET. Making e05 giant cat in Sam's chat.",
-        "2026-12-20 2:05 PM: made e05 giant cat (72.8 s, 32 shots, 26 lines) in Sam's chat. Status ready, waiting for Sam's OK before scheduling. 0.7 s card, cold open = cat pouncing at the camera."
+        "2026-12-20 2:05 PM: made e05 giant cat (72.8 s, 32 shots, 26 lines) in Sam's chat. Status ready, waiting for Sam's OK before scheduling. 0.7 s card, cold open = cat pouncing at the camera.",
+        "2026-12-20 2:25 PM: Sam picked voice 8 (Fable, British). Re-voiced v05 with it (episodes/e05_cat/fit.py fits line speeds to the shots). Still waiting for his OK to schedule."
     ]
 }

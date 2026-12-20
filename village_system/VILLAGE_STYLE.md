@@ -7,7 +7,7 @@ Buffer channel **crazystorysfun3**, id `6b022a34ece6dfde5f4d44cf` (org `6b00ff14
 - 3D, "video gamey", cute expressive little people, god's-eye POV, "bigger world".
 - "use less gui": no banners, no HUD bars, no day badges. Only short subtitles (top) and at most ONE small counter.
 - "don't do the part 2 thing at the end": no "follow for part 2", no "next experiment" teaser, no viewer questions in the video.
-- Voice = **Marcus** (Sam chose it): `engine/tts_marcus.py` (am_michael*0.6 + am_fenrir*0.4). Never another voice.
+- Voice = **Fable** (Sam chose it Dec 20 2026, option 8 of 12; he did not like Marcus): `engine/tts_fable.py` (Kokoro bm_fable, British, base speed 1.08). Never another voice. He talks ~25% slower than Marcus did: plan longer line slots, or run `e05_cat/fit.py` to fit speeds (keep them under ~1.35).
 - "make it more interesting" / "make more interesting things happening": EVERY video must have:
   1. A **main character** (Bob, yellow tunic; best friend Tim, blue tunic; recurring) with name tags the first time.
   2. A **cold open**: the craziest moment in slow motion, white flash, "3 HOURS EARLIER..." card.
@@ -22,7 +22,7 @@ Write like a guy telling a friend a funny story, not a documentary:
 - Contractions and casual words: "So", "Okay", "Yeah", "Turns out", "Look", "Honestly". Short sentences; vary the length.
 - Reactions and asides: "Yeah. That's a boot." / "Mike's house left. Mike did not." / "This guy? Did not care. At all."
 - No "..." stalls (use a comma or a new sentence), no ALL-CAPS words in lines.json (caps are for subtitles only), no stiff phrases like "Within minutes" or "the village was".
-- Give every line a "mood" in lines.json: hook, story, excited, deadpan, dramatic, soft, punchline. tts_marcus.py sets speed from it, trims dead air and evens loudness. Punchlines are deadpan/punchline; action is excited; reveals are dramatic.
+- Give every line a "mood" in lines.json: hook, story, excited, deadpan, dramatic, soft, punchline. tts_fable.py sets speed from it, trims dead air and evens loudness. Punchlines are deadpan/punchline; action is excited; reveals are dramatic.
 - Leave 0.2-0.5 s between lines (no long gaps, no overlaps; the script warns on overlaps).
 
 ## Music (Sam, Dec 19: "Add music or something too")
@@ -41,7 +41,7 @@ Copy met2.js/met2.html to a new name, keep the engine half, rewrite the episode 
 
 ### Build steps
 1. `bash village_system/setup.sh` -> /home/claude/village (engine + three.js), /home/claude/tts (voice).
-2. Write `episodes/eNN_slug/lines.json` (13-20 lines, hook first). `cd /home/claude/village && python3 tts_marcus.py <lines.json> eNN` -> durations; set start times so lines never overlap.
+2. Write `episodes/eNN_slug/lines.json` (13-20 lines, hook first). `cd /home/claude/village && python3 tts_fable.py <lines.json> eNN` -> durations; set start times so lines never overlap.
 3. Write `sim_<slug>.py` (import layout from sim3.py; `make_layout(random.Random(2))` = same island). Script the heroes with explicit timed functions; crowd = state machine. Save JSON next to the page. Runs ~5-10 min in Python for 60 s: run with a long timeout.
 4. Write the page. Test stills: `PAGE=x.html PORT=88xx python3 cap.py still 1.5 6 9 ...` then Read the jpgs (make a contact sheet with cv2.hconcat at 300x533). Check EVERY shot.
 5. Full render in 4 chunks of 450 frames, 2 at a time (each pair ~6-7 min): `PAGE=x.html PORT=8831 python3 cap.py render 0 450 q1.mp4 & PAGE=x.html PORT=8832 python3 cap.py render 450 900 q2.mp4 & wait`, then 900-1350, 1350-1800.

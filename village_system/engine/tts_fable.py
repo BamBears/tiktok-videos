@@ -1,9 +1,9 @@
-"""Narrator "Marcus" (Sam picked this voice): Kokoro am_michael*0.6 + am_fenrir*0.4.
+"""Narrator "Fable" (Sam picked this voice on Dec 20 2026, option 8 of 12; replaces Marcus): Kokoro bm_fable, British storyteller, x1.08.
 Sam (Dec 19): "make the talking more natural". So this script:
   - cleans text for natural prosody (no "..." stalls, no ALL-CAPS spelling, always ends with punctuation),
   - sets the speed per line from a "mood" (or an explicit "speed"),
   - trims Kokoro's dead air, evens out loudness, and uses a light, dry mic chain (no echo).
-Usage: python3 tts_marcus.py <lines.json> <prefix>
+Usage: python3 tts_fable.py <lines.json> <prefix>
 lines.json = {"lines": [{"t": 0.3, "text": "...", "mood": "hook"}, ...]}
 moods: hook 1.02, story 1.0 (default), excited 1.08, deadpan 0.93, dramatic 0.92, soft 0.95, punchline 0.97
 Writes /home/claude/tts/<prefix>_<i>.wav and prints start -> end for every line (check for overlaps)."""
@@ -15,7 +15,7 @@ T = '/home/claude/tts'
 MOOD = {'hook': 1.02, 'story': 1.0, 'excited': 1.08, 'deadpan': 0.93, 'dramatic': 0.92, 'soft': 0.95, 'punchline': 0.97}
 model = next(p for p in [f'{T}/kokoro-v1.0.onnx', f'{T}/kokoro-fp16.onnx'] if os.path.exists(p))
 k = Kokoro(model, f'{T}/voices-v1.0.bin')
-voice = k.get_voice_style('am_michael') * 0.6 + k.get_voice_style('am_fenrir') * 0.4
+voice = k.get_voice_style('bm_fable')
 CHAIN = ("highpass=f=75,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1.4:g=1.5,"
          "equalizer=f=7500:t=q:w=2:g=-2,acompressor=threshold=-22dB:ratio=2:attack=8:release=120")
 
@@ -40,8 +40,8 @@ def trim(x, sr, thr=0.012, pad=0.04):
 lines = json.load(open(sys.argv[1]))['lines']
 prev_end = -1
 for i, L in enumerate(lines):
-    spd = L.get('speed', MOOD.get(L.get('mood', 'story'), 1.0))
-    s, sr = k.create(clean(L['text']), voice=voice, speed=spd, lang='en-us')
+    spd = 1.08 * L.get('speed', MOOD.get(L.get('mood', 'story'), 1.0))
+    s, sr = k.create(clean(L['text']), voice=voice, speed=spd, lang='en-gb')
     s = trim(np.asarray(s, dtype=np.float32), sr)
     s = s / (np.sqrt(np.mean(s ** 2)) + 1e-9) * 0.08          # same loudness every line
     sf.write('/tmp/_tts.wav', np.clip(s, -1, 1), sr)
