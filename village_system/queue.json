@@ -39,6 +39,15 @@
             "length_s": 99.2,
             "buffer_post_id": "6b27dfa7cdca2b4c2a8bae72",
             "due_at": "2026-12-20T12:00:00-05:00"
+        },
+        {
+            "id": "v05",
+            "title": "Giant Cat",
+            "idea": "Bob asks for a cat to stop a cheese-stealing mouse and gets one the size of a mountain; she falls asleep on the town, they build Catville on her back; the mouse steals the cheese again and wakes her",
+            "file": "village_system/videos/v05_giant_cat.mp4",
+            "caption": "Bob asked me for a cat... I might've gotten the size wrong 🐈😭\n\n#animation #3danimation #simulation #tinyworld #godsimulator #funny #cat #fyp",
+            "status": "ready",
+            "length_s": 72.8
         }
     ],
     "log": [
@@ -47,6 +56,7 @@
         "2026-12-19 PM: v02 confirmed sent by Buffer at 12:01 PM ET (status -> posted). Made e03 volcano (88.2 s, 42 shots, 32 lines). Decisions: gave the volcano a face; popcorn twist is set up by Bob's kernel; shortened the 3 HOURS EARLIER card to 0.8 s because v02 avg watch was 4.6 s (34 views, early).",
         "2026-12-19 ~4:50 PM: Sam asked to increase the voice volume; remixed v03 (voice x1.0, music 0.2 w/ deeper duck, sfx 0.42, loudnorm -11.5) and swapped the video on its 7 PM Buffer post.",
         "2026-12-20 AM: v03 confirmed sent by Buffer at 7:01 PM ET Dec 19 (status -> posted), no stats refreshed yet. Made e04 gravity (99.2 s, 43 shots, 38 lines). Decisions: gravity off instead of flipped (reads faster); cold open = Bob holding the whole town like balloons; kept the 0.8 s card.",
-        "2026-12-20 1:40 PM: Sam set this account to 2 a day. Slots now 2 and 8 PM ET. v04 confirmed sent at 12:02 PM ET. Making e05 giant cat in Sam's chat."
+        "2026-12-20 1:40 PM: Sam set this account to 2 a day. Slots now 2 and 8 PM ET. v04 confirmed sent at 12:02 PM ET. Making e05 giant cat in Sam's chat.",
+        "2026-12-20 2:05 PM: made e05 giant cat (72.8 s, 32 shots, 26 lines) in Sam's chat. Status ready, waiting for Sam's OK before scheduling. 0.7 s card, cold open = cat pouncing at the camera."
     ]
 }

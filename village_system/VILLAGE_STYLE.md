@@ -70,6 +70,8 @@ Copy met2.js/met2.html to a new name, keep the engine half, rewrite the episode 
 - Reusable from e04: sheep, fish, bed, boots, fishing rod, ON/OFF wall switch with god hand, water blob shader, balloon cluster with strings.
 - Keep dock posts, props and extra villagers out from in front of Bob; stars/Zzz sprites draw through walls, so never give them to crowd members behind a house.
 
+- **e05_cat** (72.8 s, ~25 min from script to final stills, ~14 min render): poseable giant cat rig (poses sit/crouch/leap/dangle/sleep, 18 face textures, tail curve), mouse, cheese, sign, rake, hairball. `build.py` pulls looks/sheep/hand/poses straight from e04, so only new code is written. `catTop()` gives the height of the sleeping cat's back for putting things on it.
+
 ## Caption (Buffer post text) - ALWAYS description + hashtags
 One punchy sentence that teases the experiment without spoilers + 1-2 emojis, blank line, then 6-8 hashtags:
 `#animation #3danimation #simulation #tinyworld #godsimulator #funny #fyp` + 1-2 topic tags.

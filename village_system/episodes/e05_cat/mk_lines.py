@@ -1,0 +1,30 @@
+import json
+L=[("hook","I gave a tiny village one giant cat."),
+("story","So this is Bob. He just wants to eat his cheese."),
+("deadpan","But this mouse steals it. Every single day."),
+("story","So Bob asked me for a cat."),
+("soft","And look, I've got a cat."),
+("deadpan","I might've gotten the size wrong."),
+("excited","Everybody ran!"),
+("deadpan","Which is the worst thing you can do in front of a cat."),
+("dramatic","Oh no. She's doing the wiggle."),
+("punchline","Tim's fine. He's between the toes."),
+("story","Then she found Mike's house, right on the edge."),
+("dramatic","Don't do it."),
+("punchline","She did it."),
+("excited","So Tim tried to ride the tail!"),
+("deadpan","The tail said no."),
+("story","Then she coughed up a hairball."),
+("punchline","Wait. That's not a hairball. That's Steve."),
+("story","So Bob grabbed a rake, and he scratched her chin."),
+("excited","And she loved it!"),
+("dramatic","But then she got sleepy. Right over the town."),
+("punchline","And, that was the town."),
+("story","Nobody could move her. So they just built a new one on top."),
+("soft","It's warm, it's fluffy, and the floor purrs."),
+("story","And Bob finally got to eat his cheese."),
+("punchline","Nope."),
+("deadpan","Oh. She's awake.")]
+try: T=json.load(open('times.json'))
+except Exception: T=[i*6.0 for i in range(len(L))]
+json.dump({"lines":[{"t":T[i],"mood":m,"text":x} for i,(m,x) in enumerate(L)]},open('lines.json','w'),indent=1)

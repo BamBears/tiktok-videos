@@ -1,0 +1,134 @@
+{
+ "lines": [
+  {
+   "t": 0.1,
+   "mood": "hook",
+   "text": "I gave a tiny village one giant cat."
+  },
+  {
+   "t": 4.2,
+   "mood": "story",
+   "text": "So this is Bob. He just wants to eat his cheese."
+  },
+  {
+   "t": 7.3,
+   "mood": "deadpan",
+   "text": "But this mouse steals it. Every single day."
+  },
+  {
+   "t": 10.3,
+   "mood": "story",
+   "text": "So Bob asked me for a cat."
+  },
+  {
+   "t": 12.5,
+   "mood": "soft",
+   "text": "And look, I've got a cat."
+  },
+  {
+   "t": 15.2,
+   "mood": "deadpan",
+   "text": "I might've gotten the size wrong."
+  },
+  {
+   "t": 17.5,
+   "mood": "excited",
+   "text": "Everybody ran!"
+  },
+  {
+   "t": 19.3,
+   "mood": "deadpan",
+   "text": "Which is the worst thing you can do in front of a cat."
+  },
+  {
+   "t": 22.4,
+   "mood": "dramatic",
+   "text": "Oh no. She's doing the wiggle."
+  },
+  {
+   "t": 26.1,
+   "mood": "punchline",
+   "text": "Tim's fine. He's between the toes."
+  },
+  {
+   "t": 28.5,
+   "mood": "story",
+   "text": "Then she found Mike's house, right on the edge."
+  },
+  {
+   "t": 31.6,
+   "mood": "dramatic",
+   "text": "Don't do it."
+  },
+  {
+   "t": 34.4,
+   "mood": "punchline",
+   "text": "She did it."
+  },
+  {
+   "t": 35.8,
+   "mood": "excited",
+   "text": "So Tim tried to ride the tail!"
+  },
+  {
+   "t": 38.5,
+   "mood": "deadpan",
+   "text": "The tail said no."
+  },
+  {
+   "t": 40.3,
+   "mood": "story",
+   "text": "Then she coughed up a hairball."
+  },
+  {
+   "t": 42.9,
+   "mood": "punchline",
+   "text": "Wait. That's not a hairball. That's Steve."
+  },
+  {
+   "t": 45.6,
+   "mood": "story",
+   "text": "So Bob grabbed a rake, and he scratched her chin."
+  },
+  {
+   "t": 48.7,
+   "mood": "excited",
+   "text": "And she loved it!"
+  },
+  {
+   "t": 51.5,
+   "mood": "dramatic",
+   "text": "But then she got sleepy. Right over the town."
+  },
+  {
+   "t": 56.5,
+   "mood": "punchline",
+   "text": "And, that was the town."
+  },
+  {
+   "t": 58.6,
+   "mood": "story",
+   "text": "Nobody could move her. So they just built a new one on top."
+  },
+  {
+   "t": 62.6,
+   "mood": "soft",
+   "text": "It's warm, it's fluffy, and the floor purrs."
+  },
+  {
+   "t": 65.3,
+   "mood": "story",
+   "text": "And Bob finally got to eat his cheese."
+  },
+  {
+   "t": 68.5,
+   "mood": "punchline",
+   "text": "Nope."
+  },
+  {
+   "t": 70.6,
+   "mood": "deadpan",
+   "text": "Oh. She's awake."
+  }
+ ]
+}
