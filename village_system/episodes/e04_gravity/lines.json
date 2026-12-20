@@ -1,0 +1,194 @@
+{
+ "lines": [
+  {
+   "t": 0.12,
+   "mood": "hook",
+   "text": "What happens if I turn off gravity in a tiny village?"
+  },
+  {
+   "t": 3.6,
+   "mood": "story",
+   "text": "Three hours earlier."
+  },
+  {
+   "t": 4.95,
+   "mood": "story",
+   "text": "So this is Bob. He's been fishing since sunrise."
+  },
+  {
+   "t": 8.2,
+   "mood": "deadpan",
+   "text": "So far, he's caught a boot."
+  },
+  {
+   "t": 10.2,
+   "mood": "punchline",
+   "text": "And then, the other boot."
+  },
+  {
+   "t": 11.65,
+   "mood": "story",
+   "text": "Tim thinks that's hilarious."
+  },
+  {
+   "t": 13.3,
+   "mood": "soft",
+   "text": "But hey, free boots. Bob put them on."
+  },
+  {
+   "t": 16.1,
+   "mood": "story",
+   "text": "Okay, so I've got this switch up here."
+  },
+  {
+   "t": 18.4,
+   "mood": "soft",
+   "text": "And look, I had to know."
+  },
+  {
+   "t": 20.5,
+   "mood": "deadpan",
+   "text": "At first, it was just one sheep."
+  },
+  {
+   "t": 22.7,
+   "mood": "excited",
+   "text": "Then it was everybody!"
+  },
+  {
+   "t": 25.2,
+   "mood": "story",
+   "text": "Mike grabbed onto his house. Smart."
+  },
+  {
+   "t": 27.7,
+   "mood": "punchline",
+   "text": "The house was leaving too."
+  },
+  {
+   "t": 29.9,
+   "mood": "dramatic",
+   "text": "Even the pond got up and left."
+  },
+  {
+   "t": 32.2,
+   "mood": "deadpan",
+   "text": "Steve's in there. Steve can't swim."
+  },
+  {
+   "t": 34.8,
+   "mood": "excited",
+   "text": "The fish, though? They loved it."
+  },
+  {
+   "t": 37.2,
+   "mood": "story",
+   "text": "Then Tim found out what happens when you sneeze."
+  },
+  {
+   "t": 41.9,
+   "mood": "punchline",
+   "text": "Yeah. That."
+  },
+  {
+   "t": 43.7,
+   "mood": "deadpan",
+   "text": "This guy slept through the whole thing."
+  },
+  {
+   "t": 46.9,
+   "mood": "dramatic",
+   "text": "Only problem is, nobody was coming back down."
+  },
+  {
+   "t": 50.5,
+   "mood": "story",
+   "text": "Well, except Bob."
+  },
+  {
+   "t": 52.2,
+   "mood": "deadpan",
+   "text": "Bob hadn't even noticed."
+  },
+  {
+   "t": 54.6,
+   "mood": "story",
+   "text": "Turns out, those boots weigh more than a house."
+  },
+  {
+   "t": 57.4,
+   "mood": "dramatic",
+   "text": "So he did the one thing he'd been practicing all day."
+  },
+  {
+   "t": 60.7,
+   "mood": "excited",
+   "text": "He went fishing!"
+  },
+  {
+   "t": 62.1,
+   "mood": "excited",
+   "text": "He got Tim. He got a sheep."
+  },
+  {
+   "t": 64.0,
+   "mood": "deadpan",
+   "text": "He got another boot. Don't ask me."
+  },
+  {
+   "t": 66.6,
+   "mood": "excited",
+   "text": "He even got Mike's house!"
+  },
+  {
+   "t": 69.0,
+   "mood": "dramatic",
+   "text": "And now Bob's holding the entire town."
+  },
+  {
+   "t": 72.6,
+   "mood": "excited",
+   "text": "And you know what? The boots held."
+  },
+  {
+   "t": 75.2,
+   "mood": "punchline",
+   "text": "Bob's feet did not."
+  },
+  {
+   "t": 78.2,
+   "mood": "story",
+   "text": "Okay, okay, my bad. I turned it back on."
+  },
+  {
+   "t": 81.3,
+   "mood": "deadpan",
+   "text": "I probably should've warned them."
+  },
+  {
+   "t": 84.5,
+   "mood": "excited",
+   "text": "Luckily, the pond landed first."
+  },
+  {
+   "t": 87.0,
+   "mood": "story",
+   "text": "Mike's house is upside down now. He says it's roomier."
+  },
+  {
+   "t": 90.8,
+   "mood": "soft",
+   "text": "And Bob? He finally caught a fish."
+  },
+  {
+   "t": 93.4,
+   "mood": "deadpan",
+   "text": "But that fish knows things now."
+  },
+  {
+   "t": 97.0,
+   "mood": "punchline",
+   "text": "Oh. And there's that other boot."
+  }
+ ]
+}

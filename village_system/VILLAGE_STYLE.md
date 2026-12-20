@@ -66,6 +66,10 @@ Copy met2.js/met2.html to a new name, keep the engine half, rewrite the episode 
 - `episodes/e03_volcano/pops.py` + `window.visSet` lists every villager/house/tree that appears or vanishes mid-shot (6 s run). Run it BEFORE the full render; it must print nothing. If only a few shots change after the render, render just those frames and splice (final encode crf 22, file must stay under 100 MB).
 - White popcorn on a white background vanishes: raise the camera so small props sit on grass.
 
+- **e04_gravity is now the best template** (99 s, 43 shots, first stills to final in ~1.5 h): `build.py` glues the engine half of volcano.js + `episode.js`, so only the episode half is stored. `hidden(n)` decides ONCE per shot which houses/trees/villagers block the camera (sampled over the whole shot), so nothing pops mid-shot. `sheet.py` makes labelled contact sheets. Render = two background workers, ~25 min for 99 s.
+- Reusable from e04: sheep, fish, bed, boots, fishing rod, ON/OFF wall switch with god hand, water blob shader, balloon cluster with strings.
+- Keep dock posts, props and extra villagers out from in front of Bob; stars/Zzz sprites draw through walls, so never give them to crowd members behind a house.
+
 ## Caption (Buffer post text) - ALWAYS description + hashtags
 One punchy sentence that teases the experiment without spoilers + 1-2 emojis, blank line, then 6-8 hashtags:
 `#animation #3danimation #simulation #tinyworld #godsimulator #funny #fyp` + 1-2 topic tags.

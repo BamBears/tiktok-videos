@@ -2,8 +2,10 @@
 | date posted | title | experiment | length | views | likes | comments | shares | note |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-19 12:00 ET | Giant Cookie (v02) | giant cookie | 63.5 s | 34 | 3 | 0 | 0 | EARLY: stats only 2 h after posting. Avg watch 4.6 s, 8.8% engagement |
+| 2026-12-19 19:00 ET | Volcano (v03) | volcano with a face | 88.2 s | n/a | n/a | n/a | n/a | Live since 7:01 PM ET. Buffer still shows 0 for everything because it has not refreshed stats since the post was created. NOT a flop, just no data yet |
 
 ## Top findings
+- (Dec 20 AM) No new numbers: Buffer last refreshed v02 on Dec 19 2 PM ET (34 views, 4.6 s avg watch) and has not refreshed v03 at all. Two posts is not enough to call a winner. v04 (gravity) repeats the v03 test: 0.8 s card, and the cold open starts on the single biggest image of the video (Bob holding the whole town like balloons) instead of a setup shot.
 - (Dec 19 PM, 1 video, 34 views, far too few to prove anything) v02 average watch = 4.6 s, which is right where its black "3 HOURS EARLIER" card ends (3.5-4.7 s). Test from e03 on: card cut to 0.8 s, stronger character action in the cold open. Compare avg watch on v03 vs v02.
 Updated 2026-12-19 (first run). No Tiny Village video is live yet, so there is NO data on this series. Nothing below is proof about the village format.
 
