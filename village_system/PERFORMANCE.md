@@ -5,6 +5,8 @@
 | 2026-12-19 19:00 ET | Volcano (v03) | volcano with a face | 88.2 s | n/a | n/a | n/a | n/a | Live since 7:01 PM ET. Buffer still shows 0 for everything because it has not refreshed stats since the post was created. NOT a flop, just no data yet |
 | 2026-12-20 (update) | v02 / v03 / v04 | - | - | 443 / 87 / 12 | 45 / 1 / 0 | 0 / 0 / 0 | 2 / 0 / 0 | Avg watch 9.2 / 3.6 / 4.6 s. v04 only ~90 min old |
 
+| 2026-12-21 4:40 AM (check) | v05 Giant Cat | giant cat | 72.8 s | n/a | n/a | n/a | n/a | Sent 9:02 PM ET Dec 20. Buffer last refreshed stats Dec 20 1 PM ET: no new numbers for any video |
+
 ## Top findings
 - (Dec 20 1:40 PM) Cookie is the clear leader so far: 443 views, 9.2 s avg watch at 63.5 s long. Volcano (88 s) got 87 views, 3.6 s avg watch. Small sample, but test shorter videos (63-75 s) and simple giant-object/food ideas next.
 - (Dec 20 AM) No new numbers: Buffer last refreshed v02 on Dec 19 2 PM ET (34 views, 4.6 s avg watch) and has not refreshed v03 at all. Two posts is not enough to call a winner. v04 (gravity) repeats the v03 test: 0.8 s card, and the cold open starts on the single biggest image of the video (Bob holding the whole town like balloons) instead of a setup shot.

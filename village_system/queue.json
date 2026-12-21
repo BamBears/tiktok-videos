@@ -46,7 +46,7 @@
             "idea": "Bob asks for a cat to stop a cheese-stealing mouse and gets one the size of a mountain; she falls asleep on the town, they build Catville on her back; the mouse steals the cheese again and wakes her",
             "file": "village_system/videos/v05_giant_cat.mp4",
             "caption": "Bob asked me for a cat... I might've gotten the size wrong 🐈😭\n\n#animation #3danimation #simulation #tinyworld #godsimulator #funny #cat #fyp",
-            "status": "scheduled",
+            "status": "posted",
             "length_s": 72.8,
             "buffer_post_id": "6b2882d60a2e7b2b42af4dc9",
             "due_at": "2026-12-20T21:00:00-05:00"
@@ -61,6 +61,7 @@
         "2026-12-20 1:40 PM: Sam set this account to 2 a day. Slots now 2 and 8 PM ET. v04 confirmed sent at 12:02 PM ET. Making e05 giant cat in Sam's chat.",
         "2026-12-20 2:05 PM: made e05 giant cat (72.8 s, 32 shots, 26 lines) in Sam's chat. Status ready, waiting for Sam's OK before scheduling. 0.7 s card, cold open = cat pouncing at the camera.",
         "2026-12-20 2:25 PM: Sam picked voice 8 (Fable, British). Re-voiced v05 with it (episodes/e05_cat/fit.py fits line speeds to the shots). Still waiting for his OK to schedule.",
-        "2026-12-20 8:37 PM: Sam OK'd autopilot. v05 scheduled 9 PM ET tonight (8 PM slot had passed). Daily scheduled task makes 2 a day from Dec 21 (2 PM + 8 PM ET)."
+        "2026-12-20 8:37 PM: Sam OK'd autopilot. v05 scheduled 9 PM ET tonight (8 PM slot had passed). Daily scheduled task makes 2 a day from Dec 21 (2 PM + 8 PM ET).",
+        "2026-12-21 4:40 AM: v05 confirmed sent 9:02 PM ET Dec 20 (status -> posted). Buffer queue empty. Buffer stats not refreshed since Dec 20 1 PM ET, no new data. Picked giant chicken (simple giant creature + food, matches the cookie lead); e06 in progress."
     ]
 }

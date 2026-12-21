@@ -15,7 +15,7 @@ Each needs: Bob (+Tim) storyline, cold open, 8+ funny/surprising beats, twist, c
 - [ ] A giant invisible wall appears down the middle. Bonks, mime gags, messages on signs. Twist: the wall is a window and the god is looking in.
 - [ ] Night never ends (the sun stops). Torches, fireflies, monsters that are just shy sheep. Twist: Bob finds the sun stuck in a tree.
 - [ ] The island starts floating up into the sky. Clouds, birds, a plane flies by. Twist: it lands on a much bigger island with giant villagers.
-- [ ] A giant chicken lays eggs on the town. Each egg hatches something different. Twist: the last one hatches Tim's lost marshmallow, now huge.
+- [ ] (IN PROGRESS e06, Dec 21 4:40 AM ET) A giant chicken lays eggs on the town. Each egg hatches something different. Twist: the last one hatches Tim's lost marshmallow, now huge.
 - [ ] Zombie virus (new version, nothing reused): Bob tries a cure; twist the cure makes everyone dance.
 - [ ] Tsunami (new version): Tim builds a boat out of a roof; twist the wave leaves a whale in the plaza.
 - [ ] Meteor shower part 2 is NOT allowed (no sequels/teasers). Skip.
