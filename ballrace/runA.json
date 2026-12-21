@@ -1,0 +1,1 @@
+{"title": "1 BALL ×10 vs 1,000 BALLS ×2", "subtitle": "WHO SMASHES THROUGH ALL 16 FLOORS FIRST?", "preroll": 0.08, "seed": 7, "cap": 10000, "floors": 16, "thBase": 25, "thGrow": 7, "mult": [2, 10], "sides": [{"n0": 1000, "speed": 300}, {"n0": 1, "startRem": 10, "apex": 60, "speed": 158}], "win": ["1,000 BALLS WIN!", "1 BALL WINS!"]}
