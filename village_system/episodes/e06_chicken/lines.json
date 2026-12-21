@@ -1,0 +1,139 @@
+{
+ "lines": [
+  {
+   "t": 0.1,
+   "mood": "hook",
+   "text": "I gave a tiny village one giant chicken."
+  },
+  {
+   "t": 4.2,
+   "mood": "story",
+   "text": "So this is Bob. He just wants an egg for breakfast."
+  },
+  {
+   "t": 7.5,
+   "mood": "deadpan",
+   "text": "He's got a pan. He's got toast. No egg."
+  },
+  {
+   "t": 10.8,
+   "mood": "story",
+   "text": "So Bob asked me for a chicken."
+  },
+  {
+   "t": 13.4,
+   "mood": "soft",
+   "text": "And look, I found a chicken."
+  },
+  {
+   "t": 16.3,
+   "mood": "punchline",
+   "text": "She's a big girl."
+  },
+  {
+   "t": 18.1,
+   "mood": "excited",
+   "text": "Everybody ran!"
+  },
+  {
+   "t": 19.8,
+   "mood": "deadpan",
+   "text": "And she decided Tim was a seed."
+  },
+  {
+   "t": 22.6,
+   "mood": "dramatic",
+   "text": "Tim. Run."
+  },
+  {
+   "t": 24.9,
+   "mood": "punchline",
+   "text": "She missed. Mostly."
+  },
+  {
+   "t": 27.2,
+   "mood": "story",
+   "text": "Then she found the comfiest spot on the island."
+  },
+  {
+   "t": 30.4,
+   "mood": "dramatic",
+   "text": "Mike's house."
+  },
+  {
+   "t": 32.3,
+   "mood": "punchline",
+   "text": "Mike lives under a chicken now."
+  },
+  {
+   "t": 35.0,
+   "mood": "excited",
+   "text": "And then, she laid an egg!"
+  },
+  {
+   "t": 37.1,
+   "mood": "dramatic",
+   "text": "It rolled. Downhill. Right into town."
+  },
+  {
+   "t": 40.6,
+   "mood": "punchline",
+   "text": "Strike."
+  },
+  {
+   "t": 41.9,
+   "mood": "story",
+   "text": "Bob just needed a bigger pan."
+  },
+  {
+   "t": 44.5,
+   "mood": "dramatic",
+   "text": "But then the egg started to crack."
+  },
+  {
+   "t": 47.3,
+   "mood": "punchline",
+   "text": "That's not breakfast. That's a baby."
+  },
+  {
+   "t": 50.3,
+   "mood": "soft",
+   "text": "And it thinks Bob is its mom."
+  },
+  {
+   "t": 52.9,
+   "mood": "deadpan",
+   "text": "Bob did not sign up for this."
+  },
+  {
+   "t": 55.5,
+   "mood": "story",
+   "text": "Everywhere Bob went, baby went too."
+  },
+  {
+   "t": 58.4,
+   "mood": "soft",
+   "text": "Even nap time."
+  },
+  {
+   "t": 60.6,
+   "mood": "story",
+   "text": "So I gave Bob one normal egg."
+  },
+  {
+   "t": 63.3,
+   "mood": "excited",
+   "text": "He finally cracked it!"
+  },
+  {
+   "t": 65.4,
+   "mood": "punchline",
+   "text": "Oh no."
+  },
+  {
+   "t": 66.7,
+   "mood": "deadpan",
+   "text": "Bob has two kids now."
+  }
+ ]
+}

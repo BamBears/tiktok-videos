@@ -1,0 +1,31 @@
+import json
+L=[("hook","I gave a tiny village one giant chicken."),
+("story","So this is Bob. He just wants an egg for breakfast."),
+("deadpan","He's got a pan. He's got toast. No egg."),
+("story","So Bob asked me for a chicken."),
+("soft","And look, I found a chicken."),
+("punchline","She's a big girl."),
+("excited","Everybody ran!"),
+("deadpan","And she decided Tim was a seed."),
+("dramatic","Tim. Run."),
+("punchline","She missed. Mostly."),
+("story","Then she found the comfiest spot on the island."),
+("dramatic","Mike's house."),
+("punchline","Mike lives under a chicken now."),
+("excited","And then, she laid an egg!"),
+("dramatic","It rolled. Downhill. Right into town."),
+("punchline","Strike."),
+("story","Bob just needed a bigger pan."),
+("dramatic","But then the egg started to crack."),
+("punchline","That's not breakfast. That's a baby."),
+("soft","And it thinks Bob is its mom."),
+("deadpan","Bob did not sign up for this."),
+("story","Everywhere Bob went, baby went too."),
+("soft","Even nap time."),
+("story","So I gave Bob one normal egg."),
+("excited","He finally cracked it!"),
+("punchline","Oh no."),
+("deadpan","Bob has two kids now.")]
+try: T=json.load(open('times.json'))
+except Exception: T=[i*6.0 for i in range(len(L))]
+json.dump({"lines":[{"t":T[i],"mood":m,"text":x} for i,(m,x) in enumerate(L)]},open('lines.json','w'),indent=1)
