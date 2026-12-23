@@ -25,10 +25,14 @@ dur = float(open(f"out/{name}.log").read().split("duration")[-1].split()[0])
 subprocess.run(["python3", "audio.py", f"out/{name}.events", str(dur), f"out/{name}.wav"], check=True)
 br = int(97e6 * 8 / dur / 1000) - 200
 outdir = "/mnt/user-data/outputs"; os.makedirs(outdir, exist_ok=True)
+local = f"out/final_{name}.mp4"
 final = f"{outdir}/Ball Race {DAY} {SLOT}.mp4"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"out/{name}_video.mp4", "-i", f"out/{name}.wav", "-c:v", "libx264", "-preset", "medium",
                 "-crf", "18", "-maxrate", f"{br}k", "-bufsize", f"{2*br}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
-                "-movflags", "+faststart", final], check=True)
+                "-movflags", "+faststart", local], check=True)
+errs = subprocess.run(["ffmpeg", "-v", "error", "-i", local, "-f", "null", "-"], capture_output=True, text=True).stderr.strip()
+if errs: print("ERROR video has decode errors:", errs[:300]); sys.exit(1)
+import shutil; shutil.copyfile(local, final)
 times = {1: "13:00", 2: "17:00", 3: "20:00"}
 A = f"{r['n0']} balls ×{r['m0']}"; B = f"1 ball ×{r['m1']}"
 hook = daily.HOOKS[(daily.dn * 3 + k) % len(daily.HOOKS)]
